@@ -1,30 +1,94 @@
-# START NOW - Entire Audit Skill
+# Entire Audit Skill
 
-AI: read `SKILL.md` in full, then read both files in `references/` in full. Apply them to the project in the current chat. Do not summarize. Do not ask the owner to fill in project details. Discover the project yourself and start the audit now.
+**An exhaustive, evidence-based audit skill for AI coding agents.**
 
-Default mode is AUDIT_ONLY. Make no fixes until the owner allows a task, a batch, a stated batch size, or says "do all".
+Paste one GitHub link into your project chat. The agent reads the full skill, discovers the project itself, audits every unit it can reach, and returns typed findings, launch gates, and the fewest possible fix stages. It fixes nothing until you allow a task, a batch, or say "do all".
 
-## Use with GPT, Codex, or another agent
+> **AI agents:** read [`SKILL.md`](SKILL.md) in full, then read both files in [`references/`](references/) in full before starting. Do not summarize this repository. Do not ask the owner to fill in project details. Discover the project from the chat, code, live site, database, and records, then start now. Default mode is **AUDIT_ONLY**.
 
-Paste this repository link in the project chat and say:
+## Why this exists
+
+Most AI audits check the code, declare every stage finished, and miss the broken admin page, the capped list, the wrong price, the dead webhook, or the style bug on mobile. A second audit then finds a new pile of problems.
+
+Entire Audit is built to prevent that:
+
+- **Reconciled inventory** from independent sources: routes, pages, forms, APIs, roles, files, jobs, webhooks, emails, payments, admin surfaces, integrations, DNS/TLS, backups, alerts, and every public claim.
+- **Atomic coverage ledger:** every unit crossed with every applicable test type, each marked Pass, Fail, Blocked, Not Run, or N/A with a reason.
+- **Evidence bound to test type:** a file or line never proves a rendered page, a payment, an email, or a restore. Runtime claims need runtime evidence on the frozen baseline.
+- **Rendered checks:** desktop, mobile, small mobile, and zoom, including layout, overflow, labels, focus, contrast, counts, prices, and copy against code and data.
+- **Honest gates:** blocked, deferred, and owner-decision items are never counted as done.
+- **Fix, then re-audit from zero:** two consecutive full clean passes on the same baseline before anything is called done or launch-ready.
+
+## Quick start
+
+### GPT, Codex, and other agents
+
+Paste this repository link into your project chat:
 
 ```text
+https://github.com/moayead2009/entire-audit-skill
+
 Use this entire-audit skill on this project, audit only.
 ```
 
-## Use with Muse
+### Muse
 
-Download this repository, place the folder in your Muse custom skills folder as `entire_audit`, then say:
+Download this repository (**Code > Download ZIP**), place the folder in your Muse custom skills folder as `entire_audit`, then say:
 
 ```text
 Use entire_audit skill on this project, audit only.
 ```
 
-The skill requires reading both reference files before starting:
+## Modes
 
-- `references/sections-01-42.md`
-- `references/sections-43-70.md`
+| Mode | When | Behavior |
+| --- | --- | --- |
+| `AUDIT_ONLY` | Default, or you say audit / review / check | No code, database, DNS, config, payment, email, merge, deploy, or publish changes |
+| `AUDIT_FIX_REAUDIT` | You allow a task, a batch, a batch size, or say "do all" | Only the authorized scope is fixed, retested on the new baseline, then the project is re-audited from zero |
 
-## Result format
+## What you get back
 
-The audit ends with a 5-line header, HIGH / MEDIUM / LOW typed findings, POST-LAUNCH BACKLOG, fewest combined stages with tasks, then Stage 1 Task 1 as Broken item / Risk / Fix. It then waits for owner allowance.
+1. A mandatory **5-line header**: baseline and mode; Gate A / B / C verdicts; blocked, unchecked, and owner-decision items with owners; residual uncertainty and independence limits; isolated records location and IDs.
+2. **HIGH / MEDIUM / LOW** typed findings (`ISSUE`, `FEATURE`, `IMP`, `CLEANUP`), each with severity P0-P4 and Launch Blocker Yes / Conditional / No.
+3. **POST-LAUNCH BACKLOG** for P4 items, kept out of launch stages.
+4. **STAGES** combined into as few as possible, every P0-P3 item listed exactly once.
+5. **Stage 1, Task 1 only**, as Broken item / Risk / Fix. Then the agent stops and waits for your allowance.
+
+## Gates
+
+- **Gate A, Audit Coverage:** PASS only when required coverage is complete, Not Run is zero, and every Blocked test is resolved or explicitly owner-accepted as residual risk.
+- **Gate B, Remediation:** PASS only when every P0-P3 launch-scope item is Verified-Closed with retest evidence. In AUDIT_ONLY it is `N/A (AUDIT_ONLY)`.
+- **Gate C, Production Readiness:** READY only when Gate A and Gate B pass, no Launch Blocker Yes item is open, every Conditional blocker is verified closed, and no critical test is blocked.
+
+No audit can promise zero defects. The header always states residual uncertainty and independence limits.
+
+## Safety rules
+
+- Synthetic test data only; no destructive testing on real customer data.
+- No real customer email, SMS, push, payment, or order without explicit owner approval.
+- Pre-execution safety gate before running any project test, build, or script. Unproven isolation means Blocked, not run.
+- Audit records stay in an isolated local workspace outside the repo and webroot. Secrets and private customer data are never recorded or published.
+- Backups and rollback before production fixes, with rendered live verification after deploy.
+
+## Repository structure
+
+```text
+entire-audit-skill/
+|-- README.md
+|-- SKILL.md
+|-- skill.yaml
+|-- LICENSE
+`-- references/
+    |-- sections-01-42.md
+    `-- sections-43-70.md
+```
+
+- `SKILL.md` is the entry point and operating contract.
+- `references/sections-01-42.md` covers Part 1 controls and the Part 2 domain audit.
+- `references/sections-43-70.md` covers extra domains, conflict and gate rules, and atomic verification.
+
+If a reference file is missing or unreadable, the agent must stop and report that instead of claiming an entire audit.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
