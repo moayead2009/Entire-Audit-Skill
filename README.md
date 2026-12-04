@@ -96,7 +96,7 @@ Use existing authorized tools. No additional connectors, permission grants or ex
 
 Release candidate 1.0.0-rc.1. Native platform execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). [![Static validation](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml)
 
-Run `node scripts/validate.mjs` and `node --test tests/policy.test.mjs` from the repository root; it checks metadata, index, required sections, fixtures and local links. See [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate.
+Run `node scripts/validate.mjs` and `node --test tests/policy.test.mjs` from the repository root; it checks metadata, index, required sections, fixtures and local links. See [verification results](docs/VERIFICATION.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate.
 
 ## License
 

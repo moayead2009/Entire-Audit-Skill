@@ -15,7 +15,18 @@ Node is needed only for the optional repository validator. The audit itself need
 ## Muse
 Ask Muse to install the complete repository as a local custom skill named entire_audit, using its current supported installation mechanism (previous setup used ~/workspace/custom-skills/entire_audit). Include SKILL.md, skill.yaml and every reference, schema and template. Verify discovery through its actual skill search tool, verify all files and exact pinned revision. If external copying is blocked, stop installation and report the restriction; do not reconstruct from headings. Native Agent Skills uses the hyphenated directory name; Muse registration may differ.
 
-## Codex / Claude Code / other native skill hosts
-Use the host's documented Agent Skills installation directory and name entire-audit. Verify the skill is discoverable and can read references. For chat-only agents, use the repository link or attach the complete reviewed skill; a link without retrieval is insufficient. No host-specific installation is claimed tested; see COMPATIBILITY.md.
+## Platform-specific guidance
+Start from a reviewed full checkout, not individual file copies. Follow the current host documentation and verify discovery and access to both detailed reference files, their index, and the supporting rules.
+
+| Platform | Installation route / official guidance |
+|---|---|
+| Codex / ChatGPT | Follow [OpenAI's skill documentation](https://learn.chatgpt.com/docs/build-skills) for the installed host; use the entire-audit directory for native skill installs where supported. For chat-only access, provide the full repository and verify retrieval. |
+| Claude Code | Copy the reviewed directory into the project or personal skills location described in [Claude Code skills](https://code.claude.com/docs/en/skills), preserving the entire-audit name. |
+| Gemini CLI | Use `gemini skills install /path/to/entire-audit` and verify discovery with `gemini skills list`. Follow [Gemini CLI skills](https://geminicli.com/docs/cli/skills/) and keep its security confirmation enabled. |
+| Hermes | Copy the reviewed directory under the configured skills directory (default ~/.hermes/skills/); verify via the current [Hermes skill system](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills). |
+| Cursor | Use the installed editor's Agent Skills support as documented in its [skills announcement](https://cursor.com/changelog/2-4); verify current skill path and discovery in the client. |
+| Other / unknown | Use the host's native capability discovery or repository instructions. Never invoke unavailable tools. |
+
+These installation routes are documentation-based, not end-to-end test results. See COMPATIBILITY.md. Do not bypass host security restrictions.
 
 Invoke: Use Entire Audit on this project, audit only. Optional: suggest_features=true; competitor_research=true. Do not provide passwords or tokens in chat. Fixes require separate scoped approval.

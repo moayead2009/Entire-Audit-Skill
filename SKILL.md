@@ -14,7 +14,7 @@ Read [operating rules](references/OPERATING-RULES.md), [report format](reference
 
 - Start immediately when the user asks for an entire audit. Discover the project, URLs, repo, roles, rules, baseline, and constraints yourself. Ask nothing the records can answer.
 
-- Use AUDIT_ONLY by default. Make no code, database, DNS, config, permission, server, payment, email, merge, deploy, or publish change in AUDIT_ONLY.
+- Use AUDIT_ONLY by default. No remediation, production change, real customer send or charge, merge, deploy, or publish in AUDIT_ONLY. Only safe isolated tests and narrowly explicitly authorized production test exceptions defined in the operating rules are allowed; the generic audit request never authorizes production writes.
 
 - Convert only an owner-authorized task, batch, stated batch size, or do all instruction to AUDIT_FIX_REAUDIT. Update mode, baseline, records, and Gate B before changing anything.
 
