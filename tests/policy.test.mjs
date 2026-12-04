@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {gates,toolRoute,permitted,checkpointCompatible} from './policy-model.mjs';
+const clean={mode:'AUDIT_ONLY',inventoryComplete:true,notRun:0,unacceptedBlocked:0,evidenceGap:false,criticalMissing:false,openLaunchItems:0,unverifiedRemediation:false,cleanPasses:2,sameBaseline:true,openBlocker:false,materialParityGap:false,operationalControls:true,independent:true,acceptedRisk:false};
+test('clean audit-only does not need a fake fix',()=>assert.deepEqual(gates(clean),{a:'PASS',b:'N/A (AUDIT_ONLY)',c:'READY'}));
+test('same-agent passes cannot claim unqualified readiness',()=>assert.equal(gates({...clean,independent:false}).c,'CONDITIONALLY READY'));
+test('critical inaccessible surface',()=>assert.equal(gates({...clean,criticalMissing:true}).c,'INSUFFICIENT EVIDENCE'));
+test('not run remains incomplete',()=>assert.deepEqual(gates({...clean,notRun:1}),{a:'INCOMPLETE',b:'N/A (AUDIT_ONLY)',c:'NOT READY'}));
+test('open launch item or incomplete clean passes blocks readiness',()=>{assert.equal(gates({...clean,openLaunchItems:1}).c,'NOT READY');assert.equal(gates({...clean,cleanPasses:1}).c,'NOT READY')});
+test('remediation only when verified',()=>{assert.equal(gates({...clean,mode:'AUDIT_FIX_REAUDIT'}).c,'NOT READY');assert.equal(gates({...clean,mode:'AUDIT_FIX_REAUDIT',remediationVerified:true}).c,'READY')});
+test('platform fallback',()=>{assert.equal(toolRoute('Muse',['muse.connector_search','muse.skill_search']),'muse');assert.equal(toolRoute('Muse',[]),'native');assert.equal(toolRoute('Unknown',[]),'native')});
+const scope={inScope:true,existingPermission:true,kind:'test',isolated:true,synthetic:true};
+test('safe sandbox test permitted',()=>assert.equal(permitted(scope),true));
+test('production write requires narrow permission and safeguards',()=>{assert.equal(permitted({...scope,productionWrite:true}),false);assert.equal(permitted({...scope,productionWrite:true,explicitProductionPermission:true,rollback:true,rateCap:true}),true)});
+test('external grant, charge, customer contact or untrusted live endpoint rejected',()=>{for(const k of ['externalGrant','realCharge','realCustomerContact','liveEndpoint'])assert.equal(permitted({...scope,[k]:true}),false)});
+test('optional suggestion not authorized by do-all',()=>assert.equal(permitted({...scope,kind:'fix',currentFixAllowance:true,optionalSuggestion:true}),false));
+test('fix requires current authorization',()=>{assert.equal(permitted({...scope,kind:'fix',currentFixAllowance:false}),false);assert.equal(permitted({...scope,kind:'fix',currentFixAllowance:true}),true)});
+test('checkpoint rejects baseline or permission drift',()=>{const x={skill_revision:'s',project_baseline:'p',mode:'AUDIT_ONLY',scope_fingerprint:'a',permission_fingerprint:'b',config_fingerprint:'c'};assert.equal(checkpointCompatible(x,{...x}),true);assert.equal(checkpointCompatible(x,{...x,project_baseline:'new'}),false);assert.equal(checkpointCompatible(x,{...x,permission_fingerprint:'new'}),false)});

@@ -3,7 +3,7 @@
 # Entire Audit Skill
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Audit Only by Default](https://img.shields.io/badge/Default-AUDIT_ONLY-green.svg)](#modes)
+[![Audit Only by Default](https://img.shields.io/badge/Default-AUDIT_ONLY-green.svg)](#modes-and-optional-settings)
 [![Sections](https://img.shields.io/badge/Coverage-Sections_0--70-purple.svg)](#repository-structure)
 
 **An exhaustive, evidence-based audit skill for AI coding agents.**
@@ -15,7 +15,7 @@ Paste one GitHub link into your project chat. The agent reads the full skill, di
 ## What it audits
 
 - **Security:** login, signup, password reset, sessions, roles, permissions, admin access, IDOR, injection, XSS, uploads, secrets, rate limits
-- **Style and UI:** rendered desktop/mobile pages, layout, spacing, overflow, buttons, forms, labels, contrast, dark/light themes
+- **Style and UI:** rendered public and admin desktop/mobile pages, professional design quality, consistency, layout, spacing, overflow, buttons, forms, labels, contrast, dark/light themes
 - **Functionality:** every page, route, form, API, search, filter, pagination, workflow, and business rule
 - **Admin panel:** every admin page, list, search, edit, delete, settings, counts, and hidden or capped records
 - **Payments:** prices, tax, checkout, subscriptions, webhooks, refunds, entitlements, failed payments
@@ -25,6 +25,7 @@ Paste one GitHub link into your project chat. The agent reads the full skill, di
 - **Operations:** deployment, CI/CD, DNS, SSL, monitoring, alerts, logs, jobs, queues, rollback
 - **Content and claims:** prices, features, legal pages, SEO, accessibility, language, branding
 - **AI features:** prompts, tools, agents, RAG, quotas, cost, safety, failure handling
+- **Product opportunities:** essential missing features, optional new features and optional competitor research
 
 ## Why this exists
 
@@ -93,7 +94,9 @@ Use existing authorized tools. No additional connectors, permission grants or ex
 
 ## Status and validation
 
-Release candidate 1.0.0-rc.1. Native platform execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). Run `node scripts/validate.mjs` from the repository root; it checks metadata, index, required sections, fixtures and local links. See [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate.
+Release candidate 1.0.0-rc.1. Native platform execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). [![Static validation](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml)
+
+Run `node scripts/validate.mjs` and `node --test tests/policy.test.mjs` from the repository root; it checks metadata, index, required sections, fixtures and local links. See [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate.
 
 ## License
 

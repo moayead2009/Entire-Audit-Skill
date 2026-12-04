@@ -23,4 +23,4 @@ These are executable test instructions for a controlled synthetic fixture, not e
 | E17 | Duplicate focus-view finding IDs | Totals deduplicated, roadmap ID once |
 | E18 | Budget exhaustion | Not Run explicit; no false completion |
 
-Use fixture.json as fake input only. Create an actual isolated runnable fixture for dynamic testing; do not claim these scenarios passed merely because they are documented.
+Use fixture.json as fake input only. A runnable, deliberately flawed local-only fixture is supplied as synthetic-app.mjs. Start with `node tests/synthetic-app.mjs`, bind only loopback, use synthetic requests and stop after evaluation. It exposes fake order IDs 1 and 2, a deliberately overflowing home page, low-contrast admin controls and a promised but absent recovery route. The deterministic policy model and unit tests exercise selected gate, authorization and checkpoint branches; they do not evaluate AI behavior. Do not claim agent scenarios passed merely because they are documented or because policy unit tests pass.

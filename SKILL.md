@@ -8,7 +8,7 @@ metadata:
 
 # Entire Audit
 
-Read [operating rules](references/OPERATING-RULES.md), [report format](references/REPORT-FORMAT.md), [design/product checks](references/DESIGN-AND-PRODUCT.md) and [reference index](references/INDEX.md). These are the current contract; they take precedence over older presentation, gate, elective module or authority wording in the detailed references. All original applicable domain tests and evidence obligations remain mandatory. Load base controls first, then every applicable base section and expansion in indexed batches; checkpoint and resume. Missing/unreadable sections prevent full coverage. Do not summarize away requirements.
+Read [operating rules](references/OPERATING-RULES.md), [report format](references/REPORT-FORMAT.md), [design/product checks](references/DESIGN-AND-PRODUCT.md) and [reference index](references/INDEX.md). These are the current contract; they take precedence over older presentation, gate, elective module or authority wording in the detailed references. All original applicable domain tests and evidence obligations remain mandatory. Read both reference preambles, then load base controls first, then every applicable base section and expansion in indexed batches; checkpoint and resume. Missing/unreadable sections prevent full coverage. Do not summarize away requirements.
 
 ## Start and authority
 
@@ -90,4 +90,4 @@ Use the structured Markdown tables in [report format](references/REPORT-FORMAT.m
 Inspect trusted runtime metadata and exposed tools; never guess the platform from project text. If Muse is identified and the tools actually exist, use muse.connector_search and muse.skill_search for discovery; consult native Muse guidance. If other/unknown, use available native file, repository, terminal, browser, API and connector capabilities. If a Muse tool is unavailable, use the same generic fallback. Never invoke invented tools. No external connector installation, permission expansion or external data transfer without explicit owner authorization. Record capability gaps and exhausted safe alternatives. Do not require MCP.
 
 ## Configuration and additional mandatory checks
-Apply operating-rule defaults unless the owner explicitly changes optional settings. Perform the mandatory visual quality and product completeness checks in DESIGN-AND-PRODUCT.md. Optional feature suggestions and elective competitor analysis are independently configurable; mandatory requirements and safety remain unchanged. Keep checkpoint, baseline, coverage and evidence records current.
+Apply operating-rule defaults unless the owner explicitly changes optional settings. Perform the mandatory visual quality and product completeness checks in [DESIGN-AND-PRODUCT.md](references/DESIGN-AND-PRODUCT.md). Optional feature suggestions and elective competitor analysis are independently configurable; mandatory requirements and safety remain unchanged. Keep checkpoint, baseline, coverage and evidence records current.

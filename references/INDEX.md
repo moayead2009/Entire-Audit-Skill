@@ -1,6 +1,6 @@
 # Reference index
 
-Read base control and gate sections first (Part 1 0–11 and Part 4/5 51–70); then every applicable domain section and matching expansion. The tables below give 1-based inclusive ranges for chunked reads; they are not a substitute for source text. Track each entry individually. If tools cannot read ranges, read the file in successive chunks. Do not skip any mandatory section.
+Read each reference preamble first: sections-01-42.md lines 1–22; sections-43-70.md lines 1–20. Read base control and gate sections first (Part 1 0–11 and Part 4/5 51–70); then every applicable domain section and matching expansion. The tables below give 1-based inclusive ranges for chunked reads; they are not a substitute for source text. Track each entry individually. If tools cannot read ranges, read the file in successive chunks. Do not skip any mandatory section.
 
 ## sections-01-42.md
 
