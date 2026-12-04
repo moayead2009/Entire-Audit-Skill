@@ -75,6 +75,8 @@ Use entire_audit skill on this project, audit only.
 
 If Muse blocks copying the external files, ask it to create the local `entire_audit` skill from the repository structure and section headings, then verify it is findable before running any audit.
 
+Asking for an entire audit pre-approves every applicable audit test in the skill: synthetic accounts, rendered login, test payments, test emails to the owner, isolated restore, and alert tests. The agent must not ask again, stop early, or mark tests Blocked before exhausting available access and alternatives. Fixes still need owner allowance.
+
 ## Modes
 
 | Mode | When | Behavior |
