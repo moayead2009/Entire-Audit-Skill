@@ -5,6 +5,7 @@
 - Operational safety gate, auditor prompt-injection defense, capability probes, bounded loading and checkpoint fingerprints; added domain annexes and privacy procedures.
 - Generated source-range checklist, validated six JSON schemas and example records with locked Ajv dependency; added private ledger reconciliation and fixed policy model.
 - Expanded synthetic loopback and checkpoint tests; complete illustrative reports; pinned CI Node/action and dependency versions.
+- Addressed four externally reported skill-risk concerns with stronger evidence minimization, provenance and high-impact approval; external Snyk reassessment pending. Updated Ajv to 8.20.0 after dependency audit.
 - Native agent end-to-end and independent practical verification remain outstanding. No stable release claim.
 
 ## 1.0.0-rc.1 — release candidate

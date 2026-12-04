@@ -4,7 +4,14 @@
   "private": true,
   "type": "module",
   "description": "Optional development-time validation for Entire Audit Skill",
-  "engines": {"node": ">=22"},
-  "scripts": {"validate": "node scripts/validate.mjs", "test": "node --test tests/*.test.mjs"},
-  "devDependencies": {"ajv": "8.17.1"}
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0"
+  }
 }

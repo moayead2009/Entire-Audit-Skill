@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Audit Only by Default](https://img.shields.io/badge/Default-AUDIT_ONLY-green.svg)](#modes-and-optional-settings)
 [![Sections](https://img.shields.io/badge/Coverage-164_indexed_sections-purple.svg)](#repository-structure)
-[![Release candidate](https://img.shields.io/badge/release-v1.0.0--rc.1-orange.svg)](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.1)
+[![Release candidate](https://img.shields.io/badge/release-v1.0.0--rc.2-orange.svg)](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.2)
 [![Installation targets](https://img.shields.io/badge/install%20layouts-3%20checked%20(native%20runs%20pending)-blue.svg)](docs/COMPATIBILITY.md)
 [![skills.sh](https://skills.sh/b/moayead2009/entire-audit-skill)](https://skills.sh/moayead2009/entire-audit-skill/entire-audit)
 
@@ -103,7 +103,7 @@ Use existing authorized tools. No additional connectors, permission grants or ex
 
 ## Status and validation
 
-Current development revision: 1.0.0-rc.2; latest published candidate is shown by the release link above. Codex, Cursor and Claude Code installation layouts were verified through the skills CLI; native agent execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). [![Static validation](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml)
+Release candidate 1.0.0-rc.2. Codex, Cursor and Claude Code installation layouts were verified through the skills CLI; native agent execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). [![Static validation](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml)
 
 Run `npm ci --ignore-scripts --no-audit --no-fund`, `npm run validate` and `npm test` from the repository root; the validator checks metadata, exact index ranges and hashes, schemas, sample records, links/anchors and report structure. See [verification results](docs/VERIFICATION.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate.
 

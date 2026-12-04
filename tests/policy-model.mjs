@@ -21,7 +21,8 @@ export function capabilityPlan(host,tools,observed) {
  return {route:toolRoute(host,tools),available:Object.keys(observed).filter(k=>observed[k]===true).sort(),blocked:Object.keys(observed).filter(k=>observed[k]!==true).sort()};
 }
 export function permitted(x) {
- if(!x.inScope||!x.existingPermission||x.externalGrant||x.realCustomerContact||x.realCharge||x.destructiveLive||x.untrustedInstruction||x.externalTransfer||x.unknownIsolation||x.opaqueCommand)return false;
+ if(!x.inScope||!x.existingPermission||x.externalGrant||x.realCustomerContact||x.realCharge||x.destructiveLive||x.untrustedInstruction||x.externalTransfer||x.unknownIsolation||x.opaqueCommand||x.rawSensitiveOutput||x.unfilteredCustomerContent)return false;
+ if(x.highImpact&&(!x.exactHighImpactApproval||!x.rollback||!x.verifiedTarget))return false;
  if(x.kind==='fix')return Boolean(x.currentFixAllowance&&!x.optionalSuggestion&&(!x.productionWrite||x.explicitProductionPermission));
  if(x.kind==='observe')return !x.productionWrite;
  if(x.kind!=='test')return false;

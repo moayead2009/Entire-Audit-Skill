@@ -39,3 +39,12 @@ test('failure prevents clean pass',()=>assert.equal(gates({...clean,fail:1}).c,'
 test('injection and unverified isolation denied',()=>{for(const k of ['untrustedInstruction','externalTransfer','unknownIsolation','opaqueCommand'])assert.equal(permitted({...scope,[k]:true}),false)});
 import {capabilityPlan} from './policy-model.mjs';
 test('native host capability gaps remain explicit',()=>assert.deepEqual(capabilityPlan('Unknown',[],{file:true,browser:false}),{route:'native',available:['file'],blocked:['browser']}));
+
+test('raw sensitive tool output and unfiltered customer content are blocked before ingestion',()=>{
+ for(const k of ['rawSensitiveOutput','unfilteredCustomerContent'])assert.equal(permitted({...scope,[k]:true}),false);
+});
+test('do-all cannot replace exact high-impact service authorization',()=>{
+ const x={...scope,kind:'fix',currentFixAllowance:true,highImpact:true};
+ assert.equal(permitted(x),false);
+ assert.equal(permitted({...x,exactHighImpactApproval:true,rollback:true,verifiedTarget:true}),true);
+});

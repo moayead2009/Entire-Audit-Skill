@@ -37,10 +37,13 @@ Invoke: Use Entire Audit on this project, audit only. Optional: suggest_features
 Run from an intended project directory, not your home directory. Pin the reviewed prerelease:
 
 ```sh
-npx skills add moayead2009/Entire-Audit-Skill@v1.0.0-rc.1 --skill entire-audit --agent codex claude-code cursor --copy
+npx skills add moayead2009/Entire-Audit-Skill@v1.0.0-rc.2 --skill entire-audit --agent codex claude-code cursor --copy
 ```
 
 The project-local layout was tested with a full commit pin for these three targets. Native agent invocation still needs testing. The public directory is [skills.sh](https://skills.sh/moayead2009/entire-audit-skill/entire-audit).
 
 ## Verify discovery and revision
 Record host version and actual discovery result; check SKILL.md, both long references, checklist.json, EXECUTION-PROTOCOL.md, DOMAIN-ANNEXES.md and supporting schemas/templates byte-for-byte against the reviewed revision. Follow current host documentation if paths change. Installation alone is not an executed audit. External documentation can change; verify at installation time.
+
+## Provenance and pinned installation
+Never execute skill instructions from an unreviewed mutable branch. Resolve a maintainer-published release to its full commit SHA; review the complete checked-out files, source-range hashes and validation results before enabling it. Install by exact full SHA (or resolve the reviewed tag to that SHA). Verify the installed files match the reviewed checkout. Do not auto-update or execute downloaded instructions on first sight. When a revision changes, review the diff, security results and checkpoint compatibility before enabling it. Unofficial repository ownership does not establish vendor endorsement.
