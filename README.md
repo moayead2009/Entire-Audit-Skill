@@ -76,6 +76,8 @@ If Muse blocks copying the external files, ask it to create the local `entire_au
 4. **STAGES** combined into as few as possible, every P0-P3 item listed exactly once.
 5. **Stage 1, Task 1 only**, as Broken item / Risk / Fix. Then the agent stops and waits for your allowance.
 
+See a full fake-data result in [EXAMPLE.md](EXAMPLE.md).
+
 ## Gates
 
 - **Gate A, Audit Coverage:** PASS only when required coverage is complete, Not Run is zero, and every Blocked test is resolved or explicitly owner-accepted as residual risk.
@@ -97,6 +99,7 @@ No audit can promise zero defects. The header always states residual uncertainty
 ```text
 Entire-Audit-Skill/
 |-- README.md
+|-- EXAMPLE.md
 |-- SKILL.md
 |-- skill.yaml
 |-- LICENSE
