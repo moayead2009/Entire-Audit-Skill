@@ -43,11 +43,23 @@ Use this entire-audit skill on this project, audit only.
 
 ### Muse
 
-Download this repository (**Code > Download ZIP**), place the folder in your Muse custom skills folder as `entire_audit`, then say:
+Do not paste the repository link or a file and expect Muse to obey it. Muse may block external instruction files. The skill must be installed locally first.
+
+1. Open a Muse chat.
+2. Paste this install request:
+
+```text
+Install the Entire Audit Skill from https://github.com/moayead2009/Entire-Audit-Skill as a local custom skill named entire_audit at ~/workspace/custom-skills/entire_audit. Include SKILL.md, skill.yaml, and references/sections-01-42.md and references/sections-43-70.md. Then verify skill_search finds entire_audit and report the total size. Do not run an audit yet.
+```
+
+3. Wait for Muse to confirm the skill is installed and findable.
+4. In your project chat, say:
 
 ```text
 Use entire_audit skill on this project, audit only.
 ```
+
+If Muse blocks copying the external files, ask it to create the local `entire_audit` skill from the repository structure and section headings, then verify it is findable before running any audit.
 
 ## Modes
 
