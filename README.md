@@ -1,4 +1,10 @@
+![Entire Audit Skill](assets/banner.png)
+
 # Entire Audit Skill
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Audit Only by Default](https://img.shields.io/badge/Default-AUDIT_ONLY-green.svg)](#modes)
+[![Sections](https://img.shields.io/badge/Coverage-Sections_0--70-purple.svg)](#repository-structure)
 
 **An exhaustive, evidence-based audit skill for AI coding agents.**
 
@@ -18,6 +24,10 @@ Entire Audit is built to prevent that:
 - **Rendered checks:** desktop, mobile, small mobile, and zoom, including layout, overflow, labels, focus, contrast, counts, prices, and copy against code and data.
 - **Honest gates:** blocked, deferred, and owner-decision items are never counted as done.
 - **Fix, then re-audit from zero:** two consecutive full clean passes on the same baseline before anything is called done or launch-ready.
+
+## How it works
+
+![How Entire Audit Works](assets/workflow.png)
 
 ## Quick start
 
@@ -78,6 +88,9 @@ Entire-Audit-Skill/
 |-- SKILL.md
 |-- skill.yaml
 |-- LICENSE
+|-- assets/
+|   |-- banner.png
+|   `-- workflow.png
 `-- references/
     |-- sections-01-42.md
     `-- sections-43-70.md
