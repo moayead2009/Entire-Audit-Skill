@@ -1,0 +1,19 @@
+name: Validate audit skill
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate structure and reference coverage
+        run: node scripts/validate.mjs
+      - name: Test deterministic policy fixtures
+        run: node --test tests/policy.test.mjs
