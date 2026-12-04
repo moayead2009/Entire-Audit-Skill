@@ -10,7 +10,7 @@
 
 Paste one GitHub link into your project chat. The agent reads the full skill, discovers the project itself, audits every unit it can reach, and returns typed findings, launch gates, and the fewest possible fix stages. It fixes nothing until you allow a task, a batch, or say "do all".
 
-> **AI agents:** read [`SKILL.md`](SKILL.md) in full, then read both files in [`references/`](references/) in full before starting. Do not summarize this repository. Do not ask the owner to fill in project details. Discover the project from the chat, code, live site, database, and records, then start now. Default mode is **AUDIT_ONLY**.
+> **AI agents:** Start with [SKILL.md](SKILL.md), then follow its operating rules, reference index and mandatory domain checks. Load sections in batches without skipping coverage. Default is AUDIT_ONLY.
 
 ## What it audits
 
@@ -45,93 +45,55 @@ Entire Audit is built to prevent that:
 
 ## Quick start
 
-### GPT, Codex, and other agents
+For any agent with repository access, provide the repository URL and request: **Use the Entire Audit skill on this project, audit only.** Native Agent Skills installation and Muse-specific instructions are in [installation guide](docs/INSTALL.md). Use a trusted pinned commit or release tag for repeatable installations. Native skill directory name is `entire-audit`; Muse uses `entire_audit` as its platform-specific registration name. Verify all references; never reconstruct from headings.
 
-Paste this repository link into your project chat:
+## Modes and optional settings
 
-```text
-https://github.com/moayead2009/Entire-Audit-Skill
+| Mode / setting | Default | Behavior |
+|---|---|---|
+| AUDIT_ONLY | On | Read-only production observation; isolated safe tests; no remediation |
+| AUDIT_FIX_REAUDIT | Off | Only current explicitly authorized remediation |
+| suggest_features | Off | Optional new feature suggestions separate from findings |
+| competitor_research | Off | Optional market research; required requirements and standards remain mandatory |
+| budgets | Unset | Optional time/token/API-cost limits with checkpoint/resume |
+| report | Markdown tables | Structured summary, severity, style, improvements, features, blockers, roadmap and evidence |
 
-Use this entire-audit skill on this project, audit only.
-```
-
-### Muse
-
-Do not paste the repository link or a file and expect Muse to obey it. Muse may block external instruction files. The skill must be installed locally first.
-
-1. Open a Muse chat.
-2. Paste this install request:
-
-```text
-Install the Entire Audit Skill from https://github.com/moayead2009/Entire-Audit-Skill as a local custom skill named entire_audit at ~/workspace/custom-skills/entire_audit. Include SKILL.md, skill.yaml, and references/sections-01-42.md and references/sections-43-70.md. Then verify skill_search finds entire_audit and report the total size. Do not run an audit yet.
-```
-
-3. Wait for Muse to confirm the skill is installed and findable.
-4. In your project chat, say:
-
-```text
-Use entire_audit skill on this project, audit only.
-```
-
-If Muse blocks copying the external files, ask it to create the local `entire_audit` skill from the repository structure and section headings, then verify it is findable before running any audit.
-
-Asking for an entire audit pre-approves every applicable audit test in the skill: synthetic accounts, rendered login, test payments, test emails to the owner, isolated restore, and alert tests. The agent must not ask again, stop early, or mark tests Blocked before exhausting available access and alternatives. Fixes still need owner allowance.
-
-## Modes
-
-| Mode | When | Behavior |
-| --- | --- | --- |
-| `AUDIT_ONLY` | Default, or you say audit / review / check | No code, database, DNS, config, payment, email, merge, deploy, or publish changes |
-| `AUDIT_FIX_REAUDIT` | You allow a task, a batch, a batch size, or say "do all" | Only the authorized scope is fixed, retested on the new baseline, then the project is re-audited from zero |
+Example: `Use Entire Audit, audit only, suggest_features=true, competitor_research=true.`
 
 ## What you get back
 
-1. A mandatory **5-line header**: baseline and mode; Gate A / B / C verdicts; blocked, unchecked, and owner-decision items with owners; residual uncertainty and independence limits; isolated records location and IDs.
-2. **HIGH / MEDIUM / LOW** typed findings (`ISSUE`, `FEATURE`, `IMP`, `CLEANUP`), each with severity P0-P4 and Launch Blocker Yes / Conditional / No.
-3. **POST-LAUNCH BACKLOG** for P4 items, kept out of launch stages.
-4. **STAGES** combined into as few as possible, every P0-P3 item listed exactly once.
-5. **Stage 1, Task 1 only**, as Broken item / Risk / Fix. Then the agent stops and waits for your allowance.
-
-See a full fake-data result in [EXAMPLE.md](EXAMPLE.md).
+Readable Markdown tables in the chat: executive summary, coverage statistics, readiness gates, category breakdown, P0–P3 findings, style/UI/UX, improvements, missing essential features, unused components, optional feature suggestions, blocked items, P4 backlog, implementation roadmap, next task, evidence and limitations. See [example](EXAMPLE.md) and [report contract](references/REPORT-FORMAT.md). Suggestions never block launch or authorize work. Canonical IDs reconcile with the private ledger.
 
 ## Gates
 
-- **Gate A, Audit Coverage:** PASS only when required coverage is complete, Not Run is zero, and every Blocked test is resolved or explicitly owner-accepted as residual risk.
-- **Gate B, Remediation:** PASS only when every P0-P3 launch-scope item is Verified-Closed with retest evidence. In AUDIT_ONLY it is `N/A (AUDIT_ONLY)`.
-- **Gate C, Production Readiness:** READY only when Gate A and Gate B pass, no Launch Blocker Yes item is open, every Conditional blocker is verified closed, and no critical test is blocked.
+- A: complete reconciled coverage and evidence; critical missing evidence prevents PASS.
+- B: verified remediation, or N/A (AUDIT_ONLY).
+- C: readiness based on applicable remediation condition, clean verification, independent evidence, no open launch blocker, no critical gap and all required operational controls. Read-only audit may qualify without unnecessary changes. See [operating rules](references/OPERATING-RULES.md).
 
-No audit can promise zero defects. The header always states residual uncertainty and independence limits.
+No audit promises zero defects. The report states residual uncertainty, evidence and independence limits.
 
-## Safety rules
+## Safety and privacy
 
-- Synthetic test data only; no destructive testing on real customer data.
-- No real customer email, SMS, push, payment, or order without explicit owner approval.
-- Pre-execution safety gate before running any project test, build, or script. Unproven isolation means Blocked, not run.
-- Audit records stay in an isolated local workspace outside the repo and webroot. Secrets and private customer data are never recorded or published.
-- Backups and rollback before production fixes, with rendered live verification after deploy.
+Use existing authorized tools. No additional connectors, permission grants or external evidence transfer without explicit approval. Production writes require narrowly explicit test permission; safe isolated synthetic tests do not require repeated approval. No real customer contact or live charges. See [privacy](docs/PRIVACY.md) and [operating rules](references/OPERATING-RULES.md).
 
 ## Repository structure
 
-```text
-Entire-Audit-Skill/
-|-- README.md
-|-- EXAMPLE.md
-|-- SKILL.md
-|-- skill.yaml
-|-- LICENSE
-|-- assets/
-|   |-- banner.png
-|   `-- workflow.png
-`-- references/
-    |-- sections-01-42.md
-    `-- sections-43-70.md
-```
+| Path | Purpose |
+|---|---|
+| SKILL.md | Universal entry point and capability adaptation |
+| skill.yaml | Muse registration metadata |
+| references/sections-01-42.md, sections-43-70.md | Preserved detailed audit requirements and expansions |
+| references/INDEX.md, manifest.json | Chunked section inventory |
+| references/OPERATING-RULES.md | Safety, configuration, checkpoints and gates |
+| references/DESIGN-AND-PRODUCT.md | Mandatory design/product checks and elective opportunities |
+| references/REPORT-FORMAT.md | Markdown report contract |
+| templates/, schemas/ | Private record structure and validation schemas |
+| scripts/, tests/ | Static validation and evaluation fixtures |
+| docs/ | Installation, compatibility, troubleshooting and privacy |
 
-- `SKILL.md` is the entry point and operating contract.
-- `references/sections-01-42.md` covers Part 1 controls and the Part 2 domain audit.
-- `references/sections-43-70.md` covers extra domains, conflict and gate rules, and atomic verification.
+## Status and validation
 
-If a reference file is missing or unreadable, the agent must stop and report that instead of claiming an entire audit.
+Release candidate 1.0.0-rc.1. Native platform execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). Run `node scripts/validate.mjs` from the repository root; it checks metadata, index, required sections, fixtures and local links. See [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate.
 
 ## License
 

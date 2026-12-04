@@ -1,0 +1,27 @@
+{
+  "skill_revision": "",
+  "project_baseline": "",
+  "scope": [],
+  "mode": "AUDIT_ONLY",
+  "configuration": {
+    "suggest_features": false,
+    "competitor_research": false,
+    "max_minutes": null,
+    "max_tokens": null,
+    "max_api_cost": null,
+    "production_write_tests": false
+  },
+  "completed_sections": [],
+  "remaining_sections": [],
+  "counts": {
+    "pass": 0,
+    "fail": 0,
+    "blocked": 0,
+    "not_run": 0,
+    "na": 0
+  },
+  "next_action": "",
+  "blockers": [],
+  "authorization_refs": [],
+  "record_ids": []
+}

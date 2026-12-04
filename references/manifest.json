@@ -1,0 +1,986 @@
+[
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 0 - Truth rules",
+    "start": 23,
+    "end": 42
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 1 - Freeze the baseline first",
+    "start": 43,
+    "end": 57
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 2 - Build the complete inventory from independent sources",
+    "start": 58,
+    "end": 72
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 3 - Coverage ledger: every unit by every test type",
+    "start": 73,
+    "end": 87
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 4 - Detailed checks",
+    "start": 88,
+    "end": 99
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 5 - Finding rules",
+    "start": 100,
+    "end": 114
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 6 - If mode is AUDIT_ONLY",
+    "start": 115,
+    "end": 128
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 7 - If mode is AUDIT_FIX_REAUDIT",
+    "start": 129,
+    "end": 145
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 8 - Independent re-audit loop",
+    "start": 146,
+    "end": 162
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 9 - Done Gate and canonical Gate A, B, and C verdicts",
+    "start": 163,
+    "end": 176
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 10 - Report format: owner format only",
+    "start": 177,
+    "end": 191
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 1 Section 11 - Forbidden shortcuts",
+    "start": 192,
+    "end": 211
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 1 - Primary objective",
+    "start": 212,
+    "end": 223
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 2 - Your responsibilities",
+    "start": 224,
+    "end": 236
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 3 - Mandatory operating rules",
+    "start": 237,
+    "end": 257
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 4 - Complete project discovery and inventory",
+    "start": 258,
+    "end": 269
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 5 - Exhaustive source code audit",
+    "start": 270,
+    "end": 282
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 6 - Software architecture and engineering assessment",
+    "start": 283,
+    "end": 295
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 7 - Complete functional and business logic audit",
+    "start": 296,
+    "end": 309
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 8 - Frontend, website style, and UI/UX audit",
+    "start": 310,
+    "end": 323
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 9 - Responsive design and cross-device compatibility",
+    "start": 324,
+    "end": 336
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 10 - Accessibility audit",
+    "start": 337,
+    "end": 349
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 11 - Text, content, language, and branding audit",
+    "start": 350,
+    "end": 362
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 12 - Complete administrative panel audit",
+    "start": 363,
+    "end": 376
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 13 - Complete cybersecurity audit",
+    "start": 377,
+    "end": 393
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 14 - Database, data storage, and data integrity audit",
+    "start": 394,
+    "end": 407
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 15 - Backup, disaster recovery, and business continuity",
+    "start": 408,
+    "end": 420
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 16 - Email, notifications, and communication systems",
+    "start": 421,
+    "end": 433
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 17 - Performance and resource optimization",
+    "start": 434,
+    "end": 446
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 18 - Reliability, monitoring, logging, and observability",
+    "start": 447,
+    "end": 459
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 19 - Background jobs, scheduled tasks, and automation",
+    "start": 460,
+    "end": 472
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 20 - Deployment, CI/CD, and environment management",
+    "start": 473,
+    "end": 486
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 21 - Domain, DNS, SSL, and public availability",
+    "start": 487,
+    "end": 498
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 22 - SEO, discoverability, and public presentation",
+    "start": 499,
+    "end": 510
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 23 - Privacy, legal, compliance, and commercial readiness",
+    "start": 511,
+    "end": 523
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 24 - Payment, billing, subscription, and financial workflows",
+    "start": 524,
+    "end": 537
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 25 - AI features and intelligent automation",
+    "start": 538,
+    "end": 550
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 26 - Testing and quality assurance",
+    "start": 551,
+    "end": 565
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 27 - Documentation and long-term maintainability",
+    "start": 566,
+    "end": 577
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 28 - Cost, efficiency, and resource waste",
+    "start": 578,
+    "end": 589
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 29 - Product completeness and missing features",
+    "start": 590,
+    "end": 602
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 30 - Competitor and industry benchmarking",
+    "start": 603,
+    "end": 616
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 31 - Customer support and operational readiness",
+    "start": 617,
+    "end": 628
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 32 - Final launch and public announcement readiness",
+    "start": 629,
+    "end": 640
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 33 - Audit execution methodology",
+    "start": 641,
+    "end": 653
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 34 - Audit coverage and progress tracking",
+    "start": 654,
+    "end": 666
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 35 - Evidence requirements",
+    "start": 667,
+    "end": 679
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 36 - Severity and priority classification",
+    "start": 680,
+    "end": 695
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 37 - Mandatory final report format",
+    "start": 696,
+    "end": 708
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 38 - Consolidated implementation roadmap",
+    "start": 709,
+    "end": 722
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 39 - Mandatory final verification gates",
+    "start": 723,
+    "end": 735
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 40 - Instructions for subsequent implementation",
+    "start": 736,
+    "end": 749
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 41 - Reference standards and research requirements",
+    "start": 750,
+    "end": 762
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Part 2 Section 42 - Final instructions",
+    "start": 763,
+    "end": 784
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 0 - Truth rules",
+    "start": 785,
+    "end": 791
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 1 - Freeze the baseline first",
+    "start": 792,
+    "end": 798
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 2 - Build the complete inventory from independent sources",
+    "start": 799,
+    "end": 805
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 3 - Coverage ledger: every unit by every test type",
+    "start": 806,
+    "end": 812
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 4 - Detailed checks",
+    "start": 813,
+    "end": 819
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 5 - Finding rules",
+    "start": 820,
+    "end": 826
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 6 - If mode is AUDIT_ONLY",
+    "start": 827,
+    "end": 833
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 7 - If mode is AUDIT_FIX_REAUDIT",
+    "start": 834,
+    "end": 840
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 8 - Independent re-audit loop",
+    "start": 841,
+    "end": 847
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 9 - Done Gate and canonical Gate A, B, and C verdicts",
+    "start": 848,
+    "end": 854
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 10 - Report format: owner format only",
+    "start": 855,
+    "end": 861
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 1 Section 11 - Forbidden shortcuts",
+    "start": 862,
+    "end": 868
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 1 - Primary objective",
+    "start": 869,
+    "end": 875
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 2 - Your responsibilities",
+    "start": 876,
+    "end": 882
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 3 - Mandatory operating rules",
+    "start": 883,
+    "end": 889
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 4 - Complete project discovery and inventory",
+    "start": 890,
+    "end": 896
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 5 - Exhaustive source code audit",
+    "start": 897,
+    "end": 903
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 6 - Software architecture and engineering assessment",
+    "start": 904,
+    "end": 910
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 7 - Complete functional and business logic audit",
+    "start": 911,
+    "end": 917
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 8 - Frontend, website style, and UI/UX audit",
+    "start": 918,
+    "end": 924
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 9 - Responsive design and cross-device compatibility",
+    "start": 925,
+    "end": 931
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 10 - Accessibility audit",
+    "start": 932,
+    "end": 938
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 11 - Text, content, language, and branding audit",
+    "start": 939,
+    "end": 945
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 12 - Complete administrative panel audit",
+    "start": 946,
+    "end": 952
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 13 - Complete cybersecurity audit",
+    "start": 953,
+    "end": 959
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 14 - Database, data storage, and data integrity audit",
+    "start": 960,
+    "end": 966
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 15 - Backup, disaster recovery, and business continuity",
+    "start": 967,
+    "end": 973
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 16 - Email, notifications, and communication systems",
+    "start": 974,
+    "end": 980
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 17 - Performance and resource optimization",
+    "start": 981,
+    "end": 987
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 18 - Reliability, monitoring, logging, and observability",
+    "start": 988,
+    "end": 994
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 19 - Background jobs, scheduled tasks, and automation",
+    "start": 995,
+    "end": 1001
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 20 - Deployment, CI/CD, and environment management",
+    "start": 1002,
+    "end": 1008
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 21 - Domain, DNS, SSL, and public availability",
+    "start": 1009,
+    "end": 1015
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 22 - SEO, discoverability, and public presentation",
+    "start": 1016,
+    "end": 1022
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 23 - Privacy, legal, compliance, and commercial readiness",
+    "start": 1023,
+    "end": 1029
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 24 - Payment, billing, subscription, and financial workflows",
+    "start": 1030,
+    "end": 1036
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 25 - AI features and intelligent automation",
+    "start": 1037,
+    "end": 1043
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 26 - Testing and quality assurance",
+    "start": 1044,
+    "end": 1050
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 27 - Documentation and long-term maintainability",
+    "start": 1051,
+    "end": 1057
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 28 - Cost, efficiency, and resource waste",
+    "start": 1058,
+    "end": 1064
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 29 - Product completeness and missing features",
+    "start": 1065,
+    "end": 1071
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 30 - Competitor and industry benchmarking",
+    "start": 1072,
+    "end": 1080
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 31 - Customer support and operational readiness",
+    "start": 1081,
+    "end": 1087
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 32 - Final launch and public announcement readiness",
+    "start": 1088,
+    "end": 1094
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 33 - Audit execution methodology",
+    "start": 1095,
+    "end": 1101
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 34 - Audit coverage and progress tracking",
+    "start": 1102,
+    "end": 1108
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 35 - Evidence requirements",
+    "start": 1109,
+    "end": 1115
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 36 - Severity and priority classification",
+    "start": 1116,
+    "end": 1122
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 37 - Mandatory final report format",
+    "start": 1123,
+    "end": 1129
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 38 - Consolidated implementation roadmap",
+    "start": 1130,
+    "end": 1136
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 39 - Mandatory final verification gates",
+    "start": 1137,
+    "end": 1143
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 40 - Instructions for subsequent implementation",
+    "start": 1144,
+    "end": 1150
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 41 - Reference standards and research requirements",
+    "start": 1151,
+    "end": 1157
+  },
+  {
+    "file": "references/sections-01-42.md",
+    "heading": "Expansion Part 2 Section 42 - Final instructions",
+    "start": 1158,
+    "end": 1164
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "43. Finding, stage, and change lifecycle control",
+    "start": 21,
+    "end": 45
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "44. Every file, account, service, and external surface",
+    "start": 46,
+    "end": 66
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "45. Admin configurability and operations control",
+    "start": 67,
+    "end": 86
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "46. AI features, automation, RAG, and agent systems",
+    "start": 87,
+    "end": 106
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "47. Analytics, product completeness, and commercial readiness",
+    "start": 107,
+    "end": 125
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "48. Fraud, abuse, capacity, failure, and endurance testing",
+    "start": 126,
+    "end": 146
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "49. Standards, research, and readiness scoring",
+    "start": 147,
+    "end": 163
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "50. Documentation and maintainability proof",
+    "start": 164,
+    "end": 207
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "51. Atomic test coverage and evidence binding",
+    "start": 208,
+    "end": 246
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "52. Combination testing and criticality",
+    "start": 247,
+    "end": 268
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "53. Source-code execution coverage",
+    "start": 269,
+    "end": 286
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "54. Advanced testing methodologies",
+    "start": 287,
+    "end": 313
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "55. Automated test quality and suppression audit",
+    "start": 314,
+    "end": 331
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "56. Requirements traceability",
+    "start": 332,
+    "end": 344
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "57. Cross-component and end-to-end workflow testing",
+    "start": 345,
+    "end": 358
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "58. Complete state-transition testing",
+    "start": 359,
+    "end": 372
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "59. Independent expected results and oracle control",
+    "start": 373,
+    "end": 386
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "60. Formal threat modelling and standards mapping",
+    "start": 387,
+    "end": 402
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "61. Project-specific test expansion",
+    "start": 403,
+    "end": 417
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "62. Isolated persistent machine-readable records",
+    "start": 418,
+    "end": 437
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "63. Dependency-based regression and change impact",
+    "start": 438,
+    "end": 454
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "64. Genuinely independent verification and blind packet",
+    "start": 455,
+    "end": 480
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "65. Objective completion gates - exact enums and rules",
+    "start": 481,
+    "end": 525
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "66. Continuous regression protection",
+    "start": 526,
+    "end": 544
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "67. Production environment parity",
+    "start": 545,
+    "end": 559
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "68. Measurable acceptance criteria",
+    "start": 560,
+    "end": 573
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "69. Coverage verification and N/A audit",
+    "start": 574,
+    "end": 591
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "70. Residual uncertainty and honest assurance",
+    "start": 592,
+    "end": 630
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 43 - Finding, stage, and change lifecycle control",
+    "start": 631,
+    "end": 664
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 44 - Every file, account, service, and external surface",
+    "start": 665,
+    "end": 698
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 45 - Admin configurability and operations control",
+    "start": 699,
+    "end": 730
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 46 - AI features, automation, RAG, and agent systems",
+    "start": 731,
+    "end": 761
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 47 - Analytics, product completeness, and commercial readiness",
+    "start": 762,
+    "end": 793
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 48 - Fraud, abuse, capacity, failure, and endurance testing",
+    "start": 794,
+    "end": 823
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 49 - Standards, research, and readiness scoring",
+    "start": 824,
+    "end": 849
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 50 - Documentation and maintainability proof",
+    "start": 850,
+    "end": 876
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 51 - Atomic test coverage and evidence binding",
+    "start": 877,
+    "end": 911
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 52 - Combination testing and criticality",
+    "start": 912,
+    "end": 942
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 53 - Source-code execution coverage",
+    "start": 943,
+    "end": 968
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 54 - Advanced testing methodologies",
+    "start": 969,
+    "end": 1003
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 55 - Automated test quality and suppression audit",
+    "start": 1004,
+    "end": 1031
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 56 - Requirements traceability",
+    "start": 1032,
+    "end": 1055
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 57 - Cross-component and end-to-end workflow testing",
+    "start": 1056,
+    "end": 1079
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 58 - Complete state-transition testing",
+    "start": 1080,
+    "end": 1103
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 59 - Independent expected results and oracle control",
+    "start": 1104,
+    "end": 1125
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 60 - Formal threat modelling and standards mapping",
+    "start": 1126,
+    "end": 1152
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 61 - Project-specific test expansion",
+    "start": 1153,
+    "end": 1176
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 62 - Isolated persistent machine-readable records",
+    "start": 1177,
+    "end": 1205
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 63 - Dependency-based regression and change impact",
+    "start": 1206,
+    "end": 1230
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 64 - Genuinely independent verification and blind packet",
+    "start": 1231,
+    "end": 1261
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 65 - Objective completion gates - exact enums and rules",
+    "start": 1262,
+    "end": 1308
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 66 - Continuous regression protection",
+    "start": 1309,
+    "end": 1331
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 67 - Production environment parity",
+    "start": 1332,
+    "end": 1357
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 68 - Measurable acceptance criteria",
+    "start": 1358,
+    "end": 1383
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 69 - Coverage verification and N/A audit",
+    "start": 1384,
+    "end": 1408
+  },
+  {
+    "file": "references/sections-43-70.md",
+    "heading": "Expansion Section 70 - Residual uncertainty and honest assurance",
+    "start": 1409,
+    "end": 1437
+  }
+]

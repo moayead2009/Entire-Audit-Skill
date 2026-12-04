@@ -1,49 +1,87 @@
-# Example Audit Result (Fake Data)
+# Example report — fictional shop, no real data
 
-This is a made-up example for a fake project named **ShopDemo**. It shows the exact result shape. No real project, customer, or data is used.
+## Executive summary
+| Field | Value |
+|---|---|
+| Project / baseline | Synthetic Shop / fake-commit / test environment |
+| Mode | AUDIT_ONLY |
+| Blocked / unchecked / owner decisions | 1 / 1 / 0 |
+| Independence | Same-agent only; no assurance of zero defects |
+| Records | Private example workspace; INV-001, LED-001, EV-001–010 |
 
-```text
-Baseline/mode: ShopDemo live v1.4.2 / repo main a1b2c3d, same tree, 2026-01-15, AUDIT_ONLY
-Gates: Gate A INCOMPLETE; Gate B N/A (AUDIT_ONLY); Gate C NOT READY
-Blocked/unchecked/owner decisions: 2 blocked (ISSUE-004 payment provider, owner: ShopDemo admin; FEATURE-002 refund policy, owner: business owner), 1 unchecked (restore test)
-Residual uncertainty/independence: same-agent audit, not independent verification; no audit can prove zero defects
-Records: isolated local audit workspace, inventory INV-001, ledger LED-001, evidence EV-001 to EV-184, findings FIN-001
-```
+## Audit statistics
+| Total | Required | Pass | Fail | Blocked | Not Run | N/A | Executed coverage |
+|---|---|---|---|---|---|---|---|
+| 14 | 12 | 8 | 2 | 1 | 1 | 2 | 83.3% |
 
-## HIGH
+## Launch readiness
+| Gate | Verdict | Reason |
+|---|---|---|
+| A | INCOMPLETE | Noncritical blocked and Not Run |
+| B | N/A (AUDIT_ONLY) | No changes |
+| C | NOT READY | Open launch blocker |
 
-1. [ISSUE-001 | P0 | Launch Blocker: Yes] A customer can open another customer's order by changing the order number in the URL.
-2. [ISSUE-002 | P1 | Launch Blocker: Yes] Checkout shows $49.00, but the payment provider charges $54.00 after tax is added twice.
-3. [FEATURE-001 | P1 | Launch Blocker: Conditional] Password reset email has no expiry time shown, and old reset links still work after a new one is requested.
+## Category breakdown
+| Category | Required | Pass | Fail | Blocked | Not Run | N/A | Findings |
+|---|---|---|---|---|---|---|---|
+| Security | 4 | 3 | 1 | 0 | 0 | 0 | ISSUE-001 |
+| UI/admin | 4 | 3 | 1 | 0 | 0 | 0 | IMP-001 |
+| Operations | 4 | 2 | 0 | 1 | 1 | 0 | None |
+| Other absent | 0 | 0 | 0 | 0 | 0 | 2 | None |
 
-## MEDIUM
+## Critical P0
+| ID | Location | Finding | Blocker | Status | Evidence | Fix |
+|---|---|---|---|---|---|---|
+| ISSUE-001 | Orders | Synthetic cross-account access | Yes | Open | EV-001 | Server ownership check |
 
-4. [ISSUE-003 | P2 | Launch Blocker: No] Admin orders list stops at 100 orders with no search or next page, so older orders are hidden.
-5. [ISSUE-004 | P2 | Launch Blocker: Conditional] [BLOCKED] Payment webhook retry could not be tested because the provider test account was locked.
-6. [IMP-001 | P2 | Launch Blocker: No] Product images load at full size on mobile and slow the home page.
+## High P1
+None.
+## Medium P2
+None.
+## Low P3
+| ID | Location | Finding | Blocker | Status | Evidence | Fix |
+|---|---|---|---|---|---|---|
+| IMP-001 | Admin | Inconsistent button hierarchy | No | Open | EV-002 | Apply existing design tokens |
 
-## LOW
+## Style and UI/UX
+| ID | Location | Improvement |
+|---|---|---|
+| IMP-001 | Admin | Standardize buttons |
 
-7. [ISSUE-005 | P3 | Launch Blocker: No] Footer year is hard-coded to last year.
-8. [CLEANUP-001 | P3 | Launch Blocker: No] Two unused test pages are still reachable from the sitemap.
+## General improvements
+IMP-001 (cross-reference only).
+## Missing essential features
+None identified within example scope.
+## Unused components
+None identified within example scope.
+## Optional feature suggestions
+| ID | Feature | Benefit | Complexity / cost | Risk / metric |
+|---|---|---|---|---|
+| SUGGESTION-001 | Dark mode | Medium: user comfort | Medium / unknown | Contrast regression / usage |
+Optional module enabled for this example; no gate impact.
+## Blocked / unverified
+| ID | Status | Blocker / attempts | Owner | Next |
+|---|---|---|---|---|
+| T-011 | Blocked | Test alert sink unavailable; alternative mock insufficient | Ops | Restore sink |
+| T-012 | Not Run | Budget exhausted | Auditor | Resume checkpoint |
 
-## POST-LAUNCH BACKLOG
+## Post-launch backlog
+None.
+## Roadmap
+| Stage | Objective | IDs | Status |
+|---|---|---|---|
+| 1 | Critical security | ISSUE-001 | Awaiting approval |
+| 2 | Admin UI | IMP-001 | Pending |
 
-1. [FEATURE-002 | P4 | Launch Blocker: No] [OWNER DECISION] Add gift cards after launch, once the refund policy is decided.
-2. [IMP-002 | P4 | Launch Blocker: No] Add dark mode.
+## Next task
+| Field | Value |
+|---|---|
+| Stage 1 / Task 1 | ISSUE-001 |
+| Broken item | Cross-account order access |
+| Risk | Unauthorized synthetic order access |
+| Fix | Server-side ownership authorization |
+| Verification | Two synthetic accounts, positive and negative access checks |
+| Authorization | Awaiting approval |
 
-## STAGES
-
-**Stage 1:** ISSUE-001, ISSUE-002, FEATURE-001, ISSUE-004
-
-**Stage 2:** ISSUE-003, IMP-001, ISSUE-005, CLEANUP-001
-
-## Stage 1, Task 1
-
-**Broken item:** [ISSUE-001] A customer can open another customer's order by changing the order number in the URL.
-
-**Risk:** Private names, addresses, and order details can leak to any signed-in customer.
-
-**Fix:** Check order ownership on the server for every order page and API response, return 404 for other customers' orders, then retest with two synthetic customer accounts.
-
-Waiting for your allowance. Allow this task, allow a batch, give a batch size, or say "do all".
+## Evidence and limitations
+Fictional evidence IDs only. Resume T-012; resolve T-011; no actual execution or real data.

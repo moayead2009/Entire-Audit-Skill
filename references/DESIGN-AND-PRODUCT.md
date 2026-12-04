@@ -1,0 +1,13 @@
+# Design quality and product opportunities
+
+Mandatory supplement to Part 2 Sections 8–12, 29–30; preserves all original checks.
+
+## Visual design and usability (mandatory)
+Inventory each public, authenticated and admin surface, including email templates, dialogs and all states. Inspect real rendered views on relevant desktop, tablet, mobile, small mobile, landscape, zoom, light/dark and RTL. Check visual hierarchy, alignment, spacing rhythm, density, typography scale, color palette, contrast, whitespace, icons, imagery, branding, design tokens, component consistency, responsive navigation, discoverability, copy clarity, affordances, feedback, empty/error/loading states, keyboard/touch and workflow friction. Compare actual UI against existing design system and product audience; do not impose subjective redesign or invent brand requirements.
+Record page/route, role, viewport/browser, state, screenshot/DOM reference, observed behavior, expected standard or design rationale, user impact, proposed improvement, severity and retest. Distinguish measurable defect/accessibility failure (ISSUE) from subjective design improvement (IMP); mark unrendered surfaces Not Run or Blocked. Never assert attractiveness or modernity from code alone. Assess admin UI just as rigorously.
+
+## Product completeness (mandatory)
+Trace advertised, contracted, regulatory, core user and admin workflows to implemented and verified functionality. Missing essential functionality => FEATURE with launch impact, evidence and acceptance criteria; broken promised functionality => ISSUE when implementation exists. Existing workflow improvement => IMP; obsolete components => CLEANUP only after dependency/use verification. Avoid speculative requirements.
+
+## Optional opportunities
+When suggest_features=true, generate relevant optional SUGGESTION IDs based on proven product gaps, user personas, feedback (sanitized), business objectives and existing functionality. When competitor_research=true, compare relevant competitors using dated primary sources, with URL, scope, region and caveats. Never copy unsupported competitor marketing claims or turn optional features into requirements. Competitor research alone may be reported even if suggestions disabled, with no invented suggestions. For each suggestion: feature, target user, rationale, benefit/business value (high/medium/low with reasoning), complexity (high/medium/low with assumptions), dependencies, estimated cost range or unknown, privacy/security/accessibility risks, success metric and priority. Keep suggestions out of gates and fix stages until explicit adoption. If disabled, show Disabled, not Pass. Never implement them automatically.

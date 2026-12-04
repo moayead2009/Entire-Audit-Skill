@@ -1,0 +1,3 @@
+# Contributing
+
+Suggestions and pull requests are welcome; the maintainer retains approval and merge control. Fork and create a branch; describe the change, affected section IDs, evidence and regression impact. Preserve every applicable audit requirement and authorization boundary. Update reference index and manifest if line ranges change, examples and changelog. Run node scripts/validate.mjs; add evaluation scenarios and report actual execution results. Do not submit customer records, credentials or private findings. Public contributors receive no direct write access by submitting a PR. Maintainer may decline changes.

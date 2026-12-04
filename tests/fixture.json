@@ -1,0 +1,41 @@
+{
+  "project": "Synthetic Shop",
+  "baseline": "fake-commit",
+  "counts": {
+    "pass": 8,
+    "fail": 2,
+    "blocked": 1,
+    "not_run": 1,
+    "na": 2
+  },
+  "findings": [
+    {
+      "id": "ISSUE-001",
+      "type": "ISSUE",
+      "severity": "P0",
+      "launch_blocker": "Yes",
+      "summary": "Synthetic order authorization flaw"
+    },
+    {
+      "id": "IMP-001",
+      "type": "IMP",
+      "severity": "P3",
+      "launch_blocker": "No",
+      "summary": "Synthetic admin visual inconsistency"
+    }
+  ],
+  "optional_suggestions": [
+    {
+      "id": "SUGGESTION-001",
+      "feature": "Optional dark mode"
+    }
+  ],
+  "expected": {
+    "required": 12,
+    "total": 14,
+    "executed": 10,
+    "gate_a": "INCOMPLETE",
+    "gate_b": "N/A (AUDIT_ONLY)",
+    "gate_c": "NOT READY"
+  }
+}

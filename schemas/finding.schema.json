@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(ISSUE|FEATURE|IMP|CLEANUP)-[0-9]+$"
+    },
+    "type": {
+      "enum": [
+        "ISSUE",
+        "FEATURE",
+        "IMP",
+        "CLEANUP"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ]
+    },
+    "launch_blocker": {
+      "enum": [
+        "Yes",
+        "Conditional",
+        "No"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "test_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "acceptance": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "severity",
+    "launch_blocker",
+    "status",
+    "summary",
+    "evidence_ids",
+    "test_ids"
+  ],
+  "additionalProperties": true
+}

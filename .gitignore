@@ -1,0 +1,6 @@
+audit-records/
+.audit/
+.env
+.env.*
+!.env.example
+node_modules/

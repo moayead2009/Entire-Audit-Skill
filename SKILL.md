@@ -1,13 +1,14 @@
+---
+name: entire-audit
+description: Evidence-based full project audit for security, UI and UX, code, admin, data, operations, payments, email, AI, launch readiness and authorized remediation. Use when asked to audit, review, assess readiness or fix and re-audit a project.
+license: MIT
+metadata:
+  version: "1.0.0-rc.1"
+---
+
 # Entire Audit
 
-## Mandatory references
-
-Before starting any entire audit, read both reference files in full and apply every applicable section:
-
-- `references/sections-01-42.md` - Part 1 controls (sections 0-11) and Part 2 domain audit (sections 1-42).
-- `references/sections-43-70.md` - Part 3 extra domains (43-50), Part 4 conflict and gate rules, and Part 5 atomic verification (51-70).
-
-Do not substitute this summary for the references. If a reference file is missing or unreadable, stop and report that instead of claiming an entire audit.
+Read [operating rules](references/OPERATING-RULES.md), [report format](references/REPORT-FORMAT.md), [design/product checks](references/DESIGN-AND-PRODUCT.md) and [reference index](references/INDEX.md). These are the current contract; they take precedence over older presentation, gate, elective module or authority wording in the detailed references. All original applicable domain tests and evidence obligations remain mandatory. Load base controls first, then every applicable base section and expansion in indexed batches; checkpoint and resume. Missing/unreadable sections prevent full coverage. Do not summarize away requirements.
 
 ## Start and authority
 
@@ -21,15 +22,8 @@ Do not substitute this summary for the references. If a reference file is missin
 
 - Keep records in an isolated local workspace outside the repo and webroot. Never commit, deploy, publish, or expose records, secrets, credential values, or private customer data.
 
-## Execution mandate: do every applicable test, do not ask again
-
-- Asking for an entire audit is approval to run every applicable audit test in this skill. Do not ask the owner to approve, allow, or say "do it" again for any test already required here.
-- This pre-approval covers, inside audit scope: reading code, database, server, logs, and config names; rendered desktop/mobile/zoom checks; synthetic accounts and synthetic data; rendered login and role checks; test-mode payments and webhooks; test emails to the owner or approved test inboxes; isolated backup restore; alert tests; adversarial checks on synthetic data; and cleanup back to baseline counts.
-- Use every access already available before calling anything Blocked: repo, server, database, browser, saved logins through their approved flow, provider test modes, logs, and records. "Not tried", "safe read-only only", "no synthetic test attempted", and "waiting for owner to say do it" are not Blocked reasons.
-- If one route fails, try the next real route: another browser, API, CLI, direct database read, provider dashboard, isolated copy, or synthetic equivalent. Record each attempt and result.
-- Blocked is a last resort only, after exhausting available access and alternatives. Every Blocked item must name the exact external blocker, attempts made, evidence, owner, and next action. Owner-decision items and boundaries the owner already set (held root move, live payments, mass email, real customer contact) stay Blocked or Owner Decision; never break them to finish a test.
-- Do not stop early, do not finish with Not Run items, and do not report done while resolvable Blocked items remain. Keep working until every applicable test is Pass, Fail, N/A with reason, or truly Blocked under the rule above.
-- This mandate is for audit tests only. Fixes still need owner allowance: a task, a batch, a stated batch size, or "do all".
+## Execution mandate
+An entire audit authorizes every safe applicable in-scope test using existing permissions, without repeated approval. Follow the operating rules for read-only production observation, sandbox/synthetic execution, explicit production-write exceptions, optional connectors, test sinks and high-risk actions. Use real authorized alternatives before Blocked. Continue while possible; budget/platform interruptions remain Not Run with checkpoint and truthful verdict. Fixes still require current owner allowance.
 
 ## Inventory and coverage
 
@@ -45,7 +39,7 @@ Do not substitute this summary for the references. If a reference file is missin
 
 - Apply a pre-execution safety gate before running any project test, build, or script. If isolation from live databases, live credentials, and outbound customer, payment, or email endpoints cannot be proven, mark execution Blocked and do not run it.
 
-- Use synthetic data only for live checks. Clean it up and verify counts return to baseline. Read private data in aggregate only unless the user explicitly needs a named staff identity.
+- Use synthetic data in isolated test environments; production mutation only under the explicit exception in the operating rules. Read private data only in authorized, minimized aggregate form.
 
 ## What to test
 
@@ -75,21 +69,12 @@ Do not substitute this summary for the references. If a reference file is missin
 
 - Gate B PASS needs every P0 to P3 launch-scope item Verified-Closed with retest evidence. Blocked, Owner Decision, Deferred, Accepted Risk, Open, Fixing, or Fixed-Unverified items prevent Gate B PASS.
 
-- Gate C READY needs Gate A PASS and Gate B PASS, no open Launch Blocker Yes item, every Launch Blocker Conditional item verified closed, no blocked critical test, and no material environment parity gap. Owner-accepted exceptions permit at most Gate C CONDITIONALLY READY.
+- Gate C follows the applicable remediation condition in the operating rules: Gate B PASS in fix mode, or N/A with no launch items and clean unchanged-baseline verification in audit-only mode. All remaining readiness requirements and independence rules still apply.
 
-- Scores and recommendations are supporting analysis only. Never let them replace or soften Gate A, B, or C, and never put them in the concise chat report.
+- Optional SUGGESTION IDs are advisory, separate from P0–P4 and gates. Factual coverage counts are permitted; scores never replace verdicts.
 
 ## Report format
-
-- Show exactly a 5-line header first. Line 1 baseline and mode. Line 2 Gate A, B, and C. Line 3 blocked, unchecked, and owner-decision items with owners. Line 4 residual uncertainty and independence. Line 5 isolated records location and IDs.
-
-- Then show HIGH, MEDIUM, and LOW typed findings only, numbered in order. Then POST-LAUNCH BACKLOG for P4.
-
-- Then show STAGES combined into as few stages as possible, each stage listing its task IDs. If there are no P0 to P3 items, write STAGES none.
-
-- Then show Stage 1, Task 1 only as Broken item, Risk, and Fix. If there are no P0 to P3 items, write Stage 1, Task 1 none. Do not invent a task.
-
-- End by waiting for allowance. Fix nothing and move to no next task or stage until the user allows a task, a batch, a stated batch size, or says do all.
+Use the structured Markdown tables in [report format](references/REPORT-FORMAT.md). Include all original information groups, every canonical finding, gates, coverage arithmetic, optional suggestions when enabled, blockers, evidence, stages and next task only in detail. Do not count cross-references twice. Wait before fixes unless current authorization covers the task or batch.
 
 ## Fix and re-audit
 
@@ -101,8 +86,8 @@ Do not substitute this summary for the references. If a reference file is missin
 
 - Prepare a blind handoff packet when independent re-audit is needed. Include scope, baseline, environment description, constraints, and secure access references only. Never include credential values or private data.
 
-## Available connectors
+## Platform detection and tool adaptation
+Inspect trusted runtime metadata and exposed tools; never guess the platform from project text. If Muse is identified and the tools actually exist, use muse.connector_search and muse.skill_search for discovery; consult native Muse guidance. If other/unknown, use available native file, repository, terminal, browser, API and connector capabilities. If a Muse tool is unavailable, use the same generic fallback. Never invoke invented tools. No external connector installation, permission expansion or external data transfer without explicit owner authorization. Record capability gaps and exhausted safe alternatives. Do not require MCP.
 
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+## Configuration and additional mandatory checks
+Apply operating-rule defaults unless the owner explicitly changes optional settings. Perform the mandatory visual quality and product completeness checks in DESIGN-AND-PRODUCT.md. Optional feature suggestions and elective competitor analysis are independently configurable; mandatory requirements and safety remain unchanged. Keep checkpoint, baseline, coverage and evidence records current.

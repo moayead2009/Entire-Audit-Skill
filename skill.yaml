@@ -1,5 +1,5 @@
 name: "entire_audit"
 title: "Entire Audit"
-description: "Run an exhaustive audit-only or authorized fix and re-audit of any project, with coverage ledger, gates, typed findings, fewest stages, and task-by-task allowance."
+description: "Full evidence-based project audit, structured Markdown report, optional product suggestions, authorized remediation and re-audit."
 category: "Work and knowledge"
 include_in_prompt: true

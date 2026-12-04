@@ -1,0 +1,57 @@
+# Markdown report contract
+
+Render in the conversation, using Markdown headings and tables (not raw HTML, not an obligatory file). Preserve all findings and canonical IDs; use repeated tables by priority if long. Escape vertical bars, keep cells concise, reference private evidence IDs rather than exposing sensitive data. Never invent counts, pass states or examples in a real report.
+
+## 1. Executive summary
+| Field | Value |
+|---|---|
+| Project / scope / environment | actual |
+| Baseline / skill revision / date / mode | actual |
+| Blocked / unchecked / owner decisions | counts and IDs, owners |
+| Residual uncertainty / independence | actual |
+| Private records location / IDs | actual |
+
+## 2. Audit statistics
+| Total | Required | Pass | Fail | Blocked | Not Run | N/A | Executed coverage |
+Use actual counts: required=Pass+Fail+Blocked+Not Run; total=required+N/A; executed coverage=(Pass+Fail)/required. Disabled elective modules separate, not tests. Show finding totals by unique ID, P0–P4 and type; suggestions separately. No unvalidated readiness scores.
+
+## 3. Launch readiness
+| Gate | Exact verdict | Evidence / reason / conditions |
+Rows A, B, C. Use operating rules.
+
+## 4. Audit category breakdown
+| Category | Required | Pass | Fail | Blocked | Not Run | N/A | Finding IDs |
+Include all applicable categories, explicitly absent ones, and optional module states. Use disjoint primary category assignments for totals.
+
+## 5–8. Findings by severity
+Four sections: Critical P0; High P1; Medium P2; Low P3.
+| ID / type | Category / location | Finding / impact | Launch blocker | Status | Evidence | Proposed fix |
+List every P0–P3 once here. Empty => None. Use stable IDs, actual statuses, evidence and reproducible acceptance criteria in records.
+
+## 9–12. Focus views
+Style/UI/UX; general improvements; missing essential features; unused components.
+| Finding ID | Location | Summary / proposed action |
+Reference canonical IDs only; no duplicate count. Include all applicable findings including P4 cross-references.
+
+## 13. Optional feature suggestions
+| SUGGESTION ID | Feature / user | Benefit / business value | Complexity / cost | Dependencies / risk | Evidence / success metric |
+Disabled or none when appropriate. No gates, no remediation tasks without adoption.
+
+## 14. Blocked / unverified / owner decisions
+| Test or finding ID | Status | Attempts and exact blocker | Owner | Next action |
+Include Not Run and checkpoint if incomplete. Record no invented owner; use responsible role or unknown.
+
+## 15. Post-launch backlog
+| ID | Type | P4 item | Rationale |
+P4 only; suggestions remain separate.
+
+## 16. Implementation roadmap
+| Stage | Objective | Task IDs | Dependencies | Status |
+Fewest practical stages, ordered by severity and dependencies, every P0–P3 launch-scope ID exactly once. No invented tasks. STAGES: none when empty.
+
+## 17. Next task
+| Field | Details |
+Rows: stage/task ID, broken item, risk, proposed fix, verification criteria, authorization status. Only next task in detail. If no tasks: Stage 1, Task 1: none. Respect explicit batch allowance; otherwise pause before changes.
+
+## 18. Evidence and limitations
+Summarize safe evidence references, records location, baseline parity, independent verification, applicable residual risks and resume checkpoint. Keep full sensitive records private. Include actual platform limitations. Final report remains incomplete if required tests were not run.

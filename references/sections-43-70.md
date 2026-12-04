@@ -1,8 +1,12 @@
 # Entire Audit Sections 43-70
 
+## Current operating contract (release candidate)
+The root [SKILL.md](../SKILL.md) and [operating rules](OPERATING-RULES.md) govern execution, authority, configuration, gates and report presentation. The detailed domain and evidence requirements in this reference remain mandatory. Where older wording below refers to the five-line report, use the structured Markdown report with the same five information groups; where it requires Gate B PASS for Gate C, apply the explicit audit-only readiness branch in the operating rules. Optional suggestions and elective competitor research follow the configuration there. Never weaken required product/compliance checks, evidence, or safety. A budget pause is incomplete, never done. Read the relevant base section and its expansion before testing, including all applicable sections over the full audit.
+
+
 These sections are mandatory. They strengthen the inventory, coverage ledger,
 atomic tests, evidence, findings, stages, and gates. They do not replace the
-owner output format: 5-line header, HIGH / MEDIUM / LOW typed items,
+owner output format: Markdown summary with five information groups, HIGH / MEDIUM / LOW typed items,
 POST-LAUNCH BACKLOG for P4, fewest combined stages with tasks, then Stage 1
 Task 1 as Broken item / Risk / Fix. Wait for owner allowance before fixing or
 moving to the next task or stage, unless the owner explicitly gave a batch
@@ -152,7 +156,7 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
   evidence, and findings. A standard name alone is not a pass.
 - Readiness scoring, if used, is evidence-based by category and must explain
   blocked/unverified handling. A high average must not hide a launch blocker.
-  Scores never replace Gate A/B/C and never appear in concise chat.
+  Scores never replace Gate A/B/C and never substitute for gate verdicts in chat.
 - Evidence: source list with dates, requirement-to-test mapping, scoring
   criteria if used, and unresolved standard gaps as typed items or residual
   uncertainty.
@@ -178,7 +182,7 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
 # Part 4 - Conflict, Authority, and Gate Rules
 
 - Owner format and allowance rule govern chat output and execution order:
-  5-line header, HIGH / MEDIUM / LOW, POST-LAUNCH BACKLOG, fewest stages,
+  Markdown summary with five information groups, HIGH / MEDIUM / LOW, POST-LAUNCH BACKLOG, fewest stages,
   Stage 1 Task 1 Broken item / Risk / Fix, then wait. Batch size or "do all"
   authorizes only that batch continuously within safety limits.
 - AUDIT_ONLY makes no implementation changes. If the owner allows a task after
@@ -428,7 +432,7 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
   messages, full payment data, or unnecessary personal data. Use synthetic or
   sanitized evidence and reference secret names/locations only.
 - The concise chat report still shows the exact records location and record IDs
-  in the 5-line header. Detailed records are not dumped into chat unless the
+  in the Markdown summary with five information groups. Detailed records are not dumped into chat unless the
   owner asks.
 
 ## 63. Dependency-based regression and change impact
@@ -506,7 +510,7 @@ regression complete, and regression protection added where technically
 possible. Blocked, Owner Decision, Deferred, Accepted Risk, Open, Fixing, or
 Fixed-Unverified launch-scope items prevent Gate B PASS.
 
-Gate C READY requires Gate A PASS and Gate B PASS, no open Launch Blocker Yes
+Gate C READY requires Gate A PASS and the applicable remediation condition (see operating rules), no open Launch Blocker Yes
 item, every Launch Blocker Conditional item verified closed, no blocked
 critical test, no material environment-parity gap, backup/restore, rollback,
 monitoring/alerts, support/operations, legal/privacy/payment/security duties,
@@ -612,7 +616,7 @@ do-all instruction, and only within that allowance. Severity stays P0-P4, with
 P4 only in POST-LAUNCH BACKLOG. Item types stay ISSUE-*, FEATURE-*, IMP-*, and
 CLEANUP-*. Launch Blocker stays Yes, Conditional, or No. Atomic status stays
 Pass, Fail, Blocked, Not Run, or N/A. HIGH is P0/P1, MEDIUM is P2, LOW is P3.
-Chat output still uses the 5-line header, HIGH / MEDIUM / LOW, backlog, fewest
+Chat output still uses the Markdown summary with five information groups, HIGH / MEDIUM / LOW, backlog, fewest
 combined stages, then Stage 1 Task 1 as Broken item / Risk / Fix, then wait
 for allowance unless batch size or do-all was explicitly given. Gate A is
 PASS / INCOMPLETE / INSUFFICIENT EVIDENCE. Gate B is PASS / IN PROGRESS /
@@ -1186,7 +1190,7 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
   never commit, deploy, publish, or publicly expose records without explicit
   owner authorization, and use synthetic or sanitized evidence with secret
   names and locations only.
-- Evidence required: records location and record IDs in the 5-line header,
+- Evidence required: records location and record IDs in the Markdown summary with five information groups,
   format and schema note, reconciliation output across registers (T01), and
   access or exposure check for the records location (T03-T07/T12 where a URL
   could reach it), bound to baseline and mode.
@@ -1294,7 +1298,7 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
   the critical-surface rule. Gate B PASS requires every P0-P3 launch-scope item
   Verified-Closed with retest evidence, dependency regression complete, and
   regression protection added where technically possible. Gate C READY requires
-  Gate A PASS and Gate B PASS, no open Launch Blocker Yes, every Conditional
+  Gate A PASS and the applicable remediation condition (see operating rules), no open Launch Blocker Yes, every Conditional
   blocker verified closed, no blocked critical test, no material parity gap,
   and backup, restore, rollback, monitoring, alerts, support, operations,
   legal, privacy, payment, security, and measurable acceptance duties proven.
@@ -1415,7 +1419,7 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
   gap plus blocked critical test, each softening assurance together. Residual
   uncertainty appears in persistent records and is summarized in the 5-line
   chat header, and gate verdicts reflect it under section 65. Part 4 authority
-  still governs output: 5-line header, HIGH / MEDIUM / LOW, POST-LAUNCH
+  still governs output: Markdown summary with five information groups, HIGH / MEDIUM / LOW, POST-LAUNCH
   BACKLOG, fewest stages, Stage 1 Task 1 Broken item / Risk / Fix, then wait
   for allowance unless batch size or do-all was explicitly authorized.
 - Evidence required: residual-uncertainty register (T01) linked to atomic

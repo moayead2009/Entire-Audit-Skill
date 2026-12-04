@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^SUGGESTION-[0-9]+$"
+    },
+    "feature": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_user": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "value": {
+      "enum": [
+        "High",
+        "Medium",
+        "Low"
+      ]
+    },
+    "complexity": {
+      "enum": [
+        "High",
+        "Medium",
+        "Low"
+      ]
+    },
+    "cost": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "risk": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "success_metric": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "feature",
+    "target_user",
+    "rationale",
+    "value",
+    "complexity",
+    "cost",
+    "dependencies",
+    "risk",
+    "evidence_ids",
+    "success_metric"
+  ],
+  "additionalProperties": true
+}
