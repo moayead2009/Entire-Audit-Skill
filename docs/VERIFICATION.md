@@ -1,23 +1,21 @@
-# Release candidate verification
+# Verification record
 
-Initial remote clone baseline: 1b8b5926f1de1e98b2bb0e1b1b1ba24f0be16d72. Follow-up changes are included in the release candidate; see the release tag and its GitHub Actions run for the exact published revision.
+## RC.2 candidate
+Parent release revision: 089085786e4cac5fee057e60c623d33fcb56d318 (v1.0.0-rc.1). See the RC.2 release notes and Actions run for the exact verified candidate commit and final scan result; this source document does not embed its own future commit hash.
 
 | Check | Result |
 |---|---|
-| Full repository validator | Passed on initial clone and follow-up working tree; 164 base/expansion sections, metadata, local links and fixture arithmetic |
-| Original section coverage | All 164 headings and order compared against original commit 12e08ed78935b670bdb4f38c94ed1d1d15331026; targeted changes concern operating contract, output, optional benchmarking and gates |
-| Policy and synthetic tests | 17/17 passed: 15 deterministic policy cases and 2 actual loopback HTTP fixture cases |
-| Remediation demonstration | One authorization defect fixed only in disposable copy; two regression passes on unchanged copy; unrelated recovery defect preserved |
-| Visual fixture | Actual headless Chrome screenshots and DOM for desktop 1024x640, narrow 390x740, admin 1024x640; public demonstration asset uses those captures |
-| Markdown render | GitHub's GFM rendering returned 11 tables and 19 headings; canonical IDs and expected verdicts present |
-| Checkpoint and configurations | Deterministic drift, optional configuration combinations, report reconciliation and safety policy tests passed; real agent interruption not verified |
-| Project-local skill install | Skills CLI installed pinned initial clone revision for Codex/Cursor universal layout and Claude Code; required files byte-identical |
-| Directory | Public skills.sh listing confirmed via HTTP response, page title and canonical URL |
-| Discussions | Enabled and confirmed by GitHub CLI |
-| History and working tree secret scan | Gitleaks 8.30.1; verified release checksum, 21 commits scanned, no matches; initial working tree also no matches. Follow-up scan required before release. Scanner coverage is not proof of absence of secrets |
-| GitHub Actions | Initial baseline success: https://github.com/moayead2009/Entire-Audit-Skill/actions/runs/47398568153 |
-| Social preview | PNG generated at 1280x640, under 1 MB; setting custom preview in GitHub UI remains outstanding |
-| Native agent evaluations | Full cross-platform audit, native Muse/Codex/Claude/Cursor/etc. invocation, and independent review not run; selected ChatGPT-orchestrated fixture checks only |
-| Stable release | Not certified; prerelease only |
+| Local runtime | Node 24.16.0 on macOS arm64; npm ci --ignore-scripts --no-audit --no-fund |
+| Structural validation | Passed: 164 exact ranges and hashes, checklist source chunks, metadata, local links/anchors, six schemas, sample records, reports and safety defaults |
+| Tests | 30/30 passed locally: deterministic policy/records, 1,000-row reconciliation, local synthetic HTTP, temporary remediation, fake provider/sink, hostile content policy denial and durable checkpoint |
+| Original coverage | Compared all 164 original headings and order against 12e08ed78935b670bdb4f38c94ed1d1d15331026; reviewed changed lines in both original references; no section removed |
+| Independent review | Two textual reviews of RC.1 informed this revision; a fresh independent review of RC.2 and native practical runs are pending |
+| Installation | Prior revision project-local layout verified for Codex, Cursor and Claude Code; not proof of native invocation. See COMPATIBILITY.md |
+| Demo | Historical RC.1 synthetic Chrome/HTTP demonstration, not an autonomous agent run; reproduction instructions in DEMO.md |
+| Repository settings | Discussions enabled; custom social preview confirmed |
+| Stable status | Not certified; candidate only |
 
-This is a release-candidate verification record. Tests exercise selected behaviors, not the entire audit methodology or all AI platforms. The demo is not an end-to-end autonomous audit. Full evaluation and independent verification remain required for a stable release.
+The tests do not prove native model behavior, real provider integration, all possible combinations, legal compliance or the absence of defects. Synthetic signatures and sinks are deliberately simplified fixtures, not implementations for production. Full independent coverage, host-specific practical evaluations and authorization/resumption tests remain required.
+
+## RC.1 historical results
+Release 089085786e4cac5fee057e60c623d33fcb56d318: 17 tests passed, GitHub Actions run https://github.com/moayead2009/Entire-Audit-Skill/actions/runs/47403556921 succeeded; Gitleaks 8.30.1 detected no matches across the then 22 commits and working tree. Earlier installation layout checks pinned 1b8b5926f1de1e98b2bb0e1b1b1ba24f0be16d72. These are historical results, not evidence that RC.2 passed native execution.

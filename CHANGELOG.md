@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0-rc.2 — independent review corrections
+- Canonical gate and report contracts; preserved all 164 original indexed sections in order.
+- Operational safety gate, auditor prompt-injection defense, capability probes, bounded loading and checkpoint fingerprints; added domain annexes and privacy procedures.
+- Generated source-range checklist, validated six JSON schemas and example records with locked Ajv dependency; added private ledger reconciliation and fixed policy model.
+- Expanded synthetic loopback and checkpoint tests; complete illustrative reports; pinned CI Node/action and dependency versions.
+- Native agent end-to-end and independent practical verification remain outstanding. No stable release claim.
+
 ## 1.0.0-rc.1 — release candidate
 - Standard Agent Skills metadata; capability-based Muse/native fallback; optional MCP.
 - Indexed full reference coverage, resumable checkpoints, configurable execution budgets.

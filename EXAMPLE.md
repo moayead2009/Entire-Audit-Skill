@@ -1,79 +1,81 @@
 # Example report — fictional shop, no real data
 
-## Executive summary
+## 1. Executive summary
 | Field | Value |
 |---|---|
 | Project / baseline | Synthetic Shop / fake-commit / test environment |
-| Mode | AUDIT_ONLY |
-| Blocked / unchecked / owner decisions | 1 / 1 / 0 |
+| Baseline / skill revision / timestamp / mode | fictional fake-commit / 1.0.0-rc.2 / 2026-12-04T00:00:00Z (UTC) / AUDIT_ONLY |
+| Optional settings | Suggestions enabled; competitor research disabled |
+| Blocked / unchecked / owner decisions | 1 (T-011, Ops) / 0 / 0 |
 | Independence | Same-agent only; no assurance of zero defects |
-| Records | Private example workspace; INV-001, LED-001, EV-001–010 |
+| Records | Fictional private workspace outside repository; INV-001, LED-001, EV-001–010; CP-001 |
 
-## Audit statistics
+## 2. Audit statistics
 | Total | Required | Pass | Fail | Blocked | Not Run | N/A | Executed coverage |
 |---|---|---|---|---|---|---|---|
 | 14 | 12 | 8 | 2 | 1 | 1 | 2 | 83.3% |
 
-## Launch readiness
+Unique findings: 2 (P0=1, P1=0, P2=0, P3=1, P4=0; ISSUE=1, IMP=1, FEATURE=0, CLEANUP=0). Suggestions: 1 separately. Unchecked obligations: 0; T-012 is Not Run, not double-counted.
+
+## 3. Launch readiness
 | Gate | Verdict | Reason |
 |---|---|---|
 | A | INCOMPLETE | Noncritical blocked and Not Run |
 | B | N/A (AUDIT_ONLY) | No changes |
 | C | NOT READY | Open launch blocker |
 
-## Category breakdown
+## 4. Category breakdown
 | Category | Required | Pass | Fail | Blocked | Not Run | N/A | Findings |
 |---|---|---|---|---|---|---|---|
 | Security | 4 | 3 | 1 | 0 | 0 | 0 | ISSUE-001 |
 | UI/admin | 4 | 3 | 1 | 0 | 0 | 0 | IMP-001 |
 | Operations | 4 | 2 | 0 | 1 | 1 | 0 | None |
-| Other absent | 0 | 0 | 0 | 0 | 0 | 2 | None |
+| Payments and email (absent; one N/A each) | 0 | 0 | 0 | 0 | 0 | 2 | None |
 
-## Critical P0
+## 5. Critical P0
 | ID | Location | Finding | Blocker | Status | Evidence | Fix |
 |---|---|---|---|---|---|---|
 | ISSUE-001 | Orders | Synthetic cross-account access | Yes | Open | EV-001 | Server ownership check |
 
-## High P1
+## 6. High P1
 None.
-## Medium P2
+## 7. Medium P2
 None.
-## Low P3
+## 8. Low P3
 | ID | Location | Finding | Blocker | Status | Evidence | Fix |
 |---|---|---|---|---|---|---|
 | IMP-001 | Admin | Inconsistent button hierarchy | No | Open | EV-002 | Apply existing design tokens |
 
-## Style and UI/UX
+## 9. Style and UI/UX
 | ID | Location | Improvement |
 |---|---|---|
 | IMP-001 | Admin | Standardize buttons |
 
-## General improvements
+## 10. General improvements
 IMP-001 (cross-reference only).
-## Missing essential features
+## 11. Missing essential features
 None identified within example scope.
-## Unused components
+## 12. Unused components
 None identified within example scope.
-## Optional feature suggestions
+## 13. Optional feature suggestions
 | ID | Feature | Benefit | Complexity / cost | Risk / metric |
 |---|---|---|---|---|
 | SUGGESTION-001 | Dark mode | Medium: user comfort | Medium / unknown | Contrast regression / usage |
 Optional module enabled for this example; no gate impact.
-## Blocked / unverified
+## 14. Blocked / unverified
 | ID | Status | Blocker / attempts | Owner | Next |
 |---|---|---|---|---|
 | T-011 | Blocked | Test alert sink unavailable; alternative mock insufficient | Ops | Restore sink |
 | T-012 | Not Run | Budget exhausted | Auditor | Resume checkpoint |
 
-## Post-launch backlog
+## 15. Post-launch backlog
 None.
-## Roadmap
-| Stage | Objective | IDs | Status |
-|---|---|---|---|
-| 1 | Critical security | ISSUE-001 | Awaiting approval |
-| 2 | Admin UI | IMP-001 | Pending |
+## 16. Roadmap
+| Stage | Objective | IDs | Dependencies | Status |
+|---|---|---|---|---|
+| 1 | Security then admin UI | ISSUE-001, IMP-001 | Order ownership verified before UI work | Awaiting approval |
 
-## Next task
+## 17. Next task
 | Field | Value |
 |---|---|
 | Stage 1 / Task 1 | ISSUE-001 |
@@ -83,5 +85,5 @@ None.
 | Verification | Two synthetic accounts, positive and negative access checks |
 | Authorization | Awaiting approval |
 
-## Evidence and limitations
-Fictional evidence IDs only. Resume T-012; resolve T-011; no actual execution or real data.
+## 18. Evidence and limitations
+Fictional evidence IDs only; no actual execution or real data. EV-001 denotes synthetic HTTP authorization evidence, EV-002 rendered admin evidence. No production parity or independent verification established; report is incomplete. Resume CP-001 at T-012, resolve T-011 with authorized alert sink. All other absent surfaces would require recorded N/A justification in a real audit. The narrow illustrative scope is not whole-project certification.

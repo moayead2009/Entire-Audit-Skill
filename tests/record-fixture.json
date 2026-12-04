@@ -1,0 +1,107 @@
+{
+  "inventory": [
+    {
+      "id": "U-001",
+      "kind": "api",
+      "location": "/api/orders/2",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "owner": "Synthetic owner",
+      "dependencies": [],
+      "state_roles": [
+        "alice",
+        "bob"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "T-001",
+      "unit_ids": [
+        "U-001"
+      ],
+      "requirement_ids": [
+        "REQ-001"
+      ],
+      "baseline": "synthetic-v1",
+      "test_type": "T12",
+      "environment": "loopback",
+      "expected": "deny cross-account order",
+      "actual": "HTTP 200",
+      "evidence_ids": [
+        "EV-001"
+      ],
+      "status": "Fail",
+      "tester": "fixture",
+      "timestamp": "2026-12-04T00:00:00Z",
+      "category": "Security",
+      "risk": "authorization",
+      "steps": "GET with synthetic Alice identity",
+      "role_state_device": "alice",
+      "retest_history": []
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-001",
+      "test_id": "T-001",
+      "baseline": "synthetic-v1",
+      "type": "http",
+      "sanitized_location": "private-fixture/response.json",
+      "timestamp": "2026-12-04T00:00:00Z",
+      "redaction": "synthetic only",
+      "retention": "audit-closure",
+      "owner": "Synthetic auditor"
+    }
+  ],
+  "findings": [
+    {
+      "id": "ISSUE-001",
+      "type": "ISSUE",
+      "severity": "P1",
+      "launch_blocker": "Yes",
+      "status": "Open",
+      "summary": "Cross-account read",
+      "evidence_ids": [
+        "EV-001"
+      ],
+      "test_ids": [
+        "T-001"
+      ],
+      "owner": "Synthetic owner",
+      "acceptance": "Foreign access denied; own access works",
+      "affected_units": [
+        "U-001"
+      ],
+      "impact": "Synthetic order disclosure",
+      "fix": "Enforce ownership",
+      "root_cause": "Missing ownership check"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "SUGGESTION-001",
+      "feature": "Optional dark mode",
+      "target_user": "Example users",
+      "rationale": "Illustrative only; no demand established",
+      "value": "Medium",
+      "complexity": "Medium",
+      "cost": "Unknown",
+      "dependencies": [],
+      "risk": "Contrast regression",
+      "evidence_ids": [
+        "EV-001"
+      ],
+      "success_metric": "Owner-approved usage metric"
+    }
+  ],
+  "stages": [
+    {
+      "ids": [
+        "ISSUE-001"
+      ]
+    }
+  ],
+  "unchecked": []
+}

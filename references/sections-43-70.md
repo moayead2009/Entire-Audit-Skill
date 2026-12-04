@@ -1,7 +1,7 @@
 # Entire Audit Sections 43-70
 
 ## Current operating contract (release candidate)
-The root [SKILL.md](../SKILL.md) and [operating rules](OPERATING-RULES.md) govern execution, authority, configuration, gates and report presentation. The detailed domain and evidence requirements in this reference remain mandatory. Where older wording below refers to the five-line report, use the structured Markdown report with the same five information groups; where it requires Gate B PASS for Gate C, apply the explicit audit-only readiness branch in the operating rules. Optional suggestions and elective competitor research follow the configuration there. Never weaken required product/compliance checks, evidence, or safety. A budget pause is incomplete, never done. Read the relevant base section and its expansion before testing, including all applicable sections over the full audit.
+[OPERATING-RULES.md](OPERATING-RULES.md) is authoritative for gates, authority and configuration; [REPORT-FORMAT.md](REPORT-FORMAT.md) is authoritative for output; [EXECUTION-PROTOCOL.md](EXECUTION-PROTOCOL.md) specifies execution. All applicable domain tests and evidence obligations below remain mandatory. Resolve residual conflicts by those contracts and record the conflict; never weaken safety or coverage.
 
 
 These sections are mandatory. They strengthen the inventory, coverage ledger,
@@ -494,9 +494,9 @@ never PASS/READY/CONDITIONALLY READY, unless the owner explicitly redefines
 scope to exclude that surface and the reduced scope is stated in header and
 records.
 
-Gate A PASS requires reconciled inventory, ledger rows equal inventory units,
-Not Run = 0, unchecked required tests = 0, every N/A reasoned, every Blocked
-resolved or explicitly owner-accepted as residual risk with owner/next action,
+Gate A PASS requires reconciled inventory, unit-coverage ledger accounts for every inventory unit (atomic cases counted separately),
+Not Run = 0, unchecked required tests = 0, every N/A reasoned, every noncritical Blocked
+resolved or explicitly owner-accepted as residual risk with owner/next action; critical blocked evidence forces INSUFFICIENT EVIDENCE,
 traceability/threat/combination/code-coverage/environment-parity coverage
 reported, records reconciled, and residual uncertainty disclosed. Any
 unaccepted Blocked required test makes Gate A INCOMPLETE, or INSUFFICIENT
@@ -510,7 +510,7 @@ regression complete, and regression protection added where technically
 possible. Blocked, Owner Decision, Deferred, Accepted Risk, Open, Fixing, or
 Fixed-Unverified launch-scope items prevent Gate B PASS.
 
-Gate C READY requires Gate A PASS and the applicable remediation condition (see operating rules), no open Launch Blocker Yes
+Gate C READY requires Gate A PASS and the applicable remediation condition in OPERATING-RULES.md (including two full clean passes in either mode), no open Launch Blocker Yes
 item, every Launch Blocker Conditional item verified closed, no blocked
 critical test, no material environment-parity gap, backup/restore, rollback,
 monitoring/alerts, support/operations, legal/privacy/payment/security duties,
@@ -1291,14 +1291,14 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
   as readiness.
 - Pass / Fail / Blocked: Gate A PASS requires reconciled inventory, ledger rows
   equal to inventory units, Not Run equals 0, unchecked required tests equals 0,
-  every N/A reasoned, every Blocked resolved or explicitly owner-accepted as
-  residual risk with owner and next action, and traceability, threat,
+  every N/A reasoned, every noncritical Blocked resolved or explicitly owner-accepted as
+  residual risk with owner and next action; critical blocked evidence forces INSUFFICIENT EVIDENCE, and traceability, threat,
   combination, code-coverage, and parity coverage reported. Any unaccepted
   Blocked required test makes Gate A INCOMPLETE, or INSUFFICIENT EVIDENCE under
   the critical-surface rule. Gate B PASS requires every P0-P3 launch-scope item
   Verified-Closed with retest evidence, dependency regression complete, and
   regression protection added where technically possible. Gate C READY requires
-  Gate A PASS and the applicable remediation condition (see operating rules), no open Launch Blocker Yes, every Conditional
+  Gate A PASS and the applicable remediation condition in OPERATING-RULES.md (including two full clean passes in either mode), no open Launch Blocker Yes, every Conditional
   blocker verified closed, no blocked critical test, no material parity gap,
   and backup, restore, rollback, monitoring, alerts, support, operations,
   legal, privacy, payment, security, and measurable acceptance duties proven.

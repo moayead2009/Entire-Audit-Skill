@@ -13,7 +13,8 @@
       "items": {
         "type": "string",
         "minLength": 1
-      }
+      },
+      "uniqueItems": true
     },
     "mode": {
       "enum": [
@@ -22,21 +23,75 @@
       ]
     },
     "configuration": {
-      "type": "object"
+      "type": "object",
+      "properties": {
+        "suggest_features": {
+          "type": "boolean"
+        },
+        "competitor_research": {
+          "type": "boolean"
+        },
+        "production_write_tests": {
+          "type": "boolean"
+        },
+        "max_minutes": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "max_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "max_api_cost": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "currency": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "report": {
+          "const": "markdown"
+        }
+      },
+      "required": [
+        "suggest_features",
+        "competitor_research",
+        "production_write_tests",
+        "max_minutes",
+        "max_tokens",
+        "max_api_cost",
+        "currency",
+        "report"
+      ],
+      "additionalProperties": false
     },
     "completed_sections": {
       "type": "array",
       "items": {
         "type": "string",
         "minLength": 1
-      }
+      },
+      "uniqueItems": true
     },
     "remaining_sections": {
       "type": "array",
       "items": {
         "type": "string",
         "minLength": 1
-      }
+      },
+      "uniqueItems": true
     },
     "counts": {
       "type": "object",
@@ -68,36 +123,138 @@
         "blocked",
         "not_run",
         "na"
-      ]
+      ],
+      "additionalProperties": false
     },
     "next_action": {
       "type": "string"
     },
     "blockers": {
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1
+          },
+          "next_action": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "reason",
+          "owner",
+          "next_action"
+        ],
+        "additionalProperties": false
+      }
     },
     "authorization_refs": {
       "type": "array",
       "items": {
         "type": "string",
         "minLength": 1
-      }
+      },
+      "uniqueItems": true
     },
     "record_ids": {
       "type": "array",
       "items": {
         "type": "string",
         "minLength": 1
-      }
+      },
+      "uniqueItems": true
     },
     "scope_fingerprint": {
-      "type": "string"
+      "type": "string",
+      "pattern": "^(?:[a-f0-9]{64})?$"
     },
     "permission_fingerprint": {
-      "type": "string"
+      "type": "string",
+      "pattern": "^(?:[a-f0-9]{64})?$"
     },
     "config_fingerprint": {
-      "type": "string"
+      "type": "string",
+      "pattern": "^(?:[a-f0-9]{64})?$"
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Explicit noncanonical metadata; no secrets or authority overrides."
+    },
+    "ledger_fingerprint": {
+      "type": "string",
+      "pattern": "^(?:[a-f0-9]{64})?$"
+    },
+    "remaining_tests": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "unchecked_obligations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "schema_version": {
+      "const": 2
+    },
+    "section_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "loaded",
+              "applied",
+              "N/A",
+              "optional-disabled",
+              "Not Run"
+            ]
+          },
+          "ranges": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "source_digest": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "ranges"
+        ],
+        "additionalProperties": false
+      }
     }
   },
   "required": [
@@ -112,7 +269,15 @@
     "next_action",
     "scope_fingerprint",
     "permission_fingerprint",
-    "config_fingerprint"
+    "config_fingerprint",
+    "schema_version",
+    "section_records",
+    "remaining_tests",
+    "unchecked_obligations",
+    "ledger_fingerprint",
+    "blockers",
+    "authorization_refs",
+    "record_ids"
   ],
-  "additionalProperties": true
+  "additionalProperties": false
 }

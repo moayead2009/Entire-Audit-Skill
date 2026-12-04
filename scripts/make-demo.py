@@ -7,8 +7,8 @@ from PIL import Image, ImageDraw, ImageFont
 root=Path(__file__).resolve().parents[1]
 source=Path(sys.argv[1])
 dest=root/'assets'
-font_paths=['/System/Library/Fonts/Supplemental/Arial.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf']
-bold_paths=['/System/Library/Fonts/Supplemental/Arial Bold.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf']
+font_paths=['/System/Library/Fonts/Supplemental/Arial.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf','C:/Windows/Fonts/arial.ttf']
+bold_paths=['/System/Library/Fonts/Supplemental/Arial Bold.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf','C:/Windows/Fonts/arialbd.ttf']
 def f(size,bold=False):
  for p in (bold_paths if bold else font_paths):
   if Path(p).exists(): return ImageFont.truetype(p,size)
@@ -55,7 +55,7 @@ im,d=frame();text(d,(75,70),'05  /  Readable findings and next steps',40,TXT,Tru
 text(d,(75,144),'Structured report example  ·  selected fixture findings',25,ACC)
 for y,label,detail in [(207,'ISSUE-001','Order ownership defect  |  verify authorization'),(275,'FEATURE-001','Promised recovery missing  |  implement only if approved'),(343,'IMP-001','Review low-contrast admin controls'),(411,'SUGGESTION-001','Optional feature  |  never an automatic launch task')]:
  d.line((75,y+49,1195,y+49),fill='#30455c',width=1);text(d,(75,y),label,24,ACC,True);text(d,(335,y),detail,23)
-text(d,(75,505),'17/17 deterministic and HTTP fixture tests passed.',25,ACC,True)
+text(d,(75,505),'Selected synthetic HTTP and regression checks.',25,ACC,True)
 footer(d,5);frames.append(im)
 frames=[x.quantize(colors=128) for x in frames]
 frames[0].save(dest/'demo.gif',save_all=True,append_images=frames[1:],duration=[3500,4000,3500,4000,4500],loop=0,optimize=True,disposal=2)

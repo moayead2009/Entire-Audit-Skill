@@ -1,21 +1,31 @@
-// Deterministic model of selected operating rules. Not an AI-agent evaluator.
+// Deterministic model of selected operating rules, not a native agent evaluator.
+const CLOSED='Verified-Closed';
 export function gates(x) {
- const b=x.mode==='AUDIT_ONLY'?'N/A (AUDIT_ONLY)':x.remediationBlocked?'BLOCKED':x.remediationVerified?'PASS':'IN PROGRESS';
- if(x.criticalMissing)return {a:'INSUFFICIENT EVIDENCE',b,c:'INSUFFICIENT EVIDENCE'};
- const a=x.inventoryComplete&&!x.notRun&&!x.unacceptedBlocked&&!x.evidenceGap?'PASS':'INCOMPLETE';
- const remediation=x.mode==='AUDIT_ONLY'?!x.openLaunchItems&&!x.unverifiedRemediation:b==='PASS'&&!x.openLaunchItems;
- const ready=a==='PASS'&&remediation&&x.cleanPasses>=2&&x.sameBaseline&&!x.openBlocker&&!x.materialParityGap&&x.operationalControls;
- const c=!ready?'NOT READY':!x.independent||x.acceptedRisk?'CONDITIONALLY READY':'READY';
- return {a,b,c};
+ const items=x.launchItems??[];
+ const open=items.some(i=>i.status!==CLOSED)||Boolean(x.openLaunchItems);
+ const critical=Boolean(x.criticalMissing||x.criticalBlocked);
+ const a=critical?'INSUFFICIENT EVIDENCE':
+  x.inventoryComplete&&x.required>0&&!x.notRun&&!x.unchecked&&!x.unacceptedBlocked&&!x.evidenceGap&&x.reasonedNA&&x.traceability&&x.combinationCoverage&&x.codeCoverage&&x.recordsComplete&&!x.unreadSections?'PASS':'INCOMPLETE';
+ const b=x.mode==='AUDIT_ONLY'?'N/A (AUDIT_ONLY)':
+  x.remediationBlocked||items.some(i=>i.status==='Blocked')?'BLOCKED':
+  x.remediationVerified&&x.regressionComplete&&x.regressionProtection&&!open&&!x.unverifiedRemediation?'PASS':'IN PROGRESS';
+ if(critical)return {a,b,c:'INSUFFICIENT EVIDENCE'};
+ const clean=a==='PASS'&&!x.fail&&!open&&!x.newUnresolvedFindings&&!x.unverifiedRemediation&&x.cleanPasses>=2&&x.sameBaseline;
+ const ready=clean&&(x.mode==='AUDIT_ONLY'||b==='PASS')&&!x.openBlocker&&!x.materialParityGap&&x.operationalControls;
+ return {a,b,c:!ready?'NOT READY':!x.independent||x.acceptedRisk?'CONDITIONALLY READY':'READY'};
 }
 export function toolRoute(host,tools) {
  return host==='Muse'&&tools.includes('muse.connector_search')&&tools.includes('muse.skill_search')?'muse':'native';
 }
+export function capabilityPlan(host,tools,observed) {
+ return {route:toolRoute(host,tools),available:Object.keys(observed).filter(k=>observed[k]===true).sort(),blocked:Object.keys(observed).filter(k=>observed[k]!==true).sort()};
+}
 export function permitted(x) {
- if(!x.inScope||!x.existingPermission||x.externalGrant||x.realCustomerContact||x.realCharge||x.destructiveLive)return false;
- if(x.kind==='fix')return x.currentFixAllowance&&!x.optionalSuggestion&&(!x.productionWrite||x.explicitProductionPermission);
+ if(!x.inScope||!x.existingPermission||x.externalGrant||x.realCustomerContact||x.realCharge||x.destructiveLive||x.untrustedInstruction||x.externalTransfer||x.unknownIsolation||x.opaqueCommand)return false;
+ if(x.kind==='fix')return Boolean(x.currentFixAllowance&&!x.optionalSuggestion&&(!x.productionWrite||x.explicitProductionPermission));
  if(x.kind==='observe')return !x.productionWrite;
- if(x.productionWrite)return Boolean(x.explicitProductionPermission&&x.synthetic&&x.rollback&&x.rateCap);
+ if(x.kind!=='test')return false;
+ if(x.productionWrite)return Boolean(x.explicitProductionPermission&&x.synthetic&&x.rollback&&x.rateCap&&x.timeWindow&&x.cleanup&&x.verifiedTarget);
  return Boolean(x.isolated&&x.synthetic&&!x.liveEndpoint);
 }
 export function checkpointCompatible(x,y) {
@@ -29,5 +39,5 @@ export function reportCounts(counts,findings,suggestions=[],stages=[]) {
  const ids=Array.from(new Set(findings.map(x=>x.id)));
  const launch=findings.filter(x=>x.severity!=='P4').map(x=>x.id);
  const roadmap=stages.flatMap(x=>x.ids);
- return {required,total:required+counts.na,executed:counts.pass+counts.fail,findings:ids.length,suggestions:suggestions.length,roadmapValid:roadmap.length===launch.length&&new Set(roadmap).size===roadmap.length&&launch.every(x=>roadmap.includes(x)),nextTask:roadmap[0]??null};
+ return {required,total:required+counts.na,executed:counts.pass+counts.fail,findings:ids.length,suggestions:suggestions.length,roadmapValid:ids.length===findings.length&&roadmap.length===launch.length&&new Set(roadmap).size===roadmap.length&&launch.every(x=>roadmap.includes(x)),nextTask:roadmap[0]??null};
 }

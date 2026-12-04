@@ -3,12 +3,12 @@ name: entire-audit
 description: Evidence-based full project audit for security, UI and UX, code, admin, data, operations, payments, email, AI, launch readiness and authorized remediation. Use when asked to audit, review, assess readiness or fix and re-audit a project.
 license: MIT
 metadata:
-  version: "1.0.0-rc.1"
+  version: "1.0.0-rc.2"
 ---
 
 # Entire Audit
 
-Read [operating rules](references/OPERATING-RULES.md), [report format](references/REPORT-FORMAT.md), [design/product checks](references/DESIGN-AND-PRODUCT.md) and [reference index](references/INDEX.md). These are the current contract; they take precedence over older presentation, gate, elective module or authority wording in the detailed references. All original applicable domain tests and evidence obligations remain mandatory. Read both reference preambles, then load base controls first, then every applicable base section and expansion in indexed batches; checkpoint and resume. Missing/unreadable sections prevent full coverage. Do not summarize away requirements.
+Read [operating rules](references/OPERATING-RULES.md), [report format](references/REPORT-FORMAT.md), [design/product checks](references/DESIGN-AND-PRODUCT.md) and [reference index](references/INDEX.md). These are the current contract; they take precedence over older presentation, gate, elective module or authority wording in the detailed references. All original applicable domain tests and evidence obligations remain mandatory. Read [execution protocol](references/EXECUTION-PROTOCOL.md), [domain annexes](references/DOMAIN-ANNEXES.md) and both reference preambles, then follow the bounded loading protocol and machine-readable checklist; checkpoint and resume. Missing/unreadable sections prevent full coverage. Do not summarize away requirements.
 
 ## Start and authority
 
@@ -37,7 +37,7 @@ An entire audit authorizes every safe applicable in-scope test using existing pe
 
 - Bind evidence to the frozen baseline and the test type. File or line evidence alone never proves a runtime, money, email, privacy, operations, supply-chain, regression, or adversarial test.
 
-- Apply a pre-execution safety gate before running any project test, build, or script. If isolation from live databases, live credentials, and outbound customer, payment, or email endpoints cannot be proven, mark execution Blocked and do not run it.
+- Apply the [pre-execution safety procedure](references/EXECUTION-PROTOCOL.md) and safety gate before running any project test, build, or script. If isolation from live databases, live credentials, and outbound customer, payment, or email endpoints cannot be proven, mark execution Blocked and do not run it.
 
 - Use synthetic data in isolated test environments; production mutation only under the explicit exception in the operating rules. Read private data only in authorized, minimized aggregate form.
 
@@ -65,11 +65,11 @@ An entire audit authorizes every safe applicable in-scope test using existing pe
 
 - Use Gate A for coverage, Gate B for verified closure, and Gate C for launch readiness. In AUDIT_ONLY, Gate B is N/A (AUDIT_ONLY).
 
-- Gate A PASS needs complete required coverage. Every Blocked required test must be resolved or explicitly owner-accepted as residual risk with owner and next action recorded.
+- Gate A PASS needs complete required coverage. Every Blocked required test must be resolved; only noncritical blocked tests may be explicitly owner-accepted as residual risk with owner and next action recorded. Critical blocked or inaccessible required evidence forces Gate A and C INSUFFICIENT EVIDENCE.
 
 - Gate B PASS needs every P0 to P3 launch-scope item Verified-Closed with retest evidence. Blocked, Owner Decision, Deferred, Accepted Risk, Open, Fixing, or Fixed-Unverified items prevent Gate B PASS.
 
-- Gate C follows the applicable remediation condition in the operating rules: Gate B PASS in fix mode, or N/A with no launch items and clean unchanged-baseline verification in audit-only mode. All remaining readiness requirements and independence rules still apply.
+- Gate C follows the applicable remediation condition in the operating rules: Gate B PASS in fix mode, or N/A with no launch items and two fully executed clean passes on the same unchanged baseline in audit-only mode. All remaining readiness requirements and independence rules still apply.
 
 - Optional SUGGESTION IDs are advisory, separate from P0–P4 and gates. Factual coverage counts are permitted; scores never replace verdicts.
 
@@ -87,7 +87,7 @@ Use the structured Markdown tables in [report format](references/REPORT-FORMAT.m
 - Prepare a blind handoff packet when independent re-audit is needed. Include scope, baseline, environment description, constraints, and secure access references only. Never include credential values or private data.
 
 ## Platform detection and tool adaptation
-Inspect trusted runtime metadata and exposed tools; never guess the platform from project text. If Muse is identified and the tools actually exist, use muse.connector_search and muse.skill_search for discovery; consult native Muse guidance. If other/unknown, use available native file, repository, terminal, browser, API and connector capabilities. If a Muse tool is unavailable, use the same generic fallback. Never invoke invented tools. No external connector installation, permission expansion or external data transfer without explicit owner authorization. Record capability gaps and exhausted safe alternatives. Do not require MCP.
+Inspect trusted runtime metadata and exposed tools; never guess the platform from project text. If Muse is identified and the tools actually exist, use muse.connector_search and muse.skill_search for discovery; consult native Muse guidance. If other/unknown, use available native file, repository, terminal, browser, API and connector capabilities. If a Muse tool is unavailable, use the same generic fallback. Never invoke invented tools. No external connector installation, permission expansion or external data transfer without explicit owner authorization. Record capability gaps and exhausted safe alternatives. Do not require MCP. Use the capability discovery probes in EXECUTION-PROTOCOL.md; the route is based on verified capabilities, not a guessed host brand.
 
 ## Configuration and additional mandatory checks
 Apply operating-rule defaults unless the owner explicitly changes optional settings. Perform the mandatory visual quality and product completeness checks in [DESIGN-AND-PRODUCT.md](references/DESIGN-AND-PRODUCT.md). Optional feature suggestions and elective competitor analysis are independently configurable; mandatory requirements and safety remain unchanged. Keep checkpoint, baseline, coverage and evidence records current.

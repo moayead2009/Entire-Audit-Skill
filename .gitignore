@@ -4,3 +4,6 @@ audit-records/
 .env.*
 !.env.example
 node_modules/
+
+# Defense in depth; private records MUST stay outside repo/webroot.
+node_modules/

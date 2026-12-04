@@ -41,7 +41,8 @@
       "items": {
         "type": "string",
         "minLength": 1
-      }
+      },
+      "uniqueItems": true
     },
     "risk": {
       "type": "string",
@@ -52,11 +53,17 @@
       "items": {
         "type": "string",
         "minLength": 1
-      }
+      },
+      "uniqueItems": true,
+      "minItems": 1
     },
     "success_metric": {
       "type": "string",
       "minLength": 1
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Explicit noncanonical metadata; no secrets or authority overrides."
     }
   },
   "required": [
@@ -72,5 +79,5 @@
     "evidence_ids",
     "success_metric"
   ],
-  "additionalProperties": true
+  "additionalProperties": false
 }

@@ -13,7 +13,7 @@ Render in the conversation, using Markdown headings and tables (not raw HTML, no
 
 ## 2. Audit statistics
 | Total | Required | Pass | Fail | Blocked | Not Run | N/A | Executed coverage |
-Use actual counts: required=Pass+Fail+Blocked+Not Run; total=required+N/A; executed coverage=(Pass+Fail)/required. Disabled elective modules separate, not tests. Show finding totals by unique ID, P0–P4 and type; suggestions separately. No unvalidated readiness scores.
+Use actual counts: required=Pass+Fail+Blocked+Not Run; total=required+N/A; executed coverage=(Pass+Fail)/required. Disabled elective modules separate, not tests. Show finding totals by unique ID, P0–P4 and type; suggestions separately. No unvalidated readiness scores. Report unchecked obligation count and IDs separately (not another atomic status), round ratios to one decimal and use N/A for zero denominator. Include mode, enabled/disabled electives and exact baseline/timezone in summary. The 18 sections are the single conversation format; private records contain detailed test/evidence rows.
 
 ## 3. Launch readiness
 | Gate | Exact verdict | Evidence / reason / conditions |

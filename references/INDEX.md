@@ -1,6 +1,6 @@
 # Reference index
 
-Read both reference preambles first, then base controls and gate sections (Part 1 0–11 and Part 4/5 51–70). Read every applicable base and expansion section in indexed batches. Ranges are 1-based inclusive. This index does not replace reference text.
+Read the governing contracts and both preambles first. Follow the batch protocol in EXECUTION-PROTOCOL.md. All applicable base and expansion sections remain mandatory. Ranges are 1-based inclusive.
 
 ## sections-01-42.md
 

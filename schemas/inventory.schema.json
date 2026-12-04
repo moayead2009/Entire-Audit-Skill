@@ -7,8 +7,34 @@
       "minLength": 1
     },
     "kind": {
-      "type": "string",
-      "minLength": 1
+      "enum": [
+        "file",
+        "route",
+        "page",
+        "form",
+        "api",
+        "role",
+        "job",
+        "webhook",
+        "email",
+        "payment",
+        "admin",
+        "integration",
+        "service",
+        "container",
+        "dns",
+        "tls",
+        "backup",
+        "alert",
+        "claim",
+        "data",
+        "device",
+        "cli",
+        "library",
+        "pipeline",
+        "model",
+        "other"
+      ]
     },
     "location": {
       "type": "string",
@@ -19,7 +45,9 @@
       "items": {
         "type": "string",
         "minLength": 1
-      }
+      },
+      "uniqueItems": true,
+      "minItems": 1
     },
     "owner": {
       "type": "string",
@@ -30,14 +58,30 @@
       "items": {
         "type": "string",
         "minLength": 1
-      }
+      },
+      "uniqueItems": true
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Explicit noncanonical metadata; no secrets or authority overrides."
+    },
+    "state_roles": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
     }
   },
   "required": [
     "id",
     "kind",
     "location",
-    "source_ids"
+    "source_ids",
+    "owner",
+    "dependencies",
+    "state_roles"
   ],
-  "additionalProperties": true
+  "additionalProperties": false
 }

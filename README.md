@@ -4,9 +4,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Audit Only by Default](https://img.shields.io/badge/Default-AUDIT_ONLY-green.svg)](#modes-and-optional-settings)
-[![Sections](https://img.shields.io/badge/Coverage-Sections_0--70-purple.svg)](#repository-structure)
+[![Sections](https://img.shields.io/badge/Coverage-164_indexed_sections-purple.svg)](#repository-structure)
 [![Release candidate](https://img.shields.io/badge/release-v1.0.0--rc.1-orange.svg)](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.1)
-[![Installation targets](https://img.shields.io/badge/installation%20targets-3%20checked-blue.svg)](docs/COMPATIBILITY.md)
+[![Installation targets](https://img.shields.io/badge/install%20layouts-3%20checked%20(native%20runs%20pending)-blue.svg)](docs/COMPATIBILITY.md)
 [![skills.sh](https://skills.sh/b/moayead2009/entire-audit-skill)](https://skills.sh/moayead2009/entire-audit-skill/entire-audit)
 
 **An exhaustive, evidence-based audit skill for AI coding agents.**
@@ -103,10 +103,12 @@ Use existing authorized tools. No additional connectors, permission grants or ex
 
 ## Status and validation
 
-Release candidate 1.0.0-rc.1. Codex, Cursor and Claude Code installation layouts were verified through the skills CLI; native agent execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). [![Static validation](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml)
+Current development revision: 1.0.0-rc.2; latest published candidate is shown by the release link above. Codex, Cursor and Claude Code installation layouts were verified through the skills CLI; native agent execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). [![Static validation](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml)
 
-Run `node scripts/validate.mjs` and `node --test tests/policy.test.mjs tests/fixture.test.mjs` from the repository root; it checks metadata, index, required sections, fixtures and local links. See [verification results](docs/VERIFICATION.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate.
+Run `npm ci --ignore-scripts --no-audit --no-fund`, `npm run validate` and `npm test` from the repository root; the validator checks metadata, exact index ranges and hashes, schemas, sample records, links/anchors and report structure. See [verification results](docs/VERIFICATION.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate.
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+The [execution protocol](references/EXECUTION-PROTOCOL.md) defines safety, capability probes, bounded reference batches, stable IDs and checkpoint fingerprints. [Domain annexes](references/DOMAIN-ANNEXES.md) add applicable standards and non-web checks. The [checklist](references/checklist.json) indexes all mandatory-if-applicable source sections; it does not replace reading the source. Entire audits can be lengthy: estimate work from the actual inventory and checkpoint rather than reducing required coverage.

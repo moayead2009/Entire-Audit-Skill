@@ -13,3 +13,11 @@ Store outside repo/webroot. Never commit populated records.
 | Remediation | allowance, stage, finding IDs, backup, change, baseline, retest/regression, status |
 | Checkpoint | see checkpoint.json; baseline, remaining tests, next safe action, blockers, configuration |
 | Traceability/threat model | requirement IDs, source, boundaries, risks, control/test IDs, residual risks |
+
+| Safety gate | decision ID, command/tool, baseline, authority/target, check results, evidence, ALLOW/BLOCK, constraints, fallback, timestamp |
+| Capability | host/version, capability, probe, evidence, permitted scope, fallback, affected test IDs |
+| Section coverage | stable section ID, source digest, exact loaded ranges, obligations, status, evidence/reason |
+| Stable ID mapping | canonical ID, unit identity, root cause/requirement, aliases, split/merge, independent reconciliation |
+| Standards | edition, URL, access date, clause, applicability, metric/target, atomic test IDs and evidence |
+| Containment | P0 ID, observed exposure, approval, backup, minimal action, rollback, retest |
+| Regression | finding ID, before/after baseline and test results, dependent checks, permanent test/CI, owner/trigger |

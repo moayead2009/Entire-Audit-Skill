@@ -9,7 +9,9 @@
     "max_minutes": null,
     "max_tokens": null,
     "max_api_cost": null,
-    "production_write_tests": false
+    "production_write_tests": false,
+    "currency": null,
+    "report": "markdown"
   },
   "completed_sections": [],
   "remaining_sections": [],
@@ -26,5 +28,10 @@
   "record_ids": [],
   "scope_fingerprint": "",
   "permission_fingerprint": "",
-  "config_fingerprint": ""
+  "config_fingerprint": "",
+  "schema_version": 2,
+  "section_records": [],
+  "remaining_tests": [],
+  "unchecked_obligations": [],
+  "ledger_fingerprint": ""
 }

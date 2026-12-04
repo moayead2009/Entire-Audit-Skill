@@ -7,13 +7,14 @@ git clone https://github.com/moayead2009/Entire-Audit-Skill.git entire-audit
 cd entire-audit
 # Replace the placeholder with a reviewed commit SHA or published release tag.
 git checkout --detach <reviewed-commit-or-tag>
-node scripts/validate.mjs
+npm ci --ignore-scripts --no-audit --no-fund
+npm run validate
 ```
 
-Node is needed only for the optional repository validator. The audit itself needs appropriate read-only repo, browser, test environment and other authorized access; missing tools reduce provable scope.
+Node 22+ and the locked npm development dependency are needed only for optional repository validation, not for installing or using the skill. The audit itself needs appropriate read-only repo, browser, test environment and other authorized access; missing tools reduce provable scope.
 
 ## Muse
-Ask Muse to install the complete repository as a local custom skill named entire_audit, using its current supported installation mechanism (previous setup used ~/workspace/custom-skills/entire_audit). Include SKILL.md, skill.yaml and every reference, schema and template. Verify discovery through its actual skill search tool, verify all files and exact pinned revision. If external copying is blocked, stop installation and report the restriction; do not reconstruct from headings. Native Agent Skills uses the hyphenated directory name; Muse registration may differ.
+Ask Muse to install the complete repository as a local custom skill named entire_audit, using its current supported installation mechanism (previous setup used ~/workspace/custom-skills/entire_audit). Include SKILL.md, skill.yaml and every reference, schema and template. Verify discovery through its actual skill search tool, verify all files and exact pinned revision. If external copying is blocked, stop installation and report the restriction; do not reconstruct from headings. Native Agent Skills uses the hyphenated directory name; Muse registration uses the underscore alias in skill.yaml (title, category and include_in_prompt are Muse-specific registration metadata, not Agent Skills frontmatter). If Muse requires the native directory layout, retain the hyphenated name and use the alias only for registration; verify actual host behavior rather than changing the canonical SKILL.md name.
 
 ## Platform-specific guidance
 Start from a reviewed full checkout, not individual file copies. Follow the current host documentation and verify discovery and access to both detailed reference files, their index, and the supporting rules.
@@ -35,8 +36,11 @@ Invoke: Use Entire Audit on this project, audit only. Optional: suggest_features
 
 Run from an intended project directory, not your home directory. Pin the reviewed prerelease:
 
-\`\`\`sh
+```sh
 npx skills add moayead2009/Entire-Audit-Skill@v1.0.0-rc.1 --skill entire-audit --agent codex claude-code cursor --copy
-\`\`\`
+```
 
 The project-local layout was tested with a full commit pin for these three targets. Native agent invocation still needs testing. The public directory is [skills.sh](https://skills.sh/moayead2009/entire-audit-skill/entire-audit).
+
+## Verify discovery and revision
+Record host version and actual discovery result; check SKILL.md, both long references, checklist.json, EXECUTION-PROTOCOL.md, DOMAIN-ANNEXES.md and supporting schemas/templates byte-for-byte against the reviewed revision. Follow current host documentation if paths change. Installation alone is not an executed audit. External documentation can change; verify at installation time.

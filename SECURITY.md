@@ -1,3 +1,5 @@
 # Security policy
 
 Do not post sensitive findings or credentials in public issues. Use GitHub's private vulnerability reporting if enabled on this repository; otherwise contact the maintainer privately through their GitHub profile's available contact method. Include affected revision, minimal synthetic reproduction, impact and suggested mitigation. Do not test unrelated production systems or disclose customer data. This repository is a release candidate; fixes are reviewed by the maintainer. No guaranteed response SLA.
+
+Triage: report revision, affected contract or script, severity rationale, safe reproduction and proposed mitigation. Do not publish exploit or private data before coordinated review. The maintainer will assess scope, isolate/reproduce safely, prioritize critical issues, coordinate a fix and record limitations. No fixed response deadline or safe-harbor authorization for testing third-party systems is promised. Only the local synthetic fixtures are intended for deliberate defect testing.
