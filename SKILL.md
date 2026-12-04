@@ -21,6 +21,16 @@ Do not substitute this summary for the references. If a reference file is missin
 
 - Keep records in an isolated local workspace outside the repo and webroot. Never commit, deploy, publish, or expose records, secrets, credential values, or private customer data.
 
+## Execution mandate: do every applicable test, do not ask again
+
+- Asking for an entire audit is approval to run every applicable audit test in this skill. Do not ask the owner to approve, allow, or say "do it" again for any test already required here.
+- This pre-approval covers, inside audit scope: reading code, database, server, logs, and config names; rendered desktop/mobile/zoom checks; synthetic accounts and synthetic data; rendered login and role checks; test-mode payments and webhooks; test emails to the owner or approved test inboxes; isolated backup restore; alert tests; adversarial checks on synthetic data; and cleanup back to baseline counts.
+- Use every access already available before calling anything Blocked: repo, server, database, browser, saved logins through their approved flow, provider test modes, logs, and records. "Not tried", "safe read-only only", "no synthetic test attempted", and "waiting for owner to say do it" are not Blocked reasons.
+- If one route fails, try the next real route: another browser, API, CLI, direct database read, provider dashboard, isolated copy, or synthetic equivalent. Record each attempt and result.
+- Blocked is a last resort only, after exhausting available access and alternatives. Every Blocked item must name the exact external blocker, attempts made, evidence, owner, and next action. Owner-decision items and boundaries the owner already set (held root move, live payments, mass email, real customer contact) stay Blocked or Owner Decision; never break them to finish a test.
+- Do not stop early, do not finish with Not Run items, and do not report done while resolvable Blocked items remain. Keep working until every applicable test is Pass, Fail, N/A with reason, or truly Blocked under the rule above.
+- This mandate is for audit tests only. Fixes still need owner allowance: a task, a batch, a stated batch size, or "do all".
+
 ## Inventory and coverage
 
 - Freeze the baseline first. Record live and repo commit or version, URLs, environment, date, mode, and whether live matches repo.
