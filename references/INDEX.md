@@ -1,8 +1,10 @@
 # Reference index
 
-Read each reference preamble first: sections-01-42.md lines 1–22; sections-43-70.md lines 1–20. Read base control and gate sections first (Part 1 0–11 and Part 4/5 51–70); then every applicable domain section and matching expansion. The tables below give 1-based inclusive ranges for chunked reads; they are not a substitute for source text. Track each entry individually. If tools cannot read ranges, read the file in successive chunks. Do not skip any mandatory section.
+Read both reference preambles first, then base controls and gate sections (Part 1 0–11 and Part 4/5 51–70). Read every applicable base and expansion section in indexed batches. Ranges are 1-based inclusive. This index does not replace reference text.
 
 ## sections-01-42.md
+
+Preamble: lines 1–22
 
 | Section | Lines |
 |---|---|
@@ -117,6 +119,8 @@ Read each reference preamble first: sections-01-42.md lines 1–22; sections-43-
 
 ## sections-43-70.md
 
+Preamble: lines 1–20
+
 | Section | Lines |
 |---|---|
 | 43. Finding, stage, and change lifecycle control | 21–45 |
@@ -174,5 +178,5 @@ Read each reference preamble first: sections-01-42.md lines 1–22; sections-43-
 | Expansion Section 67 - Production environment parity | 1332–1357 |
 | Expansion Section 68 - Measurable acceptance criteria | 1358–1383 |
 | Expansion Section 69 - Coverage verification and N/A audit | 1384–1408 |
-| Expansion Section 70 - Residual uncertainty and honest assurance | 1409–1437 |
+| Expansion Section 70 - Residual uncertainty and honest assurance | 1409–1436 |
 

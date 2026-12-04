@@ -21,3 +21,13 @@ export function permitted(x) {
 export function checkpointCompatible(x,y) {
  return ['skill_revision','project_baseline','mode','scope_fingerprint','permission_fingerprint','config_fingerprint'].every(k=>x[k]&&x[k]===y[k]);
 }
+export function enabledModules(config={}) {
+ return {mandatory:true,productCompleteness:true,style:true,compliance:true,suggestions:config.suggest_features===true,competitorResearch:config.competitor_research===true};
+}
+export function reportCounts(counts,findings,suggestions=[],stages=[]) {
+ const required=counts.pass+counts.fail+counts.blocked+counts.not_run;
+ const ids=Array.from(new Set(findings.map(x=>x.id)));
+ const launch=findings.filter(x=>x.severity!=='P4').map(x=>x.id);
+ const roadmap=stages.flatMap(x=>x.ids);
+ return {required,total:required+counts.na,executed:counts.pass+counts.fail,findings:ids.length,suggestions:suggestions.length,roadmapValid:roadmap.length===launch.length&&new Set(roadmap).size===roadmap.length&&launch.every(x=>roadmap.includes(x)),nextTask:roadmap[0]??null};
+}

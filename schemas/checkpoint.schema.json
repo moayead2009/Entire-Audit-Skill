@@ -89,6 +89,15 @@
         "type": "string",
         "minLength": 1
       }
+    },
+    "scope_fingerprint": {
+      "type": "string"
+    },
+    "permission_fingerprint": {
+      "type": "string"
+    },
+    "config_fingerprint": {
+      "type": "string"
     }
   },
   "required": [
@@ -100,7 +109,10 @@
     "completed_sections",
     "remaining_sections",
     "counts",
-    "next_action"
+    "next_action",
+    "scope_fingerprint",
+    "permission_fingerprint",
+    "config_fingerprint"
   ],
   "additionalProperties": true
 }

@@ -16,4 +16,4 @@ jobs:
       - name: Validate structure and reference coverage
         run: node scripts/validate.mjs
       - name: Test deterministic policy fixtures
-        run: node --test tests/policy.test.mjs
+        run: node --test tests/policy.test.mjs tests/fixture.test.mjs

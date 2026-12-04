@@ -23,5 +23,8 @@
   "next_action": "",
   "blockers": [],
   "authorization_refs": [],
-  "record_ids": []
+  "record_ids": [],
+  "scope_fingerprint": "",
+  "permission_fingerprint": "",
+  "config_fingerprint": ""
 }

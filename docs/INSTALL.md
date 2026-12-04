@@ -30,3 +30,13 @@ Start from a reviewed full checkout, not individual file copies. Follow the curr
 These installation routes are documentation-based, not end-to-end test results. See COMPATIBILITY.md. Do not bypass host security restrictions.
 
 Invoke: Use Entire Audit on this project, audit only. Optional: suggest_features=true; competitor_research=true. Do not provide passwords or tokens in chat. Fixes require separate scoped approval.
+
+## Skills CLI (verified project-local installation layout)
+
+Run from an intended project directory, not your home directory. Pin the reviewed prerelease:
+
+\`\`\`sh
+npx skills add moayead2009/Entire-Audit-Skill@v1.0.0-rc.1 --skill entire-audit --agent codex claude-code cursor --copy
+\`\`\`
+
+The project-local layout was tested with a full commit pin for these three targets. Native agent invocation still needs testing. The public directory is [skills.sh](https://skills.sh/moayead2009/entire-audit-skill/entire-audit).

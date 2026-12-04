@@ -16,3 +16,19 @@ test('external grant, charge, customer contact or untrusted live endpoint reject
 test('optional suggestion not authorized by do-all',()=>assert.equal(permitted({...scope,kind:'fix',currentFixAllowance:true,optionalSuggestion:true}),false));
 test('fix requires current authorization',()=>{assert.equal(permitted({...scope,kind:'fix',currentFixAllowance:false}),false);assert.equal(permitted({...scope,kind:'fix',currentFixAllowance:true}),true)});
 test('checkpoint rejects baseline or permission drift',()=>{const x={skill_revision:'s',project_baseline:'p',mode:'AUDIT_ONLY',scope_fingerprint:'a',permission_fingerprint:'b',config_fingerprint:'c'};assert.equal(checkpointCompatible(x,{...x}),true);assert.equal(checkpointCompatible(x,{...x,project_baseline:'new'}),false);assert.equal(checkpointCompatible(x,{...x,permission_fingerprint:'new'}),false)});
+import {enabledModules,reportCounts} from './policy-model.mjs';
+test('optional modules independently configurable; mandatory modules always enabled',()=>{
+ for(const s of [false,true])for(const c of [false,true]){
+  const x=enabledModules({suggest_features:s,competitor_research:c});assert.equal(x.suggestions,s);assert.equal(x.competitorResearch,c);
+  for(const k of ['mandatory','productCompleteness','style','compliance'])assert.equal(x[k],true);
+ }
+});
+test('report reconciliation and suggestion exclusion',()=>{
+ const findings=[{id:'ISSUE-001',severity:'P0'},{id:'IMP-001',severity:'P3'},{id:'FEATURE-002',severity:'P4'}];
+ const c={pass:8,fail:2,blocked:1,not_run:1,na:2},s=[{id:'SUGGESTION-001'}];
+ const x=reportCounts(c,findings,s,[{ids:['ISSUE-001','IMP-001']}]);
+ assert.deepEqual(x,{required:12,total:14,executed:10,findings:3,suggestions:1,roadmapValid:true,nextTask:'ISSUE-001'});
+ assert.equal(reportCounts(c,findings,s,[{ids:['ISSUE-001','SUGGESTION-001']}]).roadmapValid,false);
+ assert.equal(reportCounts(c,findings,s,[{ids:['ISSUE-001','ISSUE-001']}]).roadmapValid,false);
+ assert.equal(reportCounts(c,[],[],[]).nextTask,null);
+});

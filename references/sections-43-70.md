@@ -595,7 +595,7 @@ omitted combinations, or ran in a materially non-representative environment.
   environment differences, independence limitations, weaker-evidence areas,
   blocked items, owner decisions, accepted risks, and assumptions.
 - Residual uncertainty appears in persistent records and is summarized in the
-  5-line chat header. Gate verdicts must reflect it under section 65.
+  structured Markdown summary. Gate verdicts must reflect it under section 65.
 - Absolute defect-absence claims are never permitted. Never promise bug-free,
   nothing left, or that no future auditor could find another issue.
 - Assurance statements must name scope, baseline, environments, inventory,
@@ -1417,8 +1417,7 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
   uncertainty small in count but critical in surface, accepted risk with no
   expiry or review trigger; combination - independence limitation plus parity
   gap plus blocked critical test, each softening assurance together. Residual
-  uncertainty appears in persistent records and is summarized in the 5-line
-  chat header, and gate verdicts reflect it under section 65. Part 4 authority
+  uncertainty appears in persistent records and is summarized in the structured Markdown summary, and gate verdicts reflect it under section 65. Part 4 authority
   still governs output: Markdown summary with five information groups, HIGH / MEDIUM / LOW, POST-LAUNCH
   BACKLOG, fewest stages, Stage 1 Task 1 Broken item / Risk / Fix, then wait
   for allowance unless batch size or do-all was explicitly authorized.

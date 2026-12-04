@@ -5,6 +5,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Audit Only by Default](https://img.shields.io/badge/Default-AUDIT_ONLY-green.svg)](#modes-and-optional-settings)
 [![Sections](https://img.shields.io/badge/Coverage-Sections_0--70-purple.svg)](#repository-structure)
+[![Release candidate](https://img.shields.io/badge/release-v1.0.0--rc.1-orange.svg)](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.1)
+[![Installation targets](https://img.shields.io/badge/installation%20targets-3%20checked-blue.svg)](docs/COMPATIBILITY.md)
+[![skills.sh](https://skills.sh/b/moayead2009/entire-audit-skill)](https://skills.sh/moayead2009/entire-audit-skill/entire-audit)
 
 **An exhaustive, evidence-based audit skill for AI coding agents.**
 
@@ -43,6 +46,12 @@ Entire Audit is built to prevent that:
 ## How it works
 
 ![How Entire Audit Works](assets/workflow.png)
+
+### Synthetic fixture demonstration
+
+![Demonstration of actual synthetic fixture renders and HTTP checks](assets/demo.gif)
+
+The GIF uses real local Chrome captures and HTTP fixture tests, plus an illustrative report; it is not a recording of a full autonomous audit or a certification of an AI platform.
 
 ## Quick start
 
@@ -94,9 +103,9 @@ Use existing authorized tools. No additional connectors, permission grants or ex
 
 ## Status and validation
 
-Release candidate 1.0.0-rc.1. Native platform execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). [![Static validation](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml)
+Release candidate 1.0.0-rc.1. Codex, Cursor and Claude Code installation layouts were verified through the skills CLI; native agent execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). [![Static validation](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml)
 
-Run `node scripts/validate.mjs` and `node --test tests/policy.test.mjs` from the repository root; it checks metadata, index, required sections, fixtures and local links. See [verification results](docs/VERIFICATION.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate.
+Run `node scripts/validate.mjs` and `node --test tests/policy.test.mjs tests/fixture.test.mjs` from the repository root; it checks metadata, index, required sections, fixtures and local links. See [verification results](docs/VERIFICATION.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate.
 
 ## License
 
