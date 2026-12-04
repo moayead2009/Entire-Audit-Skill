@@ -26,7 +26,7 @@ Entire Audit is built to prevent that:
 Paste this repository link into your project chat:
 
 ```text
-https://github.com/moayead2009/entire-audit-skill
+https://github.com/moayead2009/Entire-Audit-Skill
 
 Use this entire-audit skill on this project, audit only.
 ```
@@ -73,7 +73,7 @@ No audit can promise zero defects. The header always states residual uncertainty
 ## Repository structure
 
 ```text
-entire-audit-skill/
+Entire-Audit-Skill/
 |-- README.md
 |-- SKILL.md
 |-- skill.yaml
