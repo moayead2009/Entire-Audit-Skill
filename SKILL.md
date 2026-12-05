@@ -4,7 +4,7 @@ description: Evidence-based full project audit for security, UI and UX, code, ad
 license: MIT
 compatibility: Requires authorized project access; runtime verification needs suitable isolated tools. Node is optional for local validation.
 metadata:
-  version: "1.0.0-rc.3"
+  version: "1.0.0-rc.4"
 ---
 
 # Entire Audit

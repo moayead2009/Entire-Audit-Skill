@@ -1,5 +1,8 @@
 # Verification record
 
+## RC.4 candidate
+Local source review completed: [requirement preservation](REQUIREMENT-PRESERVATION.md), 164 headings and 55 changed hunks. The exact verified commit, CI, test inventory, installation, scans and demo evidence are in [RC.4 release notes](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.4). Native AI verification and external Snyk reassessment remain outstanding.
+
 ## RC.3 candidate
 The exact verified candidate SHA, final Actions run, install check, test inventory and scan results are recorded in [RC.3 release notes](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.3). This avoids the self-referential commit-hash problem. The earlier main failure after adding paste-link preview checks was resolved at [69a55d7](https://github.com/moayead2009/Entire-Audit-Skill/commit/69a55d725b537979443c3b0d271a522212a6d9f8), [successful CI](https://github.com/moayead2009/Entire-Audit-Skill/actions/runs/47462875739). Native agent execution and external Snyk reassessment remain pending. See [external security assessment](SKILL-SECURITY.md).
 

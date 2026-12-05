@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0-rc.4 — local completion pass
+- Consolidated repeated gate instructions and documented the original-source change review (164 headings; 55 reviewed diff hunks).
+- Refactored validation, ledger, indexing, and reporting helpers; separated historical cases from current coverage, added runtime ledger schema checks and safe error output.
+- Tested a real local HTTP remediation ledger and 10,000-case reconciliation; completed desktop, mobile and admin demo reproduction in a separate directory.
+- Independent semantic/native verification and external HIGH reassessment remain outstanding. No stable certification.
+
 ## 1.0.0-rc.3 — second independent review corrections
 - Restored CI after paste-link metadata requirements; fixed test-type extraction and added an independent regression check.
 - Added 82 generated paired-topic modules and compact agent index plus governing control coverage. Original source ranges and requirements retained; semantic consolidation not certified.

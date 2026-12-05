@@ -484,30 +484,7 @@ never PASS/READY/CONDITIONALLY READY, unless the owner explicitly redefines
 scope to exclude that surface and the reduced scope is stated in header and
 records.
 
-Gate A PASS requires reconciled inventory, unit-coverage ledger accounts for every inventory unit (atomic cases counted separately),
-Not Run = 0, unchecked required tests = 0, every N/A reasoned, every noncritical Blocked
-resolved or explicitly owner-accepted as residual risk with owner/next action; critical blocked evidence forces INSUFFICIENT EVIDENCE,
-traceability/threat/combination/code-coverage/environment-parity coverage
-reported, records reconciled, and residual uncertainty disclosed. Any
-unaccepted Blocked required test makes Gate A INCOMPLETE, or INSUFFICIENT
-EVIDENCE when a critical surface is blocked and unverified.
-
-Gate B is N/A (AUDIT_ONLY) in audit-only mode. In fix mode it is IN PROGRESS
-while authorized remediation is unfinished and BLOCKED when remediation cannot
-proceed due to blocked access/decision/dependency. Gate B PASS requires every
-P0-P3 launch-scope item Verified-Closed with retest evidence, dependency
-regression complete, and regression protection added where technically
-possible. Blocked, Owner Decision, Deferred, Accepted Risk, Open, Fixing, or
-Fixed-Unverified launch-scope items prevent Gate B PASS.
-
-Gate C READY requires Gate A PASS and the applicable remediation condition in OPERATING-RULES.md (including two full clean passes in either mode), no open Launch Blocker Yes
-item, every Launch Blocker Conditional item verified closed, no blocked
-critical test, no material environment-parity gap, backup/restore, rollback,
-monitoring/alerts, support/operations, legal/privacy/payment/security duties,
-and measurable acceptance criteria proven. Owner-accepted exceptions or
-residual risks permit at most Gate C CONDITIONALLY READY with each condition
-and risk named. Otherwise Gate C is NOT READY, or INSUFFICIENT EVIDENCE under
-the critical-surface rule.
+Derive all gate verdicts from OPERATING-RULES.md and the reconciled gate worksheet. Report unit reconciliation separately from atomic-case counts, threat and traceability coverage, combination/code coverage, parity and residual uncertainty. Keep every nonclosed launch item visible; do not count it as verified closure.
 
 Zero unchecked tests alone is insufficient if tests failed, remain blocked,
 were inadequately designed, used code-derived oracles, lacked bound evidence,
@@ -1277,22 +1254,7 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
 - Common misses: substitute verdict words, scores or stage completion treated
   as gates, merged or deployed code treated as verified, and HTTP 200 treated
   as readiness.
-- Pass / Fail / Blocked: Gate A PASS requires reconciled inventory, ledger rows
-  equal to inventory units, Not Run equals 0, unchecked required tests equals 0,
-  every N/A reasoned, every noncritical Blocked resolved or explicitly owner-accepted as
-  residual risk with owner and next action; critical blocked evidence forces INSUFFICIENT EVIDENCE, and traceability, threat,
-  combination, code-coverage, and parity coverage reported. Any unaccepted
-  Blocked required test makes Gate A INCOMPLETE, or INSUFFICIENT EVIDENCE under
-  the critical-surface rule. Gate B PASS requires every P0-P3 launch-scope item
-  Verified-Closed with retest evidence, dependency regression complete, and
-  regression protection added where technically possible. Gate C READY requires
-  Gate A PASS and the applicable remediation condition in OPERATING-RULES.md (including two full clean passes in either mode), no open Launch Blocker Yes, every Conditional
-  blocker verified closed, no blocked critical test, no material parity gap,
-  and backup, restore, rollback, monitoring, alerts, support, operations,
-  legal, privacy, payment, security, and measurable acceptance duties proven.
-  Owner-accepted exceptions permit at most CONDITIONALLY READY with each
-  condition and risk named; otherwise NOT READY, or INSUFFICIENT EVIDENCE under
-  the critical-surface rule.
+- Pass / Fail / Blocked: apply OPERATING-RULES.md to the full gate worksheet and report exact verdicts and conditions. Reconcile each inventory unit, atomic case, traceability/threat assessment, combination/code coverage and parity record; do not infer readiness from zero unchecked tests.
 
 ### Expansion Section 66 - Continuous regression protection
 

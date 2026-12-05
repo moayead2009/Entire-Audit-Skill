@@ -799,7 +799,7 @@
     "start": 163,
     "end": 176,
     "id": "P1-9-B",
-    "sha256": "25bd2b4ac05b1b54fe3ca3c2f373ece46f49ad3a7597d28521e931c6418c2ae6",
+    "sha256": "31a4d9bd6ff9b4ef31d14a61321c3d4d7fd6c37df78ced7a7a3e2a4c3aedf817",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
@@ -821,21 +821,21 @@
         "id": "P1-9-B-C003",
         "start": 167,
         "end": 167,
-        "sha256": "e4d8cac50334f21d25a8326b59064694aa0c5a141fb7615669af9e6e3a1c387e",
+        "sha256": "7e2fa2444af6feeaf16f5b816b7eeed3b57089e342fc8fad9bf824590505b897",
         "test_type_mentions": []
       },
       {
         "id": "P1-9-B-C004",
         "start": 168,
         "end": 168,
-        "sha256": "09316ad66d5782e876852cc487c48cf985d525558f95b213c209fa199f7b4b5f",
+        "sha256": "48d024a7dd79141e05ff0e14b61e82e028f6e6450ab3b6002acdeb037968df4f",
         "test_type_mentions": []
       },
       {
         "id": "P1-9-B-C005",
         "start": 169,
         "end": 169,
-        "sha256": "3de0b77c7fdc03092afdb8558eb0b61181db6100a27543746914db3218b918ac",
+        "sha256": "c7ea88a283e499f5d1a4e2d6cb40aaae9080f51a34b9451b312f1b88a2dcc490",
         "test_type_mentions": []
       },
       {
@@ -3705,7 +3705,7 @@
     "start": 711,
     "end": 724,
     "id": "P2-38-B",
-    "sha256": "810a1f00c768635c2c6196debf1cbb80c744e79bec0f8a85f1bf734bd2dbcd07",
+    "sha256": "6489315691b95dafa6c71dbc6b1ea61ada3718b5b4b922a89c0778989753372b",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
@@ -3755,7 +3755,7 @@
         "id": "P2-38-B-C007",
         "start": 719,
         "end": 719,
-        "sha256": "1e46dcaa991fd85deddc1b762645844a86ca032d8bf1e9af00b541c2160f3376",
+        "sha256": "983aeb72bb2456a525538d32932eb07b391d362df31f8c054688e1e499196058",
         "test_type_mentions": []
       },
       {
@@ -3769,7 +3769,7 @@
         "id": "P2-38-B-C009",
         "start": 723,
         "end": 723,
-        "sha256": "d287a2c49437c587e1a63c06d427b19d78c3d6507ce3cf1e51304a7b4d44c533",
+        "sha256": "f143d84738b55c45a04c31fe3b6029c55ee59a14524ada73bd71246680f177c2",
         "test_type_mentions": []
       }
     ]
@@ -3780,7 +3780,7 @@
     "start": 725,
     "end": 737,
     "id": "P2-39-B",
-    "sha256": "ccd83b182cac3aaf551775d9db2ad046321ddc1b2e9a71ec3cd7e26f6d982580",
+    "sha256": "aa58fc3cdfdf98fe117b8ed679cb86516599c616d2e3bd2baa63fe5c9ccc2a5d",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
@@ -3809,7 +3809,7 @@
         "id": "P2-39-B-C004",
         "start": 730,
         "end": 730,
-        "sha256": "9a41b6256b3643225b9756f61864759441940300adda0508bae668faf8337cd7",
+        "sha256": "dedf1388c932a85dac6850fdfd07b4dd7a8b276fc5f0ddf5963d0a752ca90f75",
         "test_type_mentions": []
       },
       {
@@ -4538,7 +4538,7 @@
     "start": 850,
     "end": 856,
     "id": "P1-9-X",
-    "sha256": "0da15cc5edc203f7ead7b418f699d489b0e12b9b485874c2aee19e8daf55acaa",
+    "sha256": "3f89d616d0b5ba4fbfc01664edad7d05a8b1252ba94e7e6c8cfce757e6b1a83e",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
@@ -4574,7 +4574,7 @@
         "id": "P1-9-X-C005",
         "start": 855,
         "end": 855,
-        "sha256": "eed6ab3b3ff4bc2b554c4c269beb5db5da3ebe22f5e15a39c11fb81919f62bc8",
+        "sha256": "b90b059febc1e3a0366e7581d2f61894f6f4702dececcf6149a9b38733bd94d1",
         "test_type_mentions": []
       }
     ]
@@ -6143,7 +6143,7 @@
     "start": 1090,
     "end": 1096,
     "id": "P2-32-X",
-    "sha256": "a2569df6df4baf4f4eeea5a5bcc3155cfb58c743149ac3fb564804f50cf64409",
+    "sha256": "9c974a4874655bc41656344761d054dce0ca4f0c94d3d836d4b4fe6fd072bd9f",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
@@ -6179,7 +6179,7 @@
         "id": "P2-32-X-C005",
         "start": 1095,
         "end": 1095,
-        "sha256": "1ed31cc9e98074bdd6e1e0d0090ba926c689b6a46d646b680947af7aa578fb8a",
+        "sha256": "576a86f41dcc80c691921616c6f8b81764552d906a8820fc69d9b965012469d3",
         "test_type_mentions": []
       }
     ]
@@ -6443,7 +6443,7 @@
     "start": 1132,
     "end": 1138,
     "id": "P2-38-X",
-    "sha256": "af9f3a7fac798e47a7d66d77d2da6359fe857758fa7ed9318f9b8f50d9958fdc",
+    "sha256": "f4ff828f03229b5dc1a98d14b0d6a8b04d05c708e2fb802b2efb9b1a061d964e",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
@@ -6479,7 +6479,7 @@
         "id": "P2-38-X-C005",
         "start": 1137,
         "end": 1137,
-        "sha256": "77019a678d94e789153ad3594f0d9eb7bb0e6cf98bcf220b4788d068611c66f2",
+        "sha256": "955b562ab6d266fb9d448f24815d054bf4d90e99e59620d6ef5e2684c2645e3b",
         "test_type_mentions": []
       }
     ]
@@ -6490,7 +6490,7 @@
     "start": 1139,
     "end": 1145,
     "id": "P2-39-X",
-    "sha256": "a157273d0f6ed8d7d1af345ac3a70a6368f10b4cf7d3aee47175c993fa3a3720",
+    "sha256": "ce4b11b7decfdc0370a17243276dd1c5afd1ba4eb08c56ce02e3373a9460ced4",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
@@ -6526,7 +6526,7 @@
         "id": "P2-39-X-C005",
         "start": 1144,
         "end": 1144,
-        "sha256": "25c03e799781b16388b6d6659b358084c03202465e32432535f417f1fafe7e41",
+        "sha256": "1a4ee626789d6d0bf394bad7a3407e34de188212b8c7d1ca9aef991b3f512800",
         "test_type_mentions": []
       }
     ]
@@ -7742,9 +7742,9 @@
     "file": "references/sections-43-70.md",
     "heading": "65. Objective completion gates - exact enums and rules",
     "start": 471,
-    "end": 515,
+    "end": 492,
     "id": "S65-B",
-    "sha256": "2ee8663607f22712b88ded756da2ca637c35c5a4ec3e8a49b38a27ea8dc73a6b",
+    "sha256": "0615085fc4eae9f0872a72a8bc26c87d4cd5a1d20c6d383b9d328f933b9dc3c7",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
@@ -7786,28 +7786,14 @@
       {
         "id": "S65-B-C006",
         "start": 487,
-        "end": 493,
-        "sha256": "e4983918ed44a0d5b8a311801c77917464228de2867703540d4b0daf801f6006",
+        "end": 487,
+        "sha256": "8f2c41807f5229f58a8cd4b9904df2e288bde578d7772241c600576357d4939a",
         "test_type_mentions": []
       },
       {
         "id": "S65-B-C007",
-        "start": 495,
-        "end": 501,
-        "sha256": "ebd04a8a36e4ac40b8e029fada0dd2bc3b0adb3329384465579061fc01a21765",
-        "test_type_mentions": []
-      },
-      {
-        "id": "S65-B-C008",
-        "start": 503,
-        "end": 510,
-        "sha256": "f4a6192814402490a00d5a6fdcf00fc4bf7eab983c264f72d72d67f0aa55dc46",
-        "test_type_mentions": []
-      },
-      {
-        "id": "S65-B-C009",
-        "start": 512,
-        "end": 514,
+        "start": 489,
+        "end": 491,
         "sha256": "78650cdb730f38427c042cc7d589a90d5971079a261c128fd39109a5e5d0eb82",
         "test_type_mentions": []
       }
@@ -7816,8 +7802,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "66. Continuous regression protection",
-    "start": 516,
-    "end": 534,
+    "start": 493,
+    "end": 511,
     "id": "S66-B",
     "sha256": "72c965b726ad8733cf4c5a812a64f158e0ce5d1717c478be571fe9a60766cc64",
     "mandatory_if_applicable": true,
@@ -7825,36 +7811,36 @@
     "source_chunks": [
       {
         "id": "S66-B-C001",
-        "start": 518,
-        "end": 521,
+        "start": 495,
+        "end": 498,
         "sha256": "36688ec8eb26db12abd2c14dd316523f0ec4a847626a197642f0cf2181262534",
         "test_type_mentions": []
       },
       {
         "id": "S66-B-C002",
-        "start": 522,
-        "end": 524,
+        "start": 499,
+        "end": 501,
         "sha256": "676028176402e1dbdc2351e03397e79ca3ff52445ef71508e72335b59399543e",
         "test_type_mentions": []
       },
       {
         "id": "S66-B-C003",
-        "start": 525,
-        "end": 527,
+        "start": 502,
+        "end": 504,
         "sha256": "468ea2cbc520a4b8ef217f49222d581c71d4469419f94876df1737d302568490",
         "test_type_mentions": []
       },
       {
         "id": "S66-B-C004",
-        "start": 528,
-        "end": 530,
+        "start": 505,
+        "end": 507,
         "sha256": "54eca604149939ae32cda366429268907878dd2d573dafbe49da4984c2d57d90",
         "test_type_mentions": []
       },
       {
         "id": "S66-B-C005",
-        "start": 531,
-        "end": 533,
+        "start": 508,
+        "end": 510,
         "sha256": "4e908d21e32ab36ad35e2b6d4de283126eef8734d423681334ed0a194947c5d3",
         "test_type_mentions": []
       }
@@ -7863,8 +7849,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "67. Production environment parity",
-    "start": 535,
-    "end": 549,
+    "start": 512,
+    "end": 526,
     "id": "S67-B",
     "sha256": "5b73e5c2029d91bef955c11f4203013e095ed0345334e77705b81fa61f87a7cb",
     "mandatory_if_applicable": true,
@@ -7872,29 +7858,29 @@
     "source_chunks": [
       {
         "id": "S67-B-C001",
-        "start": 537,
-        "end": 540,
+        "start": 514,
+        "end": 517,
         "sha256": "34430b52e1b87fba5777e6722a479e3e1794f9fde28d7eb798a8b7857ea2421d",
         "test_type_mentions": []
       },
       {
         "id": "S67-B-C002",
-        "start": 541,
-        "end": 543,
+        "start": 518,
+        "end": 520,
         "sha256": "ed59df1d36f1076b81a492fc191770a558dfa3363c27c3764d6bb2b66893bbec",
         "test_type_mentions": []
       },
       {
         "id": "S67-B-C003",
-        "start": 544,
-        "end": 546,
+        "start": 521,
+        "end": 523,
         "sha256": "72392e1603e9dedfa2f98545d103b09820c55c8c5ecd5457518dc9c339d56c4f",
         "test_type_mentions": []
       },
       {
         "id": "S67-B-C004",
-        "start": 547,
-        "end": 548,
+        "start": 524,
+        "end": 525,
         "sha256": "70bd8cfdf7004fdb8d77dfaf988a2a289f3ced96d53d129bf8fb56ec654b719b",
         "test_type_mentions": []
       }
@@ -7903,8 +7889,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "68. Measurable acceptance criteria",
-    "start": 550,
-    "end": 563,
+    "start": 527,
+    "end": 540,
     "id": "S68-B",
     "sha256": "8814a2e7a36aa1a3b46cf7b7f8ca5aadad0f81c00be6e9c511dd4fe2f0cec888",
     "mandatory_if_applicable": true,
@@ -7912,29 +7898,29 @@
     "source_chunks": [
       {
         "id": "S68-B-C001",
-        "start": 552,
-        "end": 555,
+        "start": 529,
+        "end": 532,
         "sha256": "c53e5b7bb9d0c4f0ed404fcc4d5c6b8ff1b6ac69934d293251d57d7a9f46f848",
         "test_type_mentions": []
       },
       {
         "id": "S68-B-C002",
-        "start": 556,
-        "end": 558,
+        "start": 533,
+        "end": 535,
         "sha256": "f66d0a69942e049d5996b2b8b051e2f8b4e12baf2b1f5318f3f322a0a0fa1b93",
         "test_type_mentions": []
       },
       {
         "id": "S68-B-C003",
-        "start": 559,
-        "end": 560,
+        "start": 536,
+        "end": 537,
         "sha256": "f877480cea07ac017fda7ec5074f6665efe516a968ce0dff6a9280886d135b17",
         "test_type_mentions": []
       },
       {
         "id": "S68-B-C004",
-        "start": 561,
-        "end": 562,
+        "start": 538,
+        "end": 539,
         "sha256": "76b3d6bad38741581b957dbb17632c289cf09b400d5a0138a567e1f2fc065f0d",
         "test_type_mentions": []
       }
@@ -7943,8 +7929,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "69. Coverage verification and N/A audit",
-    "start": 564,
-    "end": 581,
+    "start": 541,
+    "end": 558,
     "id": "S69-B",
     "sha256": "f30e38713225cad6111acd4fc502def45544dc34e9bdd73f507fc7913aec82c7",
     "mandatory_if_applicable": true,
@@ -7952,29 +7938,29 @@
     "source_chunks": [
       {
         "id": "S69-B-C001",
-        "start": 566,
-        "end": 569,
+        "start": 543,
+        "end": 546,
         "sha256": "c8b3520b0545df82d72d8f91198f6fdc854a88631d6062d9ba1b9a4d69ad3ddb",
         "test_type_mentions": []
       },
       {
         "id": "S69-B-C002",
-        "start": 570,
-        "end": 573,
+        "start": 547,
+        "end": 550,
         "sha256": "cfff2effdf7fe5b3075eac47853c4fc113c8705516341ccbb7b9167497c6adb3",
         "test_type_mentions": []
       },
       {
         "id": "S69-B-C003",
-        "start": 574,
-        "end": 577,
+        "start": 551,
+        "end": 554,
         "sha256": "f97df9ee9eb6623813490971b1466a9966a0fe780252a26afee66ef3d884ec5e",
         "test_type_mentions": []
       },
       {
         "id": "S69-B-C004",
-        "start": 578,
-        "end": 580,
+        "start": 555,
+        "end": 557,
         "sha256": "d64e17b6e3e1e77881b5d8c59f101fa2ba709635bf49b4edf3b795967e3c1946",
         "test_type_mentions": []
       }
@@ -7983,8 +7969,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "70. Residual uncertainty and honest assurance",
-    "start": 582,
-    "end": 618,
+    "start": 559,
+    "end": 595,
     "id": "S70-B",
     "sha256": "99204148409b5ecb8cb9e9601c79c827c6a2f1a318943cc8c2645835ef47444c",
     "mandatory_if_applicable": true,
@@ -7992,57 +7978,57 @@
     "source_chunks": [
       {
         "id": "S70-B-C001",
-        "start": 584,
-        "end": 586,
+        "start": 561,
+        "end": 563,
         "sha256": "dab443c4022a81a27706504d6d1d15602305c91c11559eb311f46afe058b691c",
         "test_type_mentions": []
       },
       {
         "id": "S70-B-C002",
-        "start": 587,
-        "end": 588,
+        "start": 564,
+        "end": 565,
         "sha256": "aafc0d5650d1ae13f4bf35860593b800f75720c45b0f1d42a13738fff7d44daa",
         "test_type_mentions": []
       },
       {
         "id": "S70-B-C003",
-        "start": 589,
-        "end": 590,
+        "start": 566,
+        "end": 567,
         "sha256": "14c0614fa92b3e7aeff14301dd72b27d099e8e76ff56b93b4cd165a1f9ffa535",
         "test_type_mentions": []
       },
       {
         "id": "S70-B-C004",
-        "start": 591,
-        "end": 593,
+        "start": 568,
+        "end": 570,
         "sha256": "1ea94ef8e98aa078167b75051cfddeab1749840e9d9015fce16d99ccc22847cd",
         "test_type_mentions": []
       },
       {
         "id": "S70-B-C005",
-        "start": 594,
-        "end": 595,
+        "start": 571,
+        "end": 572,
         "sha256": "a6ceab5f9bccbd2ed0a9d942c499cf96e6278de52b4786e031a275715a9a179c",
         "test_type_mentions": []
       },
       {
         "id": "S70-B-C006",
-        "start": 597,
-        "end": 597,
+        "start": 574,
+        "end": 574,
         "sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
         "test_type_mentions": []
       },
       {
         "id": "S70-B-C007",
-        "start": 599,
-        "end": 599,
+        "start": 576,
+        "end": 576,
         "sha256": "35c45d21bb929562fde5e7346e29f1cd8ea8a034c7b51323d46ab9fcfba55478",
         "test_type_mentions": []
       },
       {
         "id": "S70-B-C008",
-        "start": 601,
-        "end": 617,
+        "start": 578,
+        "end": 594,
         "sha256": "4c9a795b71feb46b1abbc8ec028bb05f73b39a8d1198f15c9d8caccbc8d8f811",
         "test_type_mentions": [
           "T01",
@@ -8054,8 +8040,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 43 - Finding, stage, and change lifecycle control",
-    "start": 619,
-    "end": 652,
+    "start": 596,
+    "end": 629,
     "id": "S43-X",
     "sha256": "8c738a9b6f64929b6af7144cd66f0cce29fca668f008d2d07edc2f72e4897c12",
     "mandatory_if_applicable": true,
@@ -8063,22 +8049,22 @@
     "source_chunks": [
       {
         "id": "S43-X-C001",
-        "start": 621,
-        "end": 624,
+        "start": 598,
+        "end": 601,
         "sha256": "8619f78c1f2b7d2b5d9987001bbbe267647c02199c8db38c9e2d73ac1c221c24",
         "test_type_mentions": []
       },
       {
         "id": "S43-X-C002",
-        "start": 625,
-        "end": 634,
+        "start": 602,
+        "end": 611,
         "sha256": "242b129cea51b3e08c1848cda2c01e28d77c7913f90be687b53079f34b50e41d",
         "test_type_mentions": []
       },
       {
         "id": "S43-X-C003",
-        "start": 635,
-        "end": 639,
+        "start": 612,
+        "end": 616,
         "sha256": "5239c46e17f115994024b9e20050eee2d387c1bb642ac6a16fe23fc56a035ce4",
         "test_type_mentions": [
           "T01",
@@ -8087,15 +8073,15 @@
       },
       {
         "id": "S43-X-C004",
-        "start": 640,
-        "end": 643,
+        "start": 617,
+        "end": 620,
         "sha256": "8f76aca45502b38ef221b9d0f177e2110f2de06236ea0dcc26d9b9fd259fc68d",
         "test_type_mentions": []
       },
       {
         "id": "S43-X-C005",
-        "start": 644,
-        "end": 651,
+        "start": 621,
+        "end": 628,
         "sha256": "0704175735901617e5daa99cb7a4b3d473068b832d5f9c8eeebea7f4b50ada47",
         "test_type_mentions": []
       }
@@ -8104,8 +8090,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 44 - Every file, account, service, and external surface",
-    "start": 653,
-    "end": 686,
+    "start": 630,
+    "end": 663,
     "id": "S44-X",
     "sha256": "1032047656cf23fa27fcf17a5e0aee81d5f71dbc277fd9113bbd4ca1ad0b9c02",
     "mandatory_if_applicable": true,
@@ -8113,22 +8099,22 @@
     "source_chunks": [
       {
         "id": "S44-X-C001",
-        "start": 655,
-        "end": 660,
+        "start": 632,
+        "end": 637,
         "sha256": "504902cf2deb6d54493381ce3781fb9f71b10bb46b424aafce7884ca9a098b9d",
         "test_type_mentions": []
       },
       {
         "id": "S44-X-C002",
-        "start": 661,
-        "end": 668,
+        "start": 638,
+        "end": 645,
         "sha256": "cc4e5087ca1108dae6b058cb1a29ca858aa0c13dbf66b273312e1fd874905323",
         "test_type_mentions": []
       },
       {
         "id": "S44-X-C003",
-        "start": 669,
-        "end": 673,
+        "start": 646,
+        "end": 650,
         "sha256": "e6cc0e6a679eab369daaa7f9165a73e89c7b42b79bbccc646827b35330215af3",
         "test_type_mentions": [
           "T01",
@@ -8140,15 +8126,15 @@
       },
       {
         "id": "S44-X-C004",
-        "start": 674,
-        "end": 677,
+        "start": 651,
+        "end": 654,
         "sha256": "b1e047bce36ac7949ced06df1246bf995192b4f038b2429bba3f5c475ed80819",
         "test_type_mentions": []
       },
       {
         "id": "S44-X-C005",
-        "start": 678,
-        "end": 685,
+        "start": 655,
+        "end": 662,
         "sha256": "a116b9847a60718dc37766c446f6baba6833b5402a88c7a07b0b332bebae01fd",
         "test_type_mentions": []
       }
@@ -8157,8 +8143,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 45 - Admin configurability and operations control",
-    "start": 687,
-    "end": 718,
+    "start": 664,
+    "end": 695,
     "id": "S45-X",
     "sha256": "4666618449f0df09d3b2e8cadc4e57c66053c22c1359644b20a2bebd343143c9",
     "mandatory_if_applicable": true,
@@ -8166,22 +8152,22 @@
     "source_chunks": [
       {
         "id": "S45-X-C001",
-        "start": 689,
-        "end": 693,
+        "start": 666,
+        "end": 670,
         "sha256": "0ca7fa95b95c56878867e2fca3a7662f917a45ed496030200d13332d496dbadb",
         "test_type_mentions": []
       },
       {
         "id": "S45-X-C002",
-        "start": 694,
-        "end": 702,
+        "start": 671,
+        "end": 679,
         "sha256": "61dc55d9bb47a46a3128c0175aa4cb5a2a8776fd91710ee84dd58513fdf8c419",
         "test_type_mentions": []
       },
       {
         "id": "S45-X-C003",
-        "start": 703,
-        "end": 707,
+        "start": 680,
+        "end": 684,
         "sha256": "0e21925d9c2883748630c368955e1c6046f683242117cd45d8726bd635b4c48f",
         "test_type_mentions": [
           "T02",
@@ -8196,15 +8182,15 @@
       },
       {
         "id": "S45-X-C004",
-        "start": 708,
-        "end": 710,
+        "start": 685,
+        "end": 687,
         "sha256": "6b7b80efab300f5bad5dcc1e52c14bd49dd5979a751a3b29311fb6ab40b251f3",
         "test_type_mentions": []
       },
       {
         "id": "S45-X-C005",
-        "start": 711,
-        "end": 717,
+        "start": 688,
+        "end": 694,
         "sha256": "010177462075c4bba179faac1ba19ef225499d492bcf2c83f28bf743c1fc6044",
         "test_type_mentions": []
       }
@@ -8213,8 +8199,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 46 - AI features, automation, RAG, and agent systems",
-    "start": 719,
-    "end": 749,
+    "start": 696,
+    "end": 726,
     "id": "S46-X",
     "sha256": "20abdc812cf76c1957ba0eda8a01ae03fee37b7b9e021ced7e73139dcaa90d4f",
     "mandatory_if_applicable": true,
@@ -8222,22 +8208,22 @@
     "source_chunks": [
       {
         "id": "S46-X-C001",
-        "start": 721,
-        "end": 724,
+        "start": 698,
+        "end": 701,
         "sha256": "a9729265ad2a99f8f2adb10456ae1941229f39ad5fc576a8f4e1bbe31cbc0843",
         "test_type_mentions": []
       },
       {
         "id": "S46-X-C002",
-        "start": 725,
-        "end": 732,
+        "start": 702,
+        "end": 709,
         "sha256": "5f550be9056cdbc6df5146132809f3c72b4bda610c5f61db77ef09dbcbd2f72e",
         "test_type_mentions": []
       },
       {
         "id": "S46-X-C003",
-        "start": 733,
-        "end": 738,
+        "start": 710,
+        "end": 715,
         "sha256": "89d1bbec92b6d6b1608842df711d7d00313b99e8015f360c08c566ae5c4ea3a7",
         "test_type_mentions": [
           "T03",
@@ -8250,15 +8236,15 @@
       },
       {
         "id": "S46-X-C004",
-        "start": 739,
-        "end": 742,
+        "start": 716,
+        "end": 719,
         "sha256": "339f1b3aec32f42e281905b2f3dec85ca093422f097fc11aa97c6d9e3ece6f57",
         "test_type_mentions": []
       },
       {
         "id": "S46-X-C005",
-        "start": 743,
-        "end": 748,
+        "start": 720,
+        "end": 725,
         "sha256": "a0de6b7ed5f4d0e68d52d4cc6e4ff4f27b8cf05f078f3c0e8f6cc0ac6a0e65ae",
         "test_type_mentions": []
       }
@@ -8267,8 +8253,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 47 - Analytics, product completeness, and commercial readiness",
-    "start": 750,
-    "end": 781,
+    "start": 727,
+    "end": 758,
     "id": "S47-X",
     "sha256": "b0b3f26fd646ad3b66c5e4ca6ac28dd3a4f75c03b0a138d04fa9fefb4d639d59",
     "mandatory_if_applicable": true,
@@ -8276,22 +8262,22 @@
     "source_chunks": [
       {
         "id": "S47-X-C001",
-        "start": 752,
-        "end": 756,
+        "start": 729,
+        "end": 733,
         "sha256": "f2630e8b11884194378f4235a16e4f035f64fad487a859d0229016e0057f2282",
         "test_type_mentions": []
       },
       {
         "id": "S47-X-C002",
-        "start": 757,
-        "end": 764,
+        "start": 734,
+        "end": 741,
         "sha256": "69ee181cc9cf0e43769004a620047be70fd8205b41e01cacd0e0e71fb994f20d",
         "test_type_mentions": []
       },
       {
         "id": "S47-X-C003",
-        "start": 765,
-        "end": 769,
+        "start": 742,
+        "end": 746,
         "sha256": "48b33b8393c635879235c4822a73b0689a79afe044ff3ceed38824627e7a225d",
         "test_type_mentions": [
           "T02",
@@ -8307,15 +8293,15 @@
       },
       {
         "id": "S47-X-C004",
-        "start": 770,
-        "end": 773,
+        "start": 747,
+        "end": 750,
         "sha256": "094c179c2a895d1fe6807f7c685e5645aecea27ab3fa1f2ab807d7abd7fea8c0",
         "test_type_mentions": []
       },
       {
         "id": "S47-X-C005",
-        "start": 774,
-        "end": 780,
+        "start": 751,
+        "end": 757,
         "sha256": "08a02acc63c500dd393870116c0c7e76faa72ded7e35b466254e1b835fb347dd",
         "test_type_mentions": []
       }
@@ -8324,8 +8310,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 48 - Fraud, abuse, capacity, failure, and endurance testing",
-    "start": 782,
-    "end": 811,
+    "start": 759,
+    "end": 788,
     "id": "S48-X",
     "sha256": "b59862b67fc59930f241333797baba16c195f91dba2c8c5a400c975aaa831622",
     "mandatory_if_applicable": true,
@@ -8333,22 +8319,22 @@
     "source_chunks": [
       {
         "id": "S48-X-C001",
-        "start": 784,
-        "end": 787,
+        "start": 761,
+        "end": 764,
         "sha256": "9d5adcb0caab704c88e5894f6902a5dca0469fd82916528ed8891c57302b8d95",
         "test_type_mentions": []
       },
       {
         "id": "S48-X-C002",
-        "start": 788,
-        "end": 795,
+        "start": 765,
+        "end": 772,
         "sha256": "0332a55fe10335297c745abbaf811e30f020c135d932fca04f145f7a05d3b194",
         "test_type_mentions": []
       },
       {
         "id": "S48-X-C003",
-        "start": 796,
-        "end": 800,
+        "start": 773,
+        "end": 777,
         "sha256": "ef4020210f3deaccfb8c38d48ee3c7e3eff37d90e400f10ae89cf944e9cb59f8",
         "test_type_mentions": [
           "T11",
@@ -8360,15 +8346,15 @@
       },
       {
         "id": "S48-X-C004",
-        "start": 801,
-        "end": 804,
+        "start": 778,
+        "end": 781,
         "sha256": "3c6084361c96a07e1ffa4b376941a0c5696fa59b5eacd5b4336230d40d9e6551",
         "test_type_mentions": []
       },
       {
         "id": "S48-X-C005",
-        "start": 805,
-        "end": 810,
+        "start": 782,
+        "end": 787,
         "sha256": "ceae114bd5c47c474da773c907042632f112d3348cc3eac30c1e382c0de20472",
         "test_type_mentions": []
       }
@@ -8377,8 +8363,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 49 - Standards, research, and readiness scoring",
-    "start": 812,
-    "end": 837,
+    "start": 789,
+    "end": 814,
     "id": "S49-X",
     "sha256": "d0513f6dd331e093f743d6d4dfdcaf6fdf97da5499f613f924b7c69bf736a138",
     "mandatory_if_applicable": true,
@@ -8386,22 +8372,22 @@
     "source_chunks": [
       {
         "id": "S49-X-C001",
-        "start": 814,
-        "end": 817,
+        "start": 791,
+        "end": 794,
         "sha256": "debb4e90538541f2f4c2d638cbde663145dd254f63dd01006afea912d658b179",
         "test_type_mentions": []
       },
       {
         "id": "S49-X-C002",
-        "start": 818,
-        "end": 824,
+        "start": 795,
+        "end": 801,
         "sha256": "0fd5a27c61874d53b31d0ffb9bbe9575e83b6dc277d1cc32379649e2ff9ae98d",
         "test_type_mentions": []
       },
       {
         "id": "S49-X-C003",
-        "start": 825,
-        "end": 828,
+        "start": 802,
+        "end": 805,
         "sha256": "bdeff28e459b17fe35f063602007c10e088037bd2b15b7e24b58d0d25d5614df",
         "test_type_mentions": [
           "T01"
@@ -8409,15 +8395,15 @@
       },
       {
         "id": "S49-X-C004",
-        "start": 829,
-        "end": 831,
+        "start": 806,
+        "end": 808,
         "sha256": "279131c594f11e05d42683c79cfb00114fb628e33394d57df8ec7a11cc6851bb",
         "test_type_mentions": []
       },
       {
         "id": "S49-X-C005",
-        "start": 832,
-        "end": 836,
+        "start": 809,
+        "end": 813,
         "sha256": "558e0594d272148c8caac0393b763da16fa4f13f4c5ddf80eb68708a2e265ada",
         "test_type_mentions": []
       }
@@ -8426,8 +8412,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 50 - Documentation and maintainability proof",
-    "start": 838,
-    "end": 864,
+    "start": 815,
+    "end": 841,
     "id": "S50-X",
     "sha256": "6fdbe1764b265deebc19f1624f6524821516d3cfe3eed8ce08a01394cbf9807d",
     "mandatory_if_applicable": true,
@@ -8435,22 +8421,22 @@
     "source_chunks": [
       {
         "id": "S50-X-C001",
-        "start": 840,
-        "end": 843,
+        "start": 817,
+        "end": 820,
         "sha256": "543bf5259ba04b81d982b86b48cbfd1e30a9f181d9b4af7ef58b895ba1aa3e5f",
         "test_type_mentions": []
       },
       {
         "id": "S50-X-C002",
-        "start": 844,
-        "end": 850,
+        "start": 821,
+        "end": 827,
         "sha256": "084f7e3bb71d9a8da3c3b9a3d1ed05dc96d04d3f0e5bd5ad82a3b37ced21dd38",
         "test_type_mentions": []
       },
       {
         "id": "S50-X-C003",
-        "start": 851,
-        "end": 855,
+        "start": 828,
+        "end": 832,
         "sha256": "961b43f8c4ea6f87184420dacb72d7e2d2c651f5d46564cfd92f4a4c924b6a80",
         "test_type_mentions": [
           "T01",
@@ -8461,15 +8447,15 @@
       },
       {
         "id": "S50-X-C004",
-        "start": 856,
-        "end": 858,
+        "start": 833,
+        "end": 835,
         "sha256": "a716504397254e5e34561765fe553aadc7db96a76c9b86a35ee831d34a4d635b",
         "test_type_mentions": []
       },
       {
         "id": "S50-X-C005",
-        "start": 859,
-        "end": 863,
+        "start": 836,
+        "end": 840,
         "sha256": "e17a5cecbaa34ae873d764100fdd6c642a304af939cf88ae6912c57fb462dd80",
         "test_type_mentions": []
       }
@@ -8478,8 +8464,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 51 - Atomic test coverage and evidence binding",
-    "start": 865,
-    "end": 899,
+    "start": 842,
+    "end": 876,
     "id": "S51-X",
     "sha256": "d9c3cbc12a3f427e86bdc5db2ce7a5941243a059114ff8d461bb7407d80b0761",
     "mandatory_if_applicable": true,
@@ -8487,22 +8473,22 @@
     "source_chunks": [
       {
         "id": "S51-X-C001",
-        "start": 867,
-        "end": 871,
+        "start": 844,
+        "end": 848,
         "sha256": "33677a86b87eb5fed08e529c6263df5d1e3ebeabdde5e5ee9dfa478b49585c7e",
         "test_type_mentions": []
       },
       {
         "id": "S51-X-C002",
-        "start": 872,
-        "end": 878,
+        "start": 849,
+        "end": 855,
         "sha256": "5a8da2e507aeb473b6fae5b1de8df00c690afb468c465c117a801182e899e73d",
         "test_type_mentions": []
       },
       {
         "id": "S51-X-C003",
-        "start": 879,
-        "end": 889,
+        "start": 856,
+        "end": 866,
         "sha256": "14046bbe8927a4354ab451e0e684b398b4406d46cc2d6e1feaf9f67d930a2923",
         "test_type_mentions": [
           "T01",
@@ -8526,15 +8512,15 @@
       },
       {
         "id": "S51-X-C004",
-        "start": 890,
-        "end": 892,
+        "start": 867,
+        "end": 869,
         "sha256": "63a89c1ed04d8471fe0e78909ee5940e49ed1d720f6625745ab40fdd4212f87b",
         "test_type_mentions": []
       },
       {
         "id": "S51-X-C005",
-        "start": 893,
-        "end": 898,
+        "start": 870,
+        "end": 875,
         "sha256": "5b785d514ad475e6ba4e95602dbb27df661a1c10ec142f5392ca89dc370cb39c",
         "test_type_mentions": []
       }
@@ -8543,8 +8529,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 52 - Combination testing and criticality",
-    "start": 900,
-    "end": 930,
+    "start": 877,
+    "end": 907,
     "id": "S52-X",
     "sha256": "f1b478a19f10a9e0c3eff031f63177d86046ecbd2c741d7c6651058aac08b496",
     "mandatory_if_applicable": true,
@@ -8552,22 +8538,22 @@
     "source_chunks": [
       {
         "id": "S52-X-C001",
-        "start": 902,
-        "end": 906,
+        "start": 879,
+        "end": 883,
         "sha256": "fac44b93c9415ecdd7441014ec98c7b517275337bd45499180cf26e13668e336",
         "test_type_mentions": []
       },
       {
         "id": "S52-X-C002",
-        "start": 907,
-        "end": 917,
+        "start": 884,
+        "end": 894,
         "sha256": "6e5d46a6817f23b3f43b500d8b933a8973f6b3fba6606072e535459fd2b7bf23",
         "test_type_mentions": []
       },
       {
         "id": "S52-X-C003",
-        "start": 918,
-        "end": 921,
+        "start": 895,
+        "end": 898,
         "sha256": "eed0adc8b5877e9ec76381e1fff97a911be22c284d10bc7317bde187fb9f9a7c",
         "test_type_mentions": [
           "T02",
@@ -8581,15 +8567,15 @@
       },
       {
         "id": "S52-X-C004",
-        "start": 922,
-        "end": 924,
+        "start": 899,
+        "end": 901,
         "sha256": "7b53828584eec7c28350a2e6d70b97364aa682e8d590034bf611c61f9aa70a23",
         "test_type_mentions": []
       },
       {
         "id": "S52-X-C005",
-        "start": 925,
-        "end": 929,
+        "start": 902,
+        "end": 906,
         "sha256": "ad5089db6c38bce077eba9eace6675f7417bca96c1a832b6607c2b060c108c64",
         "test_type_mentions": []
       }
@@ -8598,8 +8584,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 53 - Source-code execution coverage",
-    "start": 931,
-    "end": 956,
+    "start": 908,
+    "end": 933,
     "id": "S53-X",
     "sha256": "6527c72ee12efd7feede04f28272005512b719cfdaff55affad009026a8fb20c",
     "mandatory_if_applicable": true,
@@ -8607,22 +8593,22 @@
     "source_chunks": [
       {
         "id": "S53-X-C001",
-        "start": 933,
-        "end": 936,
+        "start": 910,
+        "end": 913,
         "sha256": "6dd853d38dfbd143ad95fa239a7dd1f5f6a6126266ff1d4d7eb55c147aa3a7c0",
         "test_type_mentions": []
       },
       {
         "id": "S53-X-C002",
-        "start": 937,
-        "end": 943,
+        "start": 914,
+        "end": 920,
         "sha256": "9d7fa557d98254526517335723c2158b7793aa4284daa7fd63046964d63d6e56",
         "test_type_mentions": []
       },
       {
         "id": "S53-X-C003",
-        "start": 944,
-        "end": 947,
+        "start": 921,
+        "end": 924,
         "sha256": "633d2420639dbf7c80bbb6f0c9e7a07298f7dd73fa0f8b8c894c25d0431e9112",
         "test_type_mentions": [
           "T18"
@@ -8630,15 +8616,15 @@
       },
       {
         "id": "S53-X-C004",
-        "start": 948,
-        "end": 950,
+        "start": 925,
+        "end": 927,
         "sha256": "3212eeea9dc6fc593fec839289fc7a5f538873acacf55ad13ae9eb95932b6c7f",
         "test_type_mentions": []
       },
       {
         "id": "S53-X-C005",
-        "start": 951,
-        "end": 955,
+        "start": 928,
+        "end": 932,
         "sha256": "214fb2775080319365321dc0a2df08cd8ad234a851993feb0d71abdde4ee38f2",
         "test_type_mentions": []
       }
@@ -8647,8 +8633,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 54 - Advanced testing methodologies",
-    "start": 957,
-    "end": 991,
+    "start": 934,
+    "end": 968,
     "id": "S54-X",
     "sha256": "cedd3e7cf1846762ce318dca09bf7e72117960c4db26f913dae01022e6859f73",
     "mandatory_if_applicable": true,
@@ -8656,22 +8642,22 @@
     "source_chunks": [
       {
         "id": "S54-X-C001",
-        "start": 959,
-        "end": 972,
+        "start": 936,
+        "end": 949,
         "sha256": "b95a89eaf7e1508def0e410f18e57a7d29dd48fe82e59c9dd169dbad348b49e3",
         "test_type_mentions": []
       },
       {
         "id": "S54-X-C002",
-        "start": 973,
-        "end": 978,
+        "start": 950,
+        "end": 955,
         "sha256": "3cfb24a458e0f51191f0bb48ad035b04011e5218f86935913c96d2076de86b0a",
         "test_type_mentions": []
       },
       {
         "id": "S54-X-C003",
-        "start": 979,
-        "end": 982,
+        "start": 956,
+        "end": 959,
         "sha256": "d3823158e26038cd8671a9ef9f699cf3227ce7ef2849616b9673903278bcfb13",
         "test_type_mentions": [
           "T02",
@@ -8683,15 +8669,15 @@
       },
       {
         "id": "S54-X-C004",
-        "start": 983,
-        "end": 985,
+        "start": 960,
+        "end": 962,
         "sha256": "ce5714dd56c6f1b148473349151598a1ae0f87d7c7f92458e3f8f67cf9d0002a",
         "test_type_mentions": []
       },
       {
         "id": "S54-X-C005",
-        "start": 986,
-        "end": 990,
+        "start": 963,
+        "end": 967,
         "sha256": "3e6c2acca79bceea31c3a3ca842d226ff8aff52b8f4bde21dc102fa608d6c758",
         "test_type_mentions": []
       }
@@ -8700,8 +8686,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 55 - Automated test quality and suppression audit",
-    "start": 992,
-    "end": 1019,
+    "start": 969,
+    "end": 996,
     "id": "S55-X",
     "sha256": "6e01dab20aad30a7f5b18a5cf6c3cab9d810a2502d3f720f714a2245e4ac41cf",
     "mandatory_if_applicable": true,
@@ -8709,22 +8695,22 @@
     "source_chunks": [
       {
         "id": "S55-X-C001",
-        "start": 994,
-        "end": 998,
+        "start": 971,
+        "end": 975,
         "sha256": "744668325e4e981426991c03502b0b251dae3f09531154fe98d00d86da6cb2f1",
         "test_type_mentions": []
       },
       {
         "id": "S55-X-C002",
-        "start": 999,
-        "end": 1005,
+        "start": 976,
+        "end": 982,
         "sha256": "ddf5c7400638f694a9d77e76336d1dd6adb26435227043308ca42dfbc54518e0",
         "test_type_mentions": []
       },
       {
         "id": "S55-X-C003",
-        "start": 1006,
-        "end": 1009,
+        "start": 983,
+        "end": 986,
         "sha256": "a78ff411413dba6d2585dcb91c47b9d807627332d19b0cf8acf371e9649e07dc",
         "test_type_mentions": [
           "T18",
@@ -8734,15 +8720,15 @@
       },
       {
         "id": "S55-X-C004",
-        "start": 1010,
-        "end": 1012,
+        "start": 987,
+        "end": 989,
         "sha256": "0796acff88cbb43ac131b6f7d7d2737ecf8a0e070afc5ee42e88fdbf6f0597d9",
         "test_type_mentions": []
       },
       {
         "id": "S55-X-C005",
-        "start": 1013,
-        "end": 1018,
+        "start": 990,
+        "end": 995,
         "sha256": "83296b62bfe85cabccf5c630d96a0497a93e6b7f5478b2dffbefb890954afc5b",
         "test_type_mentions": []
       }
@@ -8751,8 +8737,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 56 - Requirements traceability",
-    "start": 1020,
-    "end": 1043,
+    "start": 997,
+    "end": 1020,
     "id": "S56-X",
     "sha256": "70185a1a4f2307329d53381522976a17b1134d8b9df34cdcef16470197deb555",
     "mandatory_if_applicable": true,
@@ -8760,22 +8746,22 @@
     "source_chunks": [
       {
         "id": "S56-X-C001",
-        "start": 1022,
-        "end": 1024,
+        "start": 999,
+        "end": 1001,
         "sha256": "d9d60acfd59642c7aef97d43b28c7be5e1b13e402c6ff006a15528bd802bef05",
         "test_type_mentions": []
       },
       {
         "id": "S56-X-C002",
-        "start": 1025,
-        "end": 1032,
+        "start": 1002,
+        "end": 1009,
         "sha256": "d402d53a08af1bc6de67e35ec82a6e9560bbf36f0a24c7562b35317ee3d384b5",
         "test_type_mentions": []
       },
       {
         "id": "S56-X-C003",
-        "start": 1033,
-        "end": 1035,
+        "start": 1010,
+        "end": 1012,
         "sha256": "60204fc3299030d8a90c6be440c7cb69a3bac57fa3b75871b1fb60671072f53a",
         "test_type_mentions": [
           "T01"
@@ -8783,15 +8769,15 @@
       },
       {
         "id": "S56-X-C004",
-        "start": 1036,
-        "end": 1038,
+        "start": 1013,
+        "end": 1015,
         "sha256": "eaf11eceff60de92ed50339b95c8b5ff97d4627e6b3fd519b7b65d46fae1aaf2",
         "test_type_mentions": []
       },
       {
         "id": "S56-X-C005",
-        "start": 1039,
-        "end": 1042,
+        "start": 1016,
+        "end": 1019,
         "sha256": "5a854eb494dbd64dfd8eb7b4e8b86c18ddd73e91cdd04de5ff8c20db44fed2f4",
         "test_type_mentions": []
       }
@@ -8800,8 +8786,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 57 - Cross-component and end-to-end workflow testing",
-    "start": 1044,
-    "end": 1067,
+    "start": 1021,
+    "end": 1044,
     "id": "S57-X",
     "sha256": "de7a1189363d29080fa6653d804e579131d40bbd4d8559c0542ea19f8201cd3c",
     "mandatory_if_applicable": true,
@@ -8809,22 +8795,22 @@
     "source_chunks": [
       {
         "id": "S57-X-C001",
-        "start": 1046,
-        "end": 1048,
+        "start": 1023,
+        "end": 1025,
         "sha256": "f06cb7417225f50c0ab59ac0c8b365b840e0062060cad1e21ec210aa670d3916",
         "test_type_mentions": []
       },
       {
         "id": "S57-X-C002",
-        "start": 1049,
-        "end": 1056,
+        "start": 1026,
+        "end": 1033,
         "sha256": "58e0aa098a1ec6f6df92c7aeb1f893071f40031a8996d4ab587383f5c11f8c37",
         "test_type_mentions": []
       },
       {
         "id": "S57-X-C003",
-        "start": 1057,
-        "end": 1060,
+        "start": 1034,
+        "end": 1037,
         "sha256": "57d1ef4da0b9e0067a5fd67a4fc8da0917617cd328bb36d3974b3983996ad4db",
         "test_type_mentions": [
           "T02",
@@ -8836,15 +8822,15 @@
       },
       {
         "id": "S57-X-C004",
-        "start": 1061,
-        "end": 1062,
+        "start": 1038,
+        "end": 1039,
         "sha256": "f9c502ab0eccbc6d3857de14a6a533113f937700d57d01a23ec3a538e9cc4980",
         "test_type_mentions": []
       },
       {
         "id": "S57-X-C005",
-        "start": 1063,
-        "end": 1066,
+        "start": 1040,
+        "end": 1043,
         "sha256": "ce1ce14d57e41952b94a53901edf886e69901f59d5eba3b11d7079a06ae74b43",
         "test_type_mentions": []
       }
@@ -8853,8 +8839,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 58 - Complete state-transition testing",
-    "start": 1068,
-    "end": 1091,
+    "start": 1045,
+    "end": 1068,
     "id": "S58-X",
     "sha256": "d6b71c8791ded25154f6a672a5ff8e296614c651dd41eae45e05d512e9f3093f",
     "mandatory_if_applicable": true,
@@ -8862,22 +8848,22 @@
     "source_chunks": [
       {
         "id": "S58-X-C001",
-        "start": 1070,
-        "end": 1072,
+        "start": 1047,
+        "end": 1049,
         "sha256": "b60c7bbeaa2f0e88729e8a952fbc9a9cf77b0c3e509cf1f393c76f05197fa548",
         "test_type_mentions": []
       },
       {
         "id": "S58-X-C002",
-        "start": 1073,
-        "end": 1079,
+        "start": 1050,
+        "end": 1056,
         "sha256": "faf03dfe0ec1652390da8e4538cdaefb77611481ed903c411aa66285a9528360",
         "test_type_mentions": []
       },
       {
         "id": "S58-X-C003",
-        "start": 1080,
-        "end": 1083,
+        "start": 1057,
+        "end": 1060,
         "sha256": "3ba5d2f979b93990e52d9887720d53fb004266447a0c39e3fadc65fe18a673dd",
         "test_type_mentions": [
           "T01",
@@ -8890,15 +8876,15 @@
       },
       {
         "id": "S58-X-C004",
-        "start": 1084,
-        "end": 1085,
+        "start": 1061,
+        "end": 1062,
         "sha256": "6f184e61f5c11f8b890b27c2b786c1153edc6f7408cec0f1cc8364c9acb24495",
         "test_type_mentions": []
       },
       {
         "id": "S58-X-C005",
-        "start": 1086,
-        "end": 1090,
+        "start": 1063,
+        "end": 1067,
         "sha256": "39539e995cc907c5ab4a52a615ce12e21c6409ee6ee9f722f7c37f90798938ec",
         "test_type_mentions": []
       }
@@ -8907,8 +8893,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 59 - Independent expected results and oracle control",
-    "start": 1092,
-    "end": 1113,
+    "start": 1069,
+    "end": 1090,
     "id": "S59-X",
     "sha256": "03cbbdeb660f56954c29bcaff62daeb7633e0151a3fed77763b04ce1cf137ac0",
     "mandatory_if_applicable": true,
@@ -8916,22 +8902,22 @@
     "source_chunks": [
       {
         "id": "S59-X-C001",
-        "start": 1094,
-        "end": 1096,
+        "start": 1071,
+        "end": 1073,
         "sha256": "dd243f08b2ca659414ab79979de40761ad56986b52250615e5d07266d8a45906",
         "test_type_mentions": []
       },
       {
         "id": "S59-X-C002",
-        "start": 1097,
-        "end": 1102,
+        "start": 1074,
+        "end": 1079,
         "sha256": "bef6761cd3f286e3812e5e494d2a172a809219e507f96c34749d34f190e7f09b",
         "test_type_mentions": []
       },
       {
         "id": "S59-X-C003",
-        "start": 1103,
-        "end": 1105,
+        "start": 1080,
+        "end": 1082,
         "sha256": "5c8ddabccce82156a458d0324fe30a77435ed86c81d7a85e821fb938b283dfec",
         "test_type_mentions": [
           "T01",
@@ -8940,15 +8926,15 @@
       },
       {
         "id": "S59-X-C004",
-        "start": 1106,
-        "end": 1107,
+        "start": 1083,
+        "end": 1084,
         "sha256": "46adc05aa04006a6d164dce9b0c2e3515ca4dea97f0b3ceb155964712a570506",
         "test_type_mentions": []
       },
       {
         "id": "S59-X-C005",
-        "start": 1108,
-        "end": 1112,
+        "start": 1085,
+        "end": 1089,
         "sha256": "ec1be18bc8ba77bd6099a4b018cb4d5292e48e5597a00ebb2a248ebf33e47113",
         "test_type_mentions": []
       }
@@ -8957,8 +8943,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 60 - Formal threat modelling and standards mapping",
-    "start": 1114,
-    "end": 1140,
+    "start": 1091,
+    "end": 1117,
     "id": "S60-X",
     "sha256": "355e58941b8d0d48aabd04f7d6a523a4b300c5e83b9eea1bada0d78660a875a2",
     "mandatory_if_applicable": true,
@@ -8966,22 +8952,22 @@
     "source_chunks": [
       {
         "id": "S60-X-C001",
-        "start": 1116,
-        "end": 1120,
+        "start": 1093,
+        "end": 1097,
         "sha256": "54d849888a90885429761736c4287d9fcd0d1d6e26a986602f628ea8674259d6",
         "test_type_mentions": []
       },
       {
         "id": "S60-X-C002",
-        "start": 1121,
-        "end": 1127,
+        "start": 1098,
+        "end": 1104,
         "sha256": "5118cbf3424155f3de149de16153620ab55b6a0c55306354dff281266fea04d5",
         "test_type_mentions": []
       },
       {
         "id": "S60-X-C003",
-        "start": 1128,
-        "end": 1131,
+        "start": 1105,
+        "end": 1108,
         "sha256": "d2ab20e5aaeaf8a4f5ff30b819211b7de22a60c17f2792708f9df27b013122ac",
         "test_type_mentions": [
           "T01",
@@ -8993,15 +8979,15 @@
       },
       {
         "id": "S60-X-C004",
-        "start": 1132,
-        "end": 1134,
+        "start": 1109,
+        "end": 1111,
         "sha256": "5d1d869e2d4fdee3ec051b0e7634fcc6d2a4dd287414faf13bc8b50d79e259cb",
         "test_type_mentions": []
       },
       {
         "id": "S60-X-C005",
-        "start": 1135,
-        "end": 1139,
+        "start": 1112,
+        "end": 1116,
         "sha256": "bfcb882393b923867ced278b636f71d47d6faa50b02c6cae4cebf767dc887caf",
         "test_type_mentions": []
       }
@@ -9010,8 +8996,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 61 - Project-specific test expansion",
-    "start": 1141,
-    "end": 1164,
+    "start": 1118,
+    "end": 1141,
     "id": "S61-X",
     "sha256": "71899a442753d23e37d966ce8fa004f7f10f6dea740986e0b171087e39a637fd",
     "mandatory_if_applicable": true,
@@ -9019,22 +9005,22 @@
     "source_chunks": [
       {
         "id": "S61-X-C001",
-        "start": 1143,
-        "end": 1147,
+        "start": 1120,
+        "end": 1124,
         "sha256": "529a71021a2b6d69d0bedc13f95a03343e46b845a28358d2e8daee2a83fc2836",
         "test_type_mentions": []
       },
       {
         "id": "S61-X-C002",
-        "start": 1148,
-        "end": 1153,
+        "start": 1125,
+        "end": 1130,
         "sha256": "e054e354e83ea126cc707e0934969cfa749a24d5eb5829741584ba4217e93e4f",
         "test_type_mentions": []
       },
       {
         "id": "S61-X-C003",
-        "start": 1154,
-        "end": 1156,
+        "start": 1131,
+        "end": 1133,
         "sha256": "1d837e14a79f41440007bd7c50bbd34bd726e29da14df197d2a3cba53713139d",
         "test_type_mentions": [
           "T01"
@@ -9042,15 +9028,15 @@
       },
       {
         "id": "S61-X-C004",
-        "start": 1157,
-        "end": 1158,
+        "start": 1134,
+        "end": 1135,
         "sha256": "2f614d6ede0645a2db5790058a696f4de9c7d4d836d54be2cb40e3ef5a77be73",
         "test_type_mentions": []
       },
       {
         "id": "S61-X-C005",
-        "start": 1159,
-        "end": 1163,
+        "start": 1136,
+        "end": 1140,
         "sha256": "9b06511a3e87c235eddd2e9d2b40c7954298d81a560c4aa7c88162ffbab776c2",
         "test_type_mentions": []
       }
@@ -9059,8 +9045,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 62 - Isolated persistent machine-readable records",
-    "start": 1165,
-    "end": 1193,
+    "start": 1142,
+    "end": 1170,
     "id": "S62-X",
     "sha256": "572288a082fe11392bb4b5bdd2c3e933696cb4643b8010374ac5ffd1741418e9",
     "mandatory_if_applicable": true,
@@ -9068,22 +9054,22 @@
     "source_chunks": [
       {
         "id": "S62-X-C001",
-        "start": 1167,
-        "end": 1171,
+        "start": 1144,
+        "end": 1148,
         "sha256": "cfe3c625dbe53bc225446e7299f1d3921733db1cef1f18c32e6e278febb861b8",
         "test_type_mentions": []
       },
       {
         "id": "S62-X-C002",
-        "start": 1172,
-        "end": 1180,
+        "start": 1149,
+        "end": 1157,
         "sha256": "9a3ea732b5bfaaa22a6fa3c45cf728f2ff0d3da6b84d342a71f47f5cb2994520",
         "test_type_mentions": []
       },
       {
         "id": "S62-X-C003",
-        "start": 1181,
-        "end": 1184,
+        "start": 1158,
+        "end": 1161,
         "sha256": "539a73d0f40a08e78eb36cce5263e7b602b2342876b0a2c74a36e01d2fb5c46b",
         "test_type_mentions": [
           "T01",
@@ -9094,15 +9080,15 @@
       },
       {
         "id": "S62-X-C004",
-        "start": 1185,
-        "end": 1187,
+        "start": 1162,
+        "end": 1164,
         "sha256": "210c17453366de6f23c1a14a6da9e754b92e16e950f23d54afd9d2d579de2977",
         "test_type_mentions": []
       },
       {
         "id": "S62-X-C005",
-        "start": 1188,
-        "end": 1192,
+        "start": 1165,
+        "end": 1169,
         "sha256": "9d4a349412237ba8f4b01f2c27f5e1a77ccf81379e883c715ccc9f17bb92ca37",
         "test_type_mentions": []
       }
@@ -9111,8 +9097,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 63 - Dependency-based regression and change impact",
-    "start": 1194,
-    "end": 1218,
+    "start": 1171,
+    "end": 1195,
     "id": "S63-X",
     "sha256": "cdf51001424858e1f09e9e0c14fc83738789ef369a261987c556ee9483953cd8",
     "mandatory_if_applicable": true,
@@ -9120,22 +9106,22 @@
     "source_chunks": [
       {
         "id": "S63-X-C001",
-        "start": 1196,
-        "end": 1199,
+        "start": 1173,
+        "end": 1176,
         "sha256": "083f2d0207ce70927ba0535801f253dde91b913c31981199bcc1373559a22067",
         "test_type_mentions": []
       },
       {
         "id": "S63-X-C002",
-        "start": 1200,
-        "end": 1207,
+        "start": 1177,
+        "end": 1184,
         "sha256": "0647c429cdd8d3d83ce67f4f4d8c2a4332204b10bb4c4be61818e6737726b492",
         "test_type_mentions": []
       },
       {
         "id": "S63-X-C003",
-        "start": 1208,
-        "end": 1211,
+        "start": 1185,
+        "end": 1188,
         "sha256": "a8e7a0809c5a3011a058c0af7bcc525f4feaa66b3344b0908af0a8d5553d57c1",
         "test_type_mentions": [
           "T19"
@@ -9143,15 +9129,15 @@
       },
       {
         "id": "S63-X-C004",
-        "start": 1212,
-        "end": 1213,
+        "start": 1189,
+        "end": 1190,
         "sha256": "826193ae4e7788968bb24e0bd0131a305d2eb154ef7ca429776e355dbc89b029",
         "test_type_mentions": []
       },
       {
         "id": "S63-X-C005",
-        "start": 1214,
-        "end": 1217,
+        "start": 1191,
+        "end": 1194,
         "sha256": "a04437e9422b2e29a80905ef5f6c95256a76335e719eff8b068309cb47203a1e",
         "test_type_mentions": []
       }
@@ -9160,8 +9146,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 64 - Genuinely independent verification and blind packet",
-    "start": 1219,
-    "end": 1249,
+    "start": 1196,
+    "end": 1226,
     "id": "S64-X",
     "sha256": "560071bd7d6a69de7ea0f1061a18926d7a1619fa8b1c2cd681539458e9db642c",
     "mandatory_if_applicable": true,
@@ -9169,22 +9155,22 @@
     "source_chunks": [
       {
         "id": "S64-X-C001",
-        "start": 1221,
-        "end": 1224,
+        "start": 1198,
+        "end": 1201,
         "sha256": "560af21ce88ff07f1e61dd9b38109879a0259671edce4dd4b19444ed39f46d6e",
         "test_type_mentions": []
       },
       {
         "id": "S64-X-C002",
-        "start": 1225,
-        "end": 1234,
+        "start": 1202,
+        "end": 1211,
         "sha256": "a5cb0d90a39472dbf7518a559a15ccd4fe12df6c79737b8133b0f1edde0099d8",
         "test_type_mentions": []
       },
       {
         "id": "S64-X-C003",
-        "start": 1235,
-        "end": 1239,
+        "start": 1212,
+        "end": 1216,
         "sha256": "6b008cdea3ee079c33ec69e83ed8764e83f5a64ff1d8ae445e795edaabeae4f2",
         "test_type_mentions": [
           "T19",
@@ -9193,15 +9179,15 @@
       },
       {
         "id": "S64-X-C004",
-        "start": 1240,
-        "end": 1241,
+        "start": 1217,
+        "end": 1218,
         "sha256": "ef05a9c33842ff90852f3b54503e82eee515c65368b71fe82c1ff3e8a19b4e68",
         "test_type_mentions": []
       },
       {
         "id": "S64-X-C005",
-        "start": 1242,
-        "end": 1248,
+        "start": 1219,
+        "end": 1225,
         "sha256": "1aa6b47d094a45d99b9541e6a28a3c505be8f6ce0deb581c9f8e39c8cd61001e",
         "test_type_mentions": []
       }
@@ -9210,31 +9196,31 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 65 - Objective completion gates - exact enums and rules",
-    "start": 1250,
-    "end": 1296,
+    "start": 1227,
+    "end": 1258,
     "id": "S65-X",
-    "sha256": "3ab882b0e0c3e0afebbe3f54b2a8740d38aa23136a33f30748edff7cd904a0fe",
+    "sha256": "5afd11c9d9bec7ec3de031ce2acfa22f79119f521311a87aa0bf45ffc795f78e",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
       {
         "id": "S65-X-C001",
-        "start": 1252,
-        "end": 1258,
+        "start": 1229,
+        "end": 1235,
         "sha256": "2013fa9c9c595a9147a2985a7e8ece7717ee254eca8e5a75cd282fb0c26857b7",
         "test_type_mentions": []
       },
       {
         "id": "S65-X-C002",
-        "start": 1259,
-        "end": 1268,
+        "start": 1236,
+        "end": 1245,
         "sha256": "e7dd9fa79325cfa1f6d37b1a1bdec90d48e27988d3bce17b4e1c64bb23748f69",
         "test_type_mentions": []
       },
       {
         "id": "S65-X-C003",
-        "start": 1269,
-        "end": 1276,
+        "start": 1246,
+        "end": 1253,
         "sha256": "801069e04021098faba41697f651b177c826671b80b7046d87586430a173b1f3",
         "test_type_mentions": [
           "T01",
@@ -9243,16 +9229,16 @@
       },
       {
         "id": "S65-X-C004",
-        "start": 1277,
-        "end": 1279,
+        "start": 1254,
+        "end": 1256,
         "sha256": "a0bdf0e8dfd4e168f8f0f9c8f28dcf5b122f40164f13896167ca7514526e327b",
         "test_type_mentions": []
       },
       {
         "id": "S65-X-C005",
-        "start": 1280,
-        "end": 1295,
-        "sha256": "0c5d254f6f051a8e31b3da16deefba1b7b424114633a05ec61542047c1e1136e",
+        "start": 1257,
+        "end": 1257,
+        "sha256": "2a6ed27072613e3cea830a1a0a60f65358aec0cba0a7079ae0d5eecbec17e1bb",
         "test_type_mentions": []
       }
     ]
@@ -9260,8 +9246,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 66 - Continuous regression protection",
-    "start": 1297,
-    "end": 1319,
+    "start": 1259,
+    "end": 1281,
     "id": "S66-X",
     "sha256": "5f3bec49d3794111ad3817cea9f4305bd54405d9527b53577b5a4bcbd6452d6d",
     "mandatory_if_applicable": true,
@@ -9269,22 +9255,22 @@
     "source_chunks": [
       {
         "id": "S66-X-C001",
-        "start": 1299,
-        "end": 1301,
+        "start": 1261,
+        "end": 1263,
         "sha256": "93c5b637c47d31199c91e3748b9a2b0ca17bdefdf63ee9e64abce5c480048121",
         "test_type_mentions": []
       },
       {
         "id": "S66-X-C002",
-        "start": 1302,
-        "end": 1307,
+        "start": 1264,
+        "end": 1269,
         "sha256": "327f3cc9b40d6b109fb3c185954cb196eb253340a3d7413a20608c93918da72e",
         "test_type_mentions": []
       },
       {
         "id": "S66-X-C003",
-        "start": 1308,
-        "end": 1311,
+        "start": 1270,
+        "end": 1273,
         "sha256": "5bff12201c9855029b457ff2ec4438022042b1ae3f96caef93890a43231074e3",
         "test_type_mentions": [
           "T18",
@@ -9293,15 +9279,15 @@
       },
       {
         "id": "S66-X-C004",
-        "start": 1312,
-        "end": 1313,
+        "start": 1274,
+        "end": 1275,
         "sha256": "d794ded7ed7cf1f571f50dc9f3bee069612b4a0b994b86a7e220ced0154d127e",
         "test_type_mentions": []
       },
       {
         "id": "S66-X-C005",
-        "start": 1314,
-        "end": 1318,
+        "start": 1276,
+        "end": 1280,
         "sha256": "088c43b4dc584a88d63000d6f61fb170d83d2a36711363d513a829a0ecac76cf",
         "test_type_mentions": []
       }
@@ -9310,8 +9296,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 67 - Production environment parity",
-    "start": 1320,
-    "end": 1345,
+    "start": 1282,
+    "end": 1307,
     "id": "S67-X",
     "sha256": "332fa3cd53fbbeffa59fbb2396cb0ec324ab61fe416f706183315fe5c073eb0a",
     "mandatory_if_applicable": true,
@@ -9319,22 +9305,22 @@
     "source_chunks": [
       {
         "id": "S67-X-C001",
-        "start": 1322,
-        "end": 1326,
+        "start": 1284,
+        "end": 1288,
         "sha256": "c26119dfa78eb97ea4ed0f39ff95054835f0cdf42ecb7d1bc0f8e962c77283c9",
         "test_type_mentions": []
       },
       {
         "id": "S67-X-C002",
-        "start": 1327,
-        "end": 1333,
+        "start": 1289,
+        "end": 1295,
         "sha256": "ca163f3b1d507817ce024ce773cde03c59917a8daf42cd7862cbefbddab1ffcc",
         "test_type_mentions": []
       },
       {
         "id": "S67-X-C003",
-        "start": 1334,
-        "end": 1337,
+        "start": 1296,
+        "end": 1299,
         "sha256": "83bfd4f5d41ac4899b4416d8cc28b34bed2a2556b3979f291f7b4a27faa8750f",
         "test_type_mentions": [
           "T01",
@@ -9348,15 +9334,15 @@
       },
       {
         "id": "S67-X-C004",
-        "start": 1338,
-        "end": 1339,
+        "start": 1300,
+        "end": 1301,
         "sha256": "07a8689d268f2b0d97e42ad43acd44122bfeb5fb1c2ba91b7731a25126150020",
         "test_type_mentions": []
       },
       {
         "id": "S67-X-C005",
-        "start": 1340,
-        "end": 1344,
+        "start": 1302,
+        "end": 1306,
         "sha256": "4aef5c713360c9248ddd13d9717dfe94e5fb4f47cf99f4aaff84c8f597843c8a",
         "test_type_mentions": []
       }
@@ -9365,8 +9351,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 68 - Measurable acceptance criteria",
-    "start": 1346,
-    "end": 1371,
+    "start": 1308,
+    "end": 1333,
     "id": "S68-X",
     "sha256": "a3d2c3ddaea30b9fc4812d93d80e748d60645126fe8a2d30d34941ba38e814e7",
     "mandatory_if_applicable": true,
@@ -9374,22 +9360,22 @@
     "source_chunks": [
       {
         "id": "S68-X-C001",
-        "start": 1348,
-        "end": 1352,
+        "start": 1310,
+        "end": 1314,
         "sha256": "ddc986f3d72042be84677f7f236736943e32b980668ba9e7796b734b4411d821",
         "test_type_mentions": []
       },
       {
         "id": "S68-X-C002",
-        "start": 1353,
-        "end": 1359,
+        "start": 1315,
+        "end": 1321,
         "sha256": "bd065e5dc88b1ef65c3bc4f26cc2f75db448329d18a54c331e5abfee3484cad3",
         "test_type_mentions": []
       },
       {
         "id": "S68-X-C003",
-        "start": 1360,
-        "end": 1364,
+        "start": 1322,
+        "end": 1326,
         "sha256": "8b559155332fcde5864b85e12a4815fde89e590dd2fb9b30d48441b2a36eca6d",
         "test_type_mentions": [
           "T02",
@@ -9402,15 +9388,15 @@
       },
       {
         "id": "S68-X-C004",
-        "start": 1365,
-        "end": 1366,
+        "start": 1327,
+        "end": 1328,
         "sha256": "bb145b13517756d2df332d47565887d965703ef4138ed7449768e70ad06916ae",
         "test_type_mentions": []
       },
       {
         "id": "S68-X-C005",
-        "start": 1367,
-        "end": 1370,
+        "start": 1329,
+        "end": 1332,
         "sha256": "b60b83c23cd55383ff5e24e991cfa2a5829e36898e09d7913550085575909e9b",
         "test_type_mentions": []
       }
@@ -9419,8 +9405,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 69 - Coverage verification and N/A audit",
-    "start": 1372,
-    "end": 1396,
+    "start": 1334,
+    "end": 1358,
     "id": "S69-X",
     "sha256": "6f90c7e0ebd5bf76ebb1008e8b751d0f7024484a32a15a095f717154073f5170",
     "mandatory_if_applicable": true,
@@ -9428,22 +9414,22 @@
     "source_chunks": [
       {
         "id": "S69-X-C001",
-        "start": 1374,
-        "end": 1377,
+        "start": 1336,
+        "end": 1339,
         "sha256": "6574b45349156f1a49e8188dce9fc7f9d6794c47b82246be714e3142ae2daa7e",
         "test_type_mentions": []
       },
       {
         "id": "S69-X-C002",
-        "start": 1378,
-        "end": 1385,
+        "start": 1340,
+        "end": 1347,
         "sha256": "ab6ef5790160735437da25a589f201cc170acf85838b651e48f52a7e9a1f6e55",
         "test_type_mentions": []
       },
       {
         "id": "S69-X-C003",
-        "start": 1386,
-        "end": 1388,
+        "start": 1348,
+        "end": 1350,
         "sha256": "822108a58ea9ddfefed1685d61d542ee073b30039d4a89a8b136b5c19a695b74",
         "test_type_mentions": [
           "T01"
@@ -9451,15 +9437,15 @@
       },
       {
         "id": "S69-X-C004",
-        "start": 1389,
-        "end": 1390,
+        "start": 1351,
+        "end": 1352,
         "sha256": "72c726572c3983ff2c038464b43bb09aa24930939a70e6a36c45ba8dad610534",
         "test_type_mentions": []
       },
       {
         "id": "S69-X-C005",
-        "start": 1391,
-        "end": 1395,
+        "start": 1353,
+        "end": 1357,
         "sha256": "4f0a74338c4feee06ec97470f54034f518a8aa92e6cfec5a9f74e2b695c7f06f",
         "test_type_mentions": []
       }
@@ -9468,8 +9454,8 @@
   {
     "file": "references/sections-43-70.md",
     "heading": "Expansion Section 70 - Residual uncertainty and honest assurance",
-    "start": 1397,
-    "end": 1421,
+    "start": 1359,
+    "end": 1383,
     "id": "S70-X",
     "sha256": "f36d0593b7794735847848f37a406403c3695565d8d55d7621a95ea781c5c214",
     "mandatory_if_applicable": true,
@@ -9477,22 +9463,22 @@
     "source_chunks": [
       {
         "id": "S70-X-C001",
-        "start": 1399,
-        "end": 1402,
+        "start": 1361,
+        "end": 1364,
         "sha256": "5fa71d599ad9170450d80861d4cebe59c67f7fe99ab8644aea47f8dde3aa2813",
         "test_type_mentions": []
       },
       {
         "id": "S70-X-C002",
-        "start": 1403,
-        "end": 1408,
+        "start": 1365,
+        "end": 1370,
         "sha256": "38c136d22788037f546b46d19e4d4e96dccaa5c16b290b6483a1c6ea42bdacea",
         "test_type_mentions": []
       },
       {
         "id": "S70-X-C003",
-        "start": 1409,
-        "end": 1413,
+        "start": 1371,
+        "end": 1375,
         "sha256": "62dd37a8f8768baf468c632afd1986ab3678be6ab0066a0cb3b02cfd1124e02e",
         "test_type_mentions": [
           "T01"
@@ -9500,15 +9486,15 @@
       },
       {
         "id": "S70-X-C004",
-        "start": 1414,
-        "end": 1416,
+        "start": 1376,
+        "end": 1378,
         "sha256": "dc3cf5ef0933143e58889ebca0aa281977cdc0338190adb4277b1fac62398826",
         "test_type_mentions": []
       },
       {
         "id": "S70-X-C005",
-        "start": 1417,
-        "end": 1420,
+        "start": 1379,
+        "end": 1382,
         "sha256": "7de33cafa761085be7e5c7b4f73d8c7b0b3f92d2e4c80ddbc7222e70edbeed1f",
         "test_type_mentions": []
       }

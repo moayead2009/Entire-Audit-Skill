@@ -13,7 +13,7 @@ Read the governing contracts and the two original preambles first. Load each app
 | P1-6 | Part 1 Section 6 - If mode is AUDIT_ONLY | P1-6-B, P1-6-X | [Read](domains/P1-6.md) | 3897 | 1299 |
 | P1-7 | Part 1 Section 7 - If mode is AUDIT_FIX_REAUDIT | P1-7-B, P1-7-X | [Read](domains/P1-7.md) | 4276 | 1426 |
 | P1-8 | Part 1 Section 8 - Independent re-audit loop | P1-8-B, P1-8-X | [Read](domains/P1-8.md) | 4117 | 1373 |
-| P1-9 | Part 1 Section 9 - Done Gate and canonical Gate A, B, and C verdicts | P1-9-B, P1-9-X | [Read](domains/P1-9.md) | 5093 | 1698 |
+| P1-9 | Part 1 Section 9 - Done Gate and canonical Gate A, B, and C verdicts | P1-9-B, P1-9-X | [Read](domains/P1-9.md) | 3359 | 1120 |
 | P1-10 | Part 1 Section 10 - Report format: owner format only | P1-10-B, P1-10-X | [Read](domains/P1-10.md) | 3187 | 1063 |
 | P1-11 | Part 1 Section 11 - Forbidden shortcuts | P1-11-B, P1-11-X | [Read](domains/P1-11.md) | 4347 | 1449 |
 | P2-1 | Part 2 Section 1 - Primary objective | P2-1-B, P2-1-X | [Read](domains/P2-1.md) | 2722 | 908 |
@@ -47,14 +47,14 @@ Read the governing contracts and the two original preambles first. Load each app
 | P2-29 | Part 2 Section 29 - Product completeness and missing features | P2-29-B, P2-29-X | [Read](domains/P2-29.md) | 2953 | 985 |
 | P2-30 | Part 2 Section 30 - Competitor and industry benchmarking | P2-30-B, P2-30-X | [Read](domains/P2-30.md) | 3112 | 1038 |
 | P2-31 | Part 2 Section 31 - Customer support and operational readiness | P2-31-B, P2-31-X | [Read](domains/P2-31.md) | 2958 | 986 |
-| P2-32 | Part 2 Section 32 - Final launch and public announcement readiness | P2-32-B, P2-32-X | [Read](domains/P2-32.md) | 3138 | 1046 |
+| P2-32 | Part 2 Section 32 - Final launch and public announcement readiness | P2-32-B, P2-32-X | [Read](domains/P2-32.md) | 2804 | 935 |
 | P2-33 | Part 2 Section 33 - Audit execution methodology | P2-33-B, P2-33-X | [Read](domains/P2-33.md) | 3916 | 1306 |
 | P2-34 | Part 2 Section 34 - Audit coverage and progress tracking | P2-34-B, P2-34-X | [Read](domains/P2-34.md) | 2893 | 965 |
 | P2-35 | Part 2 Section 35 - Evidence requirements | P2-35-B, P2-35-X | [Read](domains/P2-35.md) | 4508 | 1503 |
 | P2-36 | Part 2 Section 36 - Severity and priority classification | P2-36-B, P2-36-X | [Read](domains/P2-36.md) | 3247 | 1083 |
 | P2-37 | Part 2 Section 37 - Mandatory final report format | P2-37-B, P2-37-X | [Read](domains/P2-37.md) | 3470 | 1157 |
-| P2-38 | Part 2 Section 38 - Consolidated implementation roadmap | P2-38-B, P2-38-X | [Read](domains/P2-38.md) | 3082 | 1028 |
-| P2-39 | Part 2 Section 39 - Mandatory final verification gates | P2-39-B, P2-39-X | [Read](domains/P2-39.md) | 3890 | 1297 |
+| P2-38 | Part 2 Section 38 - Consolidated implementation roadmap | P2-38-B, P2-38-X | [Read](domains/P2-38.md) | 3122 | 1041 |
+| P2-39 | Part 2 Section 39 - Mandatory final verification gates | P2-39-B, P2-39-X | [Read](domains/P2-39.md) | 3431 | 1144 |
 | P2-40 | Part 2 Section 40 - Instructions for subsequent implementation | P2-40-B, P2-40-X | [Read](domains/P2-40.md) | 3652 | 1218 |
 | P2-41 | Part 2 Section 41 - Reference standards and research requirements | P2-41-B, P2-41-X | [Read](domains/P2-41.md) | 3053 | 1018 |
 | P2-42 | Part 2 Section 42 - Final instructions | P2-42-B, P2-42-X | [Read](domains/P2-42.md) | 5412 | 1804 |
@@ -70,8 +70,8 @@ Read the governing contracts and the two original preambles first. Load each app
 | S52 | 52. Combination testing and criticality | S52-B, S52-X | [Read](domains/S52.md) | 3817 | 1273 |
 | S53 | 53. Source-code execution coverage | S53-B, S53-X | [Read](domains/S53.md) | 3119 | 1040 |
 | S54 | 54. Advanced testing methodologies | S54-B, S54-X | [Read](domains/S54.md) | 4342 | 1448 |
-| S55 | 55. Automated test quality and suppression audit | S55-B, S55-X | [Read](domains/S55.md) | 3205 | 1069 |
-| S56 | 56. Requirements traceability | S56-B, S56-X | [Read](domains/S56.md) | 2595 | 865 |
+| S55 | 55. Automated test quality and suppression audit | S55-B, S55-X | [Read](domains/S55.md) | 3204 | 1068 |
+| S56 | 56. Requirements traceability | S56-B, S56-X | [Read](domains/S56.md) | 2594 | 865 |
 | S57 | 57. Cross-component and end-to-end workflow testing | S57-B, S57-X | [Read](domains/S57.md) | 2737 | 913 |
 | S58 | 58. Complete state-transition testing | S58-B, S58-X | [Read](domains/S58.md) | 2664 | 888 |
 | S59 | 59. Independent expected results and oracle control | S59-B, S59-X | [Read](domains/S59.md) | 2543 | 848 |
@@ -80,7 +80,7 @@ Read the governing contracts and the two original preambles first. Load each app
 | S62 | 62. Isolated persistent machine-readable records | S62-B, S62-X | [Read](domains/S62.md) | 3478 | 1160 |
 | S63 | 63. Dependency-based regression and change impact | S63-B, S63-X | [Read](domains/S63.md) | 2876 | 959 |
 | S64 | 64. Genuinely independent verification and blind packet | S64-B, S64-X | [Read](domains/S64.md) | 3985 | 1329 |
-| S65 | 65. Objective completion gates - exact enums and rules | S65-B, S65-X | [Read](domains/S65.md) | 6631 | 2211 |
+| S65 | 65. Objective completion gates - exact enums and rules | S65-B, S65-X | [Read](domains/S65.md) | 4086 | 1362 |
 | S66 | 66. Continuous regression protection | S66-B, S66-X | [Read](domains/S66.md) | 2904 | 968 |
 | S67 | 67. Production environment parity | S67-B, S67-X | [Read](domains/S67.md) | 2899 | 967 |
 | S68 | 68. Measurable acceptance criteria | S68-B, S68-X | [Read](domains/S68.md) | 2755 | 919 |
@@ -126,7 +126,7 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-DESIGN-AND-PRODUCT-01 | [Design quality and product opportunities](DESIGN-AND-PRODUCT.md) | 1–4 |
 | CONTROL-DESIGN-AND-PRODUCT-02 | [Visual design and usability (mandatory)](DESIGN-AND-PRODUCT.md) | 5–8 |
 | CONTROL-DESIGN-AND-PRODUCT-03 | [Product completeness (mandatory)](DESIGN-AND-PRODUCT.md) | 9–11 |
-| CONTROL-DESIGN-AND-PRODUCT-04 | [Optional opportunities](DESIGN-AND-PRODUCT.md) | 12–14 |
+| CONTROL-DESIGN-AND-PRODUCT-04 | [Optional opportunities](DESIGN-AND-PRODUCT.md) | 12–16 |
 | CONTROL-DOMAIN-ANNEXES-01 | [Additional applicable domain checks](DOMAIN-ANNEXES.md) | 1–3 |
 | CONTROL-DOMAIN-ANNEXES-02 | [Standards and measurable acceptance](DOMAIN-ANNEXES.md) | 4–17 |
 | CONTROL-DOMAIN-ANNEXES-03 | [AI and agent systems](DOMAIN-ANNEXES.md) | 18–20 |

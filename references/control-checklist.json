@@ -37,7 +37,7 @@
     "heading": "Canonical gates (single authoritative contract)",
     "start": 33,
     "end": 40,
-    "sha256": "5653ffa6ead7108e91801a31058c59c454ecb030510f59707e75f2f9a481196b"
+    "sha256": "8baa6dc3033b08bb686593eef1a86594a6c8d2cf1b2d922b93ffcc36168e4b1e"
   },
   {
     "id": "CONTROL-OPERATING-RULES-06",
@@ -268,8 +268,8 @@
     "file": "references/DESIGN-AND-PRODUCT.md",
     "heading": "Optional opportunities",
     "start": 12,
-    "end": 14,
-    "sha256": "b81d7b0257d0dd7131b0d6e1455a4dba12d77eaef36b690812709f147a53c38a"
+    "end": 16,
+    "sha256": "b8a87bec732f92137c4e159fed1fedc82c4d48eab7a5da5c944d8e24848a9791"
   },
   {
     "id": "CONTROL-DOMAIN-ANNEXES-01",

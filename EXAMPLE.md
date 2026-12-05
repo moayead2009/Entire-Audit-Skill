@@ -4,7 +4,7 @@
 | Field | Value |
 |---|---|
 | Project / scope / environment | Synthetic Shop / fictional limited scope / test environment |
-| Baseline / skill revision / timestamp / mode | fictional fake-commit / 1.0.0-rc.3 / 2026-12-04T00:00:00Z (UTC) / AUDIT_ONLY |
+| Baseline / skill revision / timestamp / mode | fictional fake-commit / 1.0.0-rc.4 / 2026-12-04T00:00:00Z (UTC) / AUDIT_ONLY |
 | Optional settings | Suggestions enabled; competitor research disabled |
 | Blocked / unchecked / owner decisions | 1 (T-011, Ops) / 0 / 0 |
 | Residual uncertainty / independence | Same-agent only; no assurance of zero defects |
