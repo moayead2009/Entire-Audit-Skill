@@ -13,3 +13,5 @@ Installation layout and actual agent execution are separate. Project-local skill
 | Hermes / other agents | Native tools + repository instructions | Not run | Not run |
 
 For each host record exact host/version, installed revision, discovery, reference access, browser/runtime tests, sandbox and authority enforcement, optional modules, report formatting, interruption/resume, and remediation/independent verification results. Use tests/EVALUATIONS.md. Never mark a platform supported based solely on prompt compatibility.
+
+Before any operational compatibility claim, verify enforced project-scoped read-only access, pre-ingestion filtering of source and output, rejection of synthetic cross-project access, isolated execution and denial of unauthorized actions on that specific host. An agent obeying instructions once is not a security boundary; the actual host permissions must constrain it. The restricted metrics interface and its automated tests establish only that interface's behavior, not native AI enforcement. See the enforced security boundary scenarios in tests/EVALUATIONS.md.

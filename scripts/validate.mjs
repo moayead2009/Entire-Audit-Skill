@@ -140,6 +140,10 @@ function validateContracts(version) {
   for (const phrase of ['Question 1 — Mandatory project selection for a bare skill link', 'Question 2 — Mandatory execution-method selection', 'Question 3 — Optional cross-system recovery (default OFF)', 'Mandatory evidence-backed progress', 'without requiring a third reply', 'hashes alone are not authentication']) assert(protocol.includes(phrase), 'missing session protocol requirement');
   assert(!skill.includes('Start immediately when the user asks for an entire audit'));
   assert(rules.includes('Mandatory startup selection, optional portability and progress'));
+  for (const phrase of ['Security boundary — fail closed before project access','not a security sandbox','full immutable Git commit','Before Question 1','never use a general-purpose privileged shell']) assert(skill.toLowerCase().includes(phrase.toLowerCase()), 'missing security boundary requirement');
+  for (const phrase of ['Verified security preflight and scoped execution','Target isolation','Read-only access','Pre-ingestion boundary','scoped-evidence.mjs']) assert(protocol.includes(phrase), 'missing enforced preflight requirement');
+  assert(rules.includes('Enforced security boundaries'));
+  assert(read('README.md').includes('Security status: release candidate, not independently certified.'));
   for (const file of ['assets/startup-flow.svg','assets/progress-dashboard.svg']) {
     assert(read(file).includes('<svg'), 'missing visual');
     assert(read(file).includes('Illustrative'), 'missing illustration disclosure');

@@ -11,9 +11,11 @@
 
 **An exhaustive, evidence-based audit skill for AI coding agents.**
 
+> **Security status: release candidate, not independently certified.** AUDIT_ONLY is a behavioral instruction, not a technical sandbox. Do not give an unrestricted AI access to private projects, production credentials or writable live services. Use verified project-scoped read-only access or an isolated sanitized copy; execute tests only in a confined synthetic runtime. The instructions require the agent to block operations when enforceable protections are unavailable; host-level enforcement must still be established. Link-only use starts onboarding, not installation or permission expansion. Review and pin the complete immutable skill revision first. External Snyk HIGH reassessment and native enforcement tests remain pending; see [security assessment](docs/SKILL-SECURITY.md) and [compatibility matrix](docs/COMPATIBILITY.md).
+
 **Mandatory execution:** After explicit project and execution-method selection, review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
 
-Paste the [Entire Audit Skill repository link](https://github.com/moayead2009/Entire-Audit-Skill) into an AI chat. **No additional text is required on a capable host.** The agent reads the skill, discovers and lists your accessible projects, waits for your project selection, then lists verified execution methods and waits for your method selection. It offers optional cross-system recovery before continuing with evidence-backed progress updates and returning typed findings, launch gates, and the fewest possible fix stages. It fixes nothing until you allow a task, a batch, or say "do all".
+Paste the [Entire Audit Skill repository link](https://github.com/moayead2009/Entire-Audit-Skill) into an AI chat. **No additional text is required to start onboarding on a capable host with a trusted reviewed revision.** The agent reads the skill, discovers and lists your accessible projects, waits for your project selection, then lists verified execution methods and waits for your method selection. It offers optional cross-system recovery before continuing with evidence-backed progress updates and returning typed findings, launch gates, and the fewest possible fix stages. It fixes nothing until you allow a task, a batch, or say "do all".
 
 > **AI agents:** Start with [SKILL.md](SKILL.md), then follow its operating rules, reference index and mandatory domain checks. Load sections in batches without skipping coverage. Default is AUDIT_ONLY.
 
@@ -102,7 +104,7 @@ No audit promises zero defects. The report states residual uncertainty, evidence
 
 ## Safety and privacy
 
-Use existing authorized tools. No additional connectors, permission grants or external evidence transfer without explicit approval. Production writes require narrowly explicit test permission; safe isolated synthetic tests do not require repeated approval. No real customer contact or live charges. See [privacy](docs/PRIVACY.md) and [operating rules](references/OPERATING-RULES.md).
+Use only existing authorized, technically scoped tools and safe pre-ingestion output boundaries. If these cannot be verified, block the affected work and report the gap. No additional connectors, permission grants or external evidence transfer without explicit approval. Production writes require narrowly explicit test permission; safe isolated synthetic tests do not require repeated approval. No real customer contact or live charges. See [privacy](docs/PRIVACY.md) and [operating rules](references/OPERATING-RULES.md).
 
 ## Repository structure
 
@@ -123,6 +125,7 @@ Use existing authorized tools. No additional connectors, permission grants or ex
 | references/control-checklist.json | Governing and annex coverage registry |
 | scripts/redact.mjs, scripts/records.mjs | Optional local projection, fingerprints and reconciliation |
 | scripts/onboarding.mjs, scripts/session-protocol.mjs | Deterministic onboarding model, progress and checkpoint integrity helpers |
+| scripts/scoped-evidence.mjs | Optional restricted read-only metric interface for trusted runners; not a host sandbox |
 | assets/startup-flow.svg, assets/progress-dashboard.svg | Illustrative startup and live-progress visuals |
 | package.json, package-lock.json | Locked optional validator dependencies |
 | requirements-demo.txt | Optional demonstration generation dependency |

@@ -1,12 +1,12 @@
 # Installation
 
-Use the repository URL in a capable agent chat, ask it to read SKILL.md and all applicable indexed sections. Access to a URL alone is not proof of installation. Native Agent Skills: clone into a directory called entire-audit under the platform's documented skills directory, or clone elsewhere and copy the full directory to the documented location. Consult current native documentation for supported paths.
+Use the repository URL in a capable agent chat for onboarding only. Resolve the trusted reviewed skill to a full immutable commit SHA and verify its complete contents before operational use. Access to a URL alone is not proof of installation or authorization. Do not use an unrestricted agent: first establish project-scoped read-only access, sanitized source/evidence handling and a confined synthetic runtime for tests. If the host cannot enforce the appropriate restrictions, use an authorized isolated export or mark affected operations Blocked. Native Agent Skills: clone into a directory called entire-audit under the platform's documented skills directory, or clone elsewhere and copy the full directory to the documented location. Consult current native documentation for supported paths.
 
 ```sh
 git clone https://github.com/moayead2009/Entire-Audit-Skill.git entire-audit
 cd entire-audit
-# Replace the placeholder with a reviewed commit SHA or published release tag.
-git checkout --detach <reviewed-commit-or-tag>
+# Replace the placeholder with the verified full commit SHA of the reviewed release.
+git checkout --detach <reviewed-full-commit-sha>
 npm ci --ignore-scripts --no-audit --no-fund
 npm run validate
 ```
@@ -34,10 +34,10 @@ Invoke: Use Entire Audit on this project, audit only. Optional: suggest_features
 
 ## Skills CLI (verified project-local installation layout)
 
-Run from an intended project directory, not your home directory. Pin the reviewed prerelease:
+Run only in an intended isolated project directory, not your home directory. Resolve the reviewed prerelease to its full SHA before installing. The example below is the previously verified RC.4 release commit, not a recommendation to install an outdated revision:
 
 ```sh
-npx skills add moayead2009/Entire-Audit-Skill@v1.0.0-rc.4 --skill entire-audit --agent codex claude-code cursor --copy
+npx skills add moayead2009/Entire-Audit-Skill@8892ca30182d1de747c4fa6cd7695086cb7c79ee --skill entire-audit --agent codex claude-code cursor --copy
 ```
 
 The project-local layout was tested with a full commit pin for these three targets. Native agent invocation still needs testing. The public directory is [skills.sh](https://skills.sh/moayead2009/entire-audit-skill/entire-audit).

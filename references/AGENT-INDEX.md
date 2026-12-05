@@ -93,14 +93,15 @@ Track the following source blocks independently. Only explicitly elective portio
 
 | ID | Source | Lines |
 |---|---|---|
-| CONTROL-OPERATING-RULES-01 | [Operating rules: authority, execution and readiness](OPERATING-RULES.md) | 1–2 |
-| CONTROL-OPERATING-RULES-02 | [Authority and safe audit execution](OPERATING-RULES.md) | 3–11 |
-| CONTROL-OPERATING-RULES-03 | [Configuration (defaults)](OPERATING-RULES.md) | 12–25 |
-| CONTROL-OPERATING-RULES-04 | [Continuous full-file audit](OPERATING-RULES.md) | 26–29 |
-| CONTROL-OPERATING-RULES-05 | [Checkpoints, inventory, execution limits](OPERATING-RULES.md) | 30–36 |
-| CONTROL-OPERATING-RULES-06 | [Canonical gates (single authoritative contract)](OPERATING-RULES.md) | 37–44 |
-| CONTROL-OPERATING-RULES-07 | [Report and approval](OPERATING-RULES.md) | 45–47 |
-| CONTROL-OPERATING-RULES-08 | [Mandatory startup selection, optional portability and progress](OPERATING-RULES.md) | 48–55 |
+| CONTROL-OPERATING-RULES-01 | [Operating rules: authority, execution and readiness](OPERATING-RULES.md) | 1–4 |
+| CONTROL-OPERATING-RULES-02 | [Authority and safe audit execution](OPERATING-RULES.md) | 5–13 |
+| CONTROL-OPERATING-RULES-03 | [Configuration (defaults)](OPERATING-RULES.md) | 14–27 |
+| CONTROL-OPERATING-RULES-04 | [Continuous full-file audit](OPERATING-RULES.md) | 28–31 |
+| CONTROL-OPERATING-RULES-05 | [Checkpoints, inventory, execution limits](OPERATING-RULES.md) | 32–38 |
+| CONTROL-OPERATING-RULES-06 | [Canonical gates (single authoritative contract)](OPERATING-RULES.md) | 39–46 |
+| CONTROL-OPERATING-RULES-07 | [Report and approval](OPERATING-RULES.md) | 47–49 |
+| CONTROL-OPERATING-RULES-08 | [Mandatory startup selection, optional portability and progress](OPERATING-RULES.md) | 50–57 |
+| CONTROL-OPERATING-RULES-09 | [Enforced security boundaries (mandatory; no instructions-only substitute)](OPERATING-RULES.md) | 58–66 |
 | CONTROL-REPORT-FORMAT-01 | [Markdown report contract](REPORT-FORMAT.md) | 1–4 |
 | CONTROL-REPORT-FORMAT-02 | [1. Executive summary](REPORT-FORMAT.md) | 5–13 |
 | CONTROL-REPORT-FORMAT-03 | [2. Audit statistics](REPORT-FORMAT.md) | 14–17 |
@@ -114,21 +115,22 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-REPORT-FORMAT-11 | [16. Implementation roadmap](REPORT-FORMAT.md) | 48–51 |
 | CONTROL-REPORT-FORMAT-12 | [17. Next task](REPORT-FORMAT.md) | 52–55 |
 | CONTROL-REPORT-FORMAT-13 | [18. Evidence and limitations](REPORT-FORMAT.md) | 56–58 |
-| CONTROL-EXECUTION-PROTOCOL-01 | [Execution protocol — mandatory operational controls](EXECUTION-PROTOCOL.md) | 1–3 |
-| CONTROL-EXECUTION-PROTOCOL-02 | [Pre-execution gate](EXECUTION-PROTOCOL.md) | 4–16 |
-| CONTROL-EXECUTION-PROTOCOL-03 | [Auditor self-protection](EXECUTION-PROTOCOL.md) | 17–19 |
-| CONTROL-EXECUTION-PROTOCOL-04 | [Capability discovery](EXECUTION-PROTOCOL.md) | 20–33 |
-| CONTROL-EXECUTION-PROTOCOL-05 | [Progressive loading and feasibility](EXECUTION-PROTOCOL.md) | 34–39 |
-| CONTROL-EXECUTION-PROTOCOL-06 | [Stable IDs and checkpoint protocol](EXECUTION-PROTOCOL.md) | 40–43 |
-| CONTROL-EXECUTION-PROTOCOL-07 | [P0 alert and containment](EXECUTION-PROTOCOL.md) | 44–46 |
-| CONTROL-EXECUTION-PROTOCOL-08 | [Regression record](EXECUTION-PROTOCOL.md) | 47–49 |
-| CONTROL-EXECUTION-PROTOCOL-09 | [Pre-ingestion redaction and untrusted live views](EXECUTION-PROTOCOL.md) | 50–55 |
-| CONTROL-EXECUTION-PROTOCOL-10 | [Local projection helper](EXECUTION-PROTOCOL.md) | 56–58 |
-| CONTROL-EXECUTION-PROTOCOL-11 | [Worked safety and feasibility records](EXECUTION-PROTOCOL.md) | 59–65 |
-| CONTROL-EXECUTION-PROTOCOL-12 | [Question 1 — Mandatory project selection for a bare skill link](EXECUTION-PROTOCOL.md) | 66–79 |
-| CONTROL-EXECUTION-PROTOCOL-13 | [Question 2 — Mandatory execution-method selection](EXECUTION-PROTOCOL.md) | 80–90 |
-| CONTROL-EXECUTION-PROTOCOL-14 | [Question 3 — Optional cross-system recovery (default OFF)](EXECUTION-PROTOCOL.md) | 91–98 |
-| CONTROL-EXECUTION-PROTOCOL-15 | [Execution — Mandatory evidence-backed progress](EXECUTION-PROTOCOL.md) | 99–121 |
+| CONTROL-EXECUTION-PROTOCOL-01 | [Execution protocol — mandatory operational controls](EXECUTION-PROTOCOL.md) | 1–5 |
+| CONTROL-EXECUTION-PROTOCOL-02 | [Pre-execution gate](EXECUTION-PROTOCOL.md) | 6–18 |
+| CONTROL-EXECUTION-PROTOCOL-03 | [Auditor self-protection](EXECUTION-PROTOCOL.md) | 19–21 |
+| CONTROL-EXECUTION-PROTOCOL-04 | [Capability discovery](EXECUTION-PROTOCOL.md) | 22–35 |
+| CONTROL-EXECUTION-PROTOCOL-05 | [Progressive loading and feasibility](EXECUTION-PROTOCOL.md) | 36–41 |
+| CONTROL-EXECUTION-PROTOCOL-06 | [Stable IDs and checkpoint protocol](EXECUTION-PROTOCOL.md) | 42–45 |
+| CONTROL-EXECUTION-PROTOCOL-07 | [P0 alert and containment](EXECUTION-PROTOCOL.md) | 46–48 |
+| CONTROL-EXECUTION-PROTOCOL-08 | [Regression record](EXECUTION-PROTOCOL.md) | 49–51 |
+| CONTROL-EXECUTION-PROTOCOL-09 | [Pre-ingestion redaction and untrusted live views](EXECUTION-PROTOCOL.md) | 52–57 |
+| CONTROL-EXECUTION-PROTOCOL-10 | [Local projection helper](EXECUTION-PROTOCOL.md) | 58–60 |
+| CONTROL-EXECUTION-PROTOCOL-11 | [Worked safety and feasibility records](EXECUTION-PROTOCOL.md) | 61–67 |
+| CONTROL-EXECUTION-PROTOCOL-12 | [Question 1 — Mandatory project selection for a bare skill link](EXECUTION-PROTOCOL.md) | 68–81 |
+| CONTROL-EXECUTION-PROTOCOL-13 | [Question 2 — Mandatory execution-method selection](EXECUTION-PROTOCOL.md) | 82–92 |
+| CONTROL-EXECUTION-PROTOCOL-14 | [Question 3 — Optional cross-system recovery (default OFF)](EXECUTION-PROTOCOL.md) | 93–100 |
+| CONTROL-EXECUTION-PROTOCOL-15 | [Execution — Mandatory evidence-backed progress](EXECUTION-PROTOCOL.md) | 101–123 |
+| CONTROL-EXECUTION-PROTOCOL-16 | [Verified security preflight and scoped execution](EXECUTION-PROTOCOL.md) | 124–146 |
 | CONTROL-DESIGN-AND-PRODUCT-01 | [Design quality and product opportunities](DESIGN-AND-PRODUCT.md) | 1–4 |
 | CONTROL-DESIGN-AND-PRODUCT-02 | [Visual design and usability (mandatory)](DESIGN-AND-PRODUCT.md) | 5–8 |
 | CONTROL-DESIGN-AND-PRODUCT-03 | [Product completeness (mandatory)](DESIGN-AND-PRODUCT.md) | 9–11 |

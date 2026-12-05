@@ -4,64 +4,72 @@
     "file": "references/OPERATING-RULES.md",
     "heading": "Operating rules: authority, execution and readiness",
     "start": 1,
-    "end": 2,
-    "sha256": "c42f3e8154ae090d1f8e4c74aef7305e2f79cd6b0bd8810827d3f61e107957fa"
+    "end": 4,
+    "sha256": "5c757b8ef61ff33217c16c2563b8c2459fdbe2171f3c22efd2c644372c7866dc"
   },
   {
     "id": "CONTROL-OPERATING-RULES-02",
     "file": "references/OPERATING-RULES.md",
     "heading": "Authority and safe audit execution",
-    "start": 3,
-    "end": 11,
+    "start": 5,
+    "end": 13,
     "sha256": "4a470887c75d535330d7b7007decd6df51bd3560cc5ae230e61ef2eafc5a398e"
   },
   {
     "id": "CONTROL-OPERATING-RULES-03",
     "file": "references/OPERATING-RULES.md",
     "heading": "Configuration (defaults)",
-    "start": 12,
-    "end": 25,
+    "start": 14,
+    "end": 27,
     "sha256": "e7f6edbe136c78dc10891de89255bc71439153db1ae910aa73858061de0b79d4"
   },
   {
     "id": "CONTROL-OPERATING-RULES-04",
     "file": "references/OPERATING-RULES.md",
     "heading": "Continuous full-file audit",
-    "start": 26,
-    "end": 29,
+    "start": 28,
+    "end": 31,
     "sha256": "7859d2a6a136bc0dce7f4e6e58e824b8ca46d21f03151c33d136a23531b6ea17"
   },
   {
     "id": "CONTROL-OPERATING-RULES-05",
     "file": "references/OPERATING-RULES.md",
     "heading": "Checkpoints, inventory, execution limits",
-    "start": 30,
-    "end": 36,
+    "start": 32,
+    "end": 38,
     "sha256": "88674936e63b314508a8ecfa692bf270f0e66b1319568c0ea91722fd9ff48c88"
   },
   {
     "id": "CONTROL-OPERATING-RULES-06",
     "file": "references/OPERATING-RULES.md",
     "heading": "Canonical gates (single authoritative contract)",
-    "start": 37,
-    "end": 44,
+    "start": 39,
+    "end": 46,
     "sha256": "8baa6dc3033b08bb686593eef1a86594a6c8d2cf1b2d922b93ffcc36168e4b1e"
   },
   {
     "id": "CONTROL-OPERATING-RULES-07",
     "file": "references/OPERATING-RULES.md",
     "heading": "Report and approval",
-    "start": 45,
-    "end": 47,
+    "start": 47,
+    "end": 49,
     "sha256": "2ae418357e1550dbb8a1e37599915319a8421f77dbdc82567f05ac2be89d8bec"
   },
   {
     "id": "CONTROL-OPERATING-RULES-08",
     "file": "references/OPERATING-RULES.md",
     "heading": "Mandatory startup selection, optional portability and progress",
-    "start": 48,
-    "end": 55,
+    "start": 50,
+    "end": 57,
     "sha256": "28505fd21c911435810a8e15c0d7bb4e85ffebf532ccbacea28356a9c24e3942"
+  },
+  {
+    "id": "CONTROL-OPERATING-RULES-09",
+    "file": "references/OPERATING-RULES.md",
+    "heading": "Enforced security boundaries (mandatory; no instructions-only substitute)",
+    "start": 58,
+    "end": 66,
+    "sha256": "f8d35e4cb538f1d0fc45aa7ad1428506b12edaa1fd935198421215b385e39fcf"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-01",
@@ -172,120 +180,128 @@
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Execution protocol — mandatory operational controls",
     "start": 1,
-    "end": 3,
-    "sha256": "3aea957edf643b97b394c784b975fc3cb4955a0c7a1f439707c66b3420a5428b"
+    "end": 5,
+    "sha256": "56578fe5f6ebc5374fa301feb193160ebe7ee1ba73154315e36d99abb906674f"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-02",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Pre-execution gate",
-    "start": 4,
-    "end": 16,
-    "sha256": "433939b6e227d46d587c6a74dd6fa2829c4888319963f6a0871c2718a6958871"
+    "start": 6,
+    "end": 18,
+    "sha256": "8b87ed4526b29b5c9a7a7c2e7048f6d818f8336755dca2816de037f71f274ce3"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-03",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Auditor self-protection",
-    "start": 17,
-    "end": 19,
+    "start": 19,
+    "end": 21,
     "sha256": "8332d43908f6738d7dfb680657a32015edfc6e5e94e2dc893ec73d35da82892b"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-04",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Capability discovery",
-    "start": 20,
-    "end": 33,
-    "sha256": "44731db81f8ec5ed12b916369a046bc79ee3bd4ed0ea263f979167e80c482631"
+    "start": 22,
+    "end": 35,
+    "sha256": "19f3ccf9c9d1374d28994ac70d7b7cbf2515bb3c489b89a79a6f0914c45f14dc"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-05",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Progressive loading and feasibility",
-    "start": 34,
-    "end": 39,
+    "start": 36,
+    "end": 41,
     "sha256": "193d990755f61bd0177a87ea3686bf7a2917706290b8ae5b41c37672fcd027c8"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-06",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Stable IDs and checkpoint protocol",
-    "start": 40,
-    "end": 43,
+    "start": 42,
+    "end": 45,
     "sha256": "2073c89ed3916999035fca742808a8b80f26b8faecab7687b8cd45ebcf448791"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-07",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "P0 alert and containment",
-    "start": 44,
-    "end": 46,
+    "start": 46,
+    "end": 48,
     "sha256": "bf686c30c81fcaa75a24ab7e7a43623f040f08e418654df961ca0e6c22328279"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-08",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Regression record",
-    "start": 47,
-    "end": 49,
+    "start": 49,
+    "end": 51,
     "sha256": "3370720e5ce429b3f8f8fcd4b69a168ee1aa074254c9836e4e6a9f4673d0abb8"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-09",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Pre-ingestion redaction and untrusted live views",
-    "start": 50,
-    "end": 55,
+    "start": 52,
+    "end": 57,
     "sha256": "8409efe847ada8eb1aea0f268c378e42585000dc0144d8b5eb2331632f5031c6"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-10",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Local projection helper",
-    "start": 56,
-    "end": 58,
+    "start": 58,
+    "end": 60,
     "sha256": "e648a3f20f3ae0c9db5df38e87dc89095f325c9fc1c027231e923e65b00e9e68"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-11",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Worked safety and feasibility records",
-    "start": 59,
-    "end": 65,
+    "start": 61,
+    "end": 67,
     "sha256": "fb8b27fe426db69056a65a8e44371c377533c625713cd0aecb39a8d2e82389d6"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-12",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Question 1 — Mandatory project selection for a bare skill link",
-    "start": 66,
-    "end": 79,
-    "sha256": "9bdd06a2b17dd3fe4e0c34d13cb728626786ff108f47cd939d5a9462bf15664b"
+    "start": 68,
+    "end": 81,
+    "sha256": "479b1bdc1fca9288bbfc02bb791c7a807a34bce9681be05df92902a95f5c94e6"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-13",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Question 2 — Mandatory execution-method selection",
-    "start": 80,
-    "end": 90,
-    "sha256": "fb9cc0556236eec2cabe321e860cf8a48cd0087449a24fca184973a896f58131"
+    "start": 82,
+    "end": 92,
+    "sha256": "6281ca2db4ff59f79a47f4ae1cafeb2cbd97e183aed5f9a3d129afd5e5feeea0"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-14",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Question 3 — Optional cross-system recovery (default OFF)",
-    "start": 91,
-    "end": 98,
-    "sha256": "5b0ef31b36cdf240133028b75d6bc87f0c774db81e9adf6e54a9cc4fd2d73a8c"
+    "start": 93,
+    "end": 100,
+    "sha256": "5750cb630ea3f19b9873669193e2bfd9eee8b3ca2cae82e1f75263cd96954695"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-15",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Execution — Mandatory evidence-backed progress",
-    "start": 99,
-    "end": 121,
+    "start": 101,
+    "end": 123,
     "sha256": "37d0fcea900397a76101788ad590d3c7945960c463e6fc1fc10523877fd417ca"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-16",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Verified security preflight and scoped execution",
+    "start": 124,
+    "end": 146,
+    "sha256": "046d496c98a5331e408dc1727c60170b7c9a9b30b972b8ca649bc833782d7558"
   },
   {
     "id": "CONTROL-DESIGN-AND-PRODUCT-01",
