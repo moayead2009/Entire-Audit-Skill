@@ -7,10 +7,12 @@ const projects=[verified('store'),verified('portal'),{id:'unverified',verified:f
 const probe=(id,project='store',round='round-1',outcome='VERIFIED',coverage=[id])=>({
   id,project,round,outcome,toolPath:id,resource:'selected-resource',environment:'fixture',
   observedAt:'2026-12-05T00:00:00Z',evidenceIds:['EV-ACCESS'],securityEvidenceIds:['EV-BOUNDARY'],
-  allowedOperations:['read'],coverage
+  allowedOperations:['read'],coverage,sourceBound:coverage.includes('source'),
+  ...(coverage.includes('source')?{sourceBinding:{candidate:'authority',revision:'a'.repeat(40),tree:'b'.repeat(40)}}:{})
 });
 const discovery=(probes,routes=probes.map(row=>({id:row.id,components:[row.id]})),round='round-1')=>({
-  round,complete:true,candidateIds:probes.map(row=>row.id),probes,routes
+  round,complete:true,candidateIds:probes.map(row=>row.id),probes,routes,
+  sourceDiscovery:probes.some(row=>row.sourceBound)?{project:probes[0]?.project??'store',round,intent:'current',identity:'repo',ref:'main',candidateIds:['authority'],probes:[{id:'authority',kind:'authority',outcome:'VERIFIED',project:probes[0]?.project??'store',round,evidenceRef:'EV-SOURCE',identity:'repo',ref:'main',revision:'a'.repeat(40),tree:'b'.repeat(40)}]}:{project:probes[0]?.project??'store',round,intent:'non-source',candidateIds:[],probes:[],nonSourceEvidenceRef:'EV-NON-SOURCE'}
 });
 const methods=discovery([probe('native'),probe('connector')]);
 const selected=()=>selectProject(startOnboarding({projects}),'store');
@@ -256,4 +258,21 @@ test('terminal blocker requires every unavailable capability to be reconciled in
   assert.equal(mayExecute(exhausted),false);
   const fresh=presentMethods(exhausted,'store',discovery([probe('direct','store','round-2','BLOCKED')],undefined,'round-2'));
   assert.equal(mayReportTerminalBlocked(fresh),false);
+});
+test('current source gate rejects a stale or unbound source route and prevents stale setup approval',()=>{
+ const current=probe('source-route','store','round-1','VERIFIED',['source']);
+ const good=discovery([current]);
+ assert.equal(presentMethods(selected(),'store',good).sourceDecision.status,'FETCH_PINNED_AUTHORITY');
+ assert.throws(()=>presentMethods(selected(),'store',{...good,sourceDiscovery:undefined}));
+ assert.throws(()=>presentMethods(selected(),'store',discovery([{...current,sourceBinding:{...current.sourceBinding,revision:'c'.repeat(40)}}])));
+ assert.throws(()=>presentMethods(selected(),'store',discovery([{...current,sourceBound:false}])));
+ const blocked=presentMethods(selected(),'store',discovery([{...current,outcome:'NEEDS_APPROVAL'}]));
+ const plan={id:'plan',project:'store',round:'round-1',actions:[{id:'setup',capability:'source-route',descriptionRef:'desc',targetRef:'workspace',reviewRef:'review',dependsOn:[]}]};
+ assert.throws(()=>proposeAccessSetup(blocked,plan));
+ plan.actions[0].sourceBinding={...current.sourceBinding,candidate:'old-checkout'};
+ assert.throws(()=>proposeAccessSetup(blocked,plan));
+ plan.actions[0].sourceBinding={...current.sourceBinding};
+ const proposed=proposeAccessSetup(blocked,plan);
+ plan.actions[0].sourceBinding.revision='c'.repeat(40);
+ assert.equal(proposed.accessPlan.actions[0].sourceBinding.revision,'a'.repeat(40));
 });

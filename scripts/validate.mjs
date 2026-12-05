@@ -150,6 +150,9 @@ function validateContracts(version) {
   for(const phrase of ['Do not consult conversation history or memory','Search my previous conversations and memory','Access not yet verified','remain at Question 1']) assert(skill.includes(phrase), 'missing history opt-in rule');
   assert(protocol.includes('a bare link is not'));
   assert(protocol.includes('Executable local static preparation route'));
+  assert(protocol.includes('Authoritative source-selection gate (mandatory before source setup or method selection)'));
+  assert(skill.includes('scripts/source-selection.mjs'));
+  assert(JSON.parse(read('runtime-files.json')).includes('scripts/source-selection.mjs'));
   assert(skill.includes('scripts/prepare-static.mjs') || skill.includes('executable static preparation helper'));
   assert(read('docs/STATIC-SETUP.md').includes('not an entire audit'));
   assert(JSON.parse(read('runtime-files.json')).includes('scripts/prepare-static.mjs'));

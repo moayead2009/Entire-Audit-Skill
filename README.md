@@ -52,7 +52,7 @@ Entire Audit is built to prevent that:
 | Order | What the AI asks | Behavior |
 |---|---|---|
 | Question 1 — required | Which project would you like to audit? | List projects from authorized registries; offer Another project and a final optional "Search my previous conversations and memory" choice. History search is OFF until explicitly selected. Wait for project selection, even if only one exists. |
-| Question 2 — required | Which execution method should I use? | Automatically probe actual project access and safe alternatives before displaying choices. List only verified usable routes, concrete tools, reachable scope, gaps and recommendation. Unavailable paths are nonselectable. For recoverable access gaps, show a specific optional setup plan (changes, permissions, risks, costs, and required user actions); perform only approved steps, show progress, and regenerate verified choices. Wait for your method selection even if only one route exists. |
+| Question 2 — required | Which execution method should I use? | Automatically verify the authoritative source revision, compare local checkouts, probe actual project access and safe alternatives before displaying choices. List only verified usable routes, concrete tools, reachable scope, gaps and recommendation. Unavailable paths are nonselectable. For recoverable access gaps, show a specific optional setup plan (changes, permissions, risks, costs, and required user actions); perform only approved steps, show progress, and regenerate verified choices. Wait for your method selection even if only one route exists. |
 | Question 3 — optional | Do you plan to switch computers, operating systems or AI platforms? | Portable recovery is OFF by default. Approve the exact private destination/transfer method only if enabling it. Otherwise continue without a third required reply. |
 
 **Then the full audit begins automatically.** Every applicable file, section and safe test is covered without routine continuation questions. See progress from the actual ledger: current file/lines, checks executed, remaining, blocked, findings, and last verified checkpoint. Use native live UI where supported, otherwise periodic Markdown/text updates.
@@ -129,6 +129,7 @@ Use only existing authorized, technically scoped tools and safe pre-ingestion ou
 | scripts/onboarding.mjs, scripts/session-protocol.mjs | Deterministic onboarding model, progress and checkpoint integrity helpers |
 | scripts/scoped-evidence.mjs | Optional restricted read-only metric interface for trusted runners; not a host sandbox |
 | [Local static access recovery](docs/STATIC-SETUP.md), scripts/prepare-static.mjs | Executable metadata-only root discovery, screened private snapshot, pinned-baseline read-only inspection; independent from application runtime availability |
+| scripts/source-selection.mjs | Evidence-backed source freshness selection; rejects stale checkout bindings and separates metadata from verified access |
 | runtime-files.json, scripts/runtime-package.mjs | Explicit reviewed runtime package; excludes developer tests, demo subprocesses and CI |
 | assets/startup-flow.svg, assets/progress-dashboard.svg | Illustrative startup and live-progress visuals |
 | package.json, package-lock.json | Locked optional validator dependencies |

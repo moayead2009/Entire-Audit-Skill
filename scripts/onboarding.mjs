@@ -1,5 +1,6 @@
 // Pure reference model for startup order, not an agent runtime or a permission grant.
 // Inputs must come from verified authorized discovery and explicit owner replies.
+import {resolveSource,sourceBindingMatches,sourceSetupBindingMatches} from './source-selection.mjs';
 const id = x => typeof x==='string' && /^[A-Za-z0-9][A-Za-z0-9_-]{0,99}$/.test(x);
 const initial = () => ({phase:'PROJECT',project:null,method:null,portable:false});
 const fail=()=>{throw Error('Invalid onboarding transition');};
@@ -53,13 +54,17 @@ export function presentMethods(state,project,discovery) {
   if(!['METHOD_DISCOVERY','METHOD','METHOD_BLOCKED'].includes(state?.phase)||state.project!==project||
      !discovery||discovery.complete!==true||!id(discovery.round)||
      !listIds(discovery.candidateIds)||!Array.isArray(discovery.probes)||!Array.isArray(discovery.routes)) fail();
+  if(discovery.sourceDiscovery?.project!==project||discovery.sourceDiscovery?.round!==discovery.round)fail();
+  const sourceDecision=resolveSource(discovery.sourceDiscovery);
   // Reconcile every enumerated candidate; unknown or unprobed candidates must
   // have an explicit disposition before a menu can be presented.
   if(state.methodRound===discovery.round) fail();
   const probes=new Map();
   for(const row of discovery.probes){
     if(!row||!id(row.id)||probes.has(row.id)||!discovery.candidateIds.includes(row.id)||
-       row.project!==project||row.round!==discovery.round||!statuses.has(row.outcome)) fail();
+       row.project!==project||row.round!==discovery.round||!statuses.has(row.outcome)||typeof row.sourceBound!=='boolean') fail();
+    if(row.outcome==='VERIFIED'&&row.sourceBound&&!sourceBindingMatches(sourceDecision,row.sourceBinding))fail();
+    if(row.outcome==='VERIFIED'&&row.coverage?.some?.(c=>['source','source-code','repository','static-source'].includes(c))&&!row.sourceBound)fail();
     if(row.outcome==='VERIFIED'&&(!id(row.toolPath)||!id(row.resource)||!id(row.environment)||
       !hasTime(row.observedAt)||!listIds(row.evidenceIds,true)||!listIds(row.securityEvidenceIds,true)||
       !listIds(row.allowedOperations,true)||!listIds(row.coverage,true))) fail();
@@ -80,8 +85,8 @@ export function presentMethods(state,project,discovery) {
   // selectable route; the model does not infer hypothetical combinations.
   for(const row of probes.values())if(row.outcome==='VERIFIED'&&!eligible.some(route=>route.components.includes(row.id)))fail();
   return {...state,phase:eligible.length?'METHOD':'METHOD_BLOCKED',method:null,
-    methodRound:discovery.round,methodChoices:eligible.map(route=>route.id),verifiedRoutes:eligible,
-    recoveryReview:null,unavailableRoutes:unavailable,unavailableCapabilities:[...probes.values()].filter(row=>row.outcome!=='VERIFIED').map(row=>({id:row.id,outcome:row.outcome}))};
+    methodRound:discovery.round,sourceDecision,methodChoices:eligible.map(route=>route.id),verifiedRoutes:eligible,
+    recoveryReview:null,unavailableRoutes:unavailable,unavailableCapabilities:[...probes.values()].filter(row=>row.outcome!=='VERIFIED').map(row=>({id:row.id,outcome:row.outcome,sourceBound:row.sourceBound}))};
 }
 // Pure consent state model. A trusted host must independently verify the
 // described exact actions, owner authority and security before executing them.
@@ -90,18 +95,20 @@ export function proposeAccessSetup(state,plan) {
   if(!['METHOD','METHOD_BLOCKED'].includes(state?.phase)||!plan||!id(plan.id)||
     plan.project!==state.project||plan.round!==state.methodRound||
     !Array.isArray(plan.actions)||!plan.actions.length) fail();
-  const known=new Set(state.unavailableCapabilities.map(row=>row.id));
+  const known=new Map(state.unavailableCapabilities.map(row=>[row.id,row]));
   const seen=new Set();
   for(const action of plan.actions){
     if(!action||!id(action.id)||seen.has(action.id)||!known.has(action.capability)||
       !id(action.descriptionRef)||!id(action.targetRef)||!id(action.reviewRef)||
       !listIds(action.dependsOn)||!action.dependsOn.every(dep=>seen.has(dep))) fail();
+    if(known.get(action.capability).sourceBound&&!sourceSetupBindingMatches(state.sourceDecision,action.sourceBinding))fail();
     seen.add(action.id);
   }
   // Clone exact reviewed proposal so caller mutation cannot alter it after display.
   const actions=plan.actions.map(action=>Object.freeze({
     id:action.id,capability:action.capability,descriptionRef:action.descriptionRef,
-    targetRef:action.targetRef,reviewRef:action.reviewRef,dependsOn:Object.freeze([...action.dependsOn])
+    targetRef:action.targetRef,reviewRef:action.reviewRef,dependsOn:Object.freeze([...action.dependsOn]),
+    ...(known.get(action.capability).sourceBound?{sourceBinding:Object.freeze({...action.sourceBinding})}:{})
   }));
   return {...state,phase:'ACCESS_APPROVAL',accessPlan:Object.freeze({
     id:plan.id,project:plan.project,round:plan.round,actions:Object.freeze(actions)

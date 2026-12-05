@@ -115,6 +115,7 @@
   "scripts/report-skeleton.mjs",
   "scripts/scoped-evidence.mjs",
   "scripts/session-protocol.mjs",
+  "scripts/source-selection.mjs",
   "skill.yaml",
   "templates/checkpoint.json",
   "templates/records.md"

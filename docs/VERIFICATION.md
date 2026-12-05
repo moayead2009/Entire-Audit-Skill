@@ -31,3 +31,7 @@ Release 089085786e4cac5fee057e60c623d33fcb56d318: 17 tests passed, GitHub Action
 ## Executable local setup follow-up
 
 A real owner-approved local project on Windows with Node.js 24.19.0 was used to exercise metadata-only nested-root discovery, a private ACL-restricted workspace, screened snapshot creation and two identical baseline-pinned read-only static inspection runs. The original application was not modified and no live database was accessed. Only aggregate local test observations are retained in public documentation; private project identifiers, paths and evidence are not published. This is practical setup and static helper verification, not full native-agent execution, complete semantic review, a clean security scan or a completed project audit. The fresh-conversation onboarding and full runtime audit still require independent observed tests.
+
+## Authoritative source-selection follow-up
+
+A real authorized macOS metadata-discovery case exposed a failed direct repository connector despite an existing authenticated native repository CLI and two non-current local checkouts. The deterministic selection gate was added to reject stale/dirty candidates, bind setup and route selection to the chosen authoritative revision and keep metadata separate from read-only enforcement. Private project names, paths and metadata are not published. Native end-to-end compliance, acquisition safety and independent security review are separate obligations.

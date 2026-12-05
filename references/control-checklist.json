@@ -61,7 +61,7 @@
     "heading": "Mandatory startup selection, optional portability and progress",
     "start": 50,
     "end": 57,
-    "sha256": "2373ddfbcd40abac2bcbf0051b30726ddbcbb8070daa8791e7590a83bd4d3edf"
+    "sha256": "7b3fb55e4c2d638141d70d7435ede29ebfe56875fab139c45111817e629ee081"
   },
   {
     "id": "CONTROL-OPERATING-RULES-09",
@@ -277,7 +277,7 @@
     "heading": "Question 2 — Mandatory execution-method selection",
     "start": 84,
     "end": 143,
-    "sha256": "1443e151eb9cd0924f3485db21f8a2538468ce9aaf9ee39a366bf1ea1b211f81"
+    "sha256": "83635f5b4cf73478c0e8a17069f82cac2a9f22a56a7a539c95e233f6035321c7"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-14",
@@ -309,7 +309,15 @@
     "heading": "Executable local static preparation route",
     "start": 198,
     "end": 201,
-    "sha256": "c628ca0846b6547c1b6db811cf40895f869fc8afb25be77a7867bcca2ff4d1f2"
+    "sha256": "701423f591e1d514dc2c8e11b104868e8258a38f9be7022626af97f414f53677"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-18",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Authoritative source-selection gate (mandatory before source setup or method selection)",
+    "start": 202,
+    "end": 211,
+    "sha256": "692acdca7f6e2ee7104739480ccdf0913b05ac58b4c3ed1ebb318c1d242f1507"
   },
   {
     "id": "CONTROL-DESIGN-AND-PRODUCT-01",
