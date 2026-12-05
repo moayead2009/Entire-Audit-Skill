@@ -38,8 +38,8 @@ export function returnHistoryCandidates(state,rows) {
     .filter(candidate=>!state.projectChoices.includes(candidate));
   return {...state,phase:'PROJECT',rememberedChoices,historyOptIn:false};
 }
-export function verifyRememberedProject(state,project,identityAndAccessVerified=false) {
-  if(state?.phase!=='VERIFY_PROJECT'||state.project!==project||identityAndAccessVerified!==true) fail();
+export function verifyRememberedProject(state,project,identityVerified=false) {
+  if(state?.phase!=='VERIFY_PROJECT'||state.project!==project||identityVerified!==true) fail();
   return {...state,phase:'METHOD_DISCOVERY'};
 }
 // A reference model for evidence-backed route menus, not a tool-probing engine.
@@ -81,7 +81,7 @@ export function presentMethods(state,project,discovery) {
   for(const row of probes.values())if(row.outcome==='VERIFIED'&&!eligible.some(route=>route.components.includes(row.id)))fail();
   return {...state,phase:eligible.length?'METHOD':'METHOD_BLOCKED',method:null,
     methodRound:discovery.round,methodChoices:eligible.map(route=>route.id),verifiedRoutes:eligible,
-    unavailableRoutes:unavailable,unavailableCapabilities:[...probes.values()].filter(row=>row.outcome!=='VERIFIED').map(row=>({id:row.id,outcome:row.outcome}))};
+    recoveryReview:null,unavailableRoutes:unavailable,unavailableCapabilities:[...probes.values()].filter(row=>row.outcome!=='VERIFIED').map(row=>({id:row.id,outcome:row.outcome}))};
 }
 // Pure consent state model. A trusted host must independently verify the
 // described exact actions, owner authority and security before executing them.
@@ -125,13 +125,46 @@ export function nextAccessAction(state) {
   if(!next) fail();
   return {...state,activeAccessAction:next};
 }
-export function recordAccessOutcome(state,actionId,outcome,evidenceRef) {
+export function recordAccessOutcome(state,actionId,outcome,evidenceRef,{sharedBoundaryFailure=false}={}) {
   if(state?.phase!=='ACCESS_SETUP'||state.activeAccessAction!==actionId||
-    !['COMPLETED','FAILED','BLOCKED','CANCELLED'].includes(outcome)||!id(evidenceRef)) fail();
+    !['COMPLETED','FAILED','BLOCKED','CANCELLED'].includes(outcome)||!id(evidenceRef)||
+    typeof sharedBoundaryFailure!=='boolean'||(sharedBoundaryFailure&&outcome==='COMPLETED')) fail();
   const accessResults=[...state.accessResults,{id:actionId,outcome,evidenceRef}];
-  const finished=outcome!=='COMPLETED'||accessResults.length===state.approvedAccessActions.length;
-  return {...state,phase:finished?'METHOD_DISCOVERY':'ACCESS_SETUP',activeAccessAction:null,accessResults,
+  // The reviewed action list is topologically ordered. Only dependents
+  // of failed steps are skipped; independent approved work continues.
+  const halt=outcome==='CANCELLED'||sharedBoundaryFailure;
+  for(const action of state.accessPlan.actions){
+    if(!state.approvedAccessActions.includes(action.id)||accessResults.some(row=>row.id===action.id))continue;
+    const dependency=action.dependsOn.find(dep=>accessResults.some(row=>row.id===dep&&row.outcome!=='COMPLETED'));
+    if(halt||dependency)accessResults.push({id:action.id,outcome:'NOT_RUN',evidenceRef,blockedBy:dependency??actionId});
+  }
+  const finished=accessResults.length===state.approvedAccessActions.length;
+  return {...state,phase:finished?(outcome==='CANCELLED'?'CANCELLED':'METHOD_DISCOVERY'):'ACCESS_SETUP',
+    activeAccessAction:null,accessResults,
     ...(finished?{method:null,methodChoices:[],verifiedRoutes:[]}: {})};
+}
+// Host-supplied evidence references, not proof of real probes. A terminal
+// blocker is valid only after every known candidate has a reconciled disposition.
+// An owner-only prerequisite is an actionable pause, not successful recovery.
+export function reviewRecoveryAlternatives(state,rows) {
+  if(!['METHOD','METHOD_BLOCKED'].includes(state?.phase)||!Array.isArray(rows))fail();
+  const known=state.unavailableCapabilities.map(row=>row.id);
+  const valid=new Set(['PROPOSAL_REQUIRED','OWNER_ACTION_REQUIRED','EXHAUSTED','DECLINED','NOT_APPLICABLE']);
+  const seen=new Set();
+  for(const row of rows){
+    if(!row||!known.includes(row.capability)||seen.has(row.capability)||!valid.has(row.disposition)||
+      row.project!==state.project||row.round!==state.methodRound||!id(row.evidenceRef)||!id(row.reasonRef))fail();
+    if(['PROPOSAL_REQUIRED','OWNER_ACTION_REQUIRED'].includes(row.disposition)&&
+      (!id(row.actionRef)||!id(row.actorRef)||!id(row.verificationRef)))fail();
+    seen.add(row.capability);
+  }
+  if(seen.size!==known.length)fail();
+  return {...state,recoveryReview:{round:state.methodRound,rows:rows.map(row=>({...row}))}};
+}
+export function mayReportTerminalBlocked(state) {
+  return state?.phase==='METHOD_BLOCKED'&&state.recoveryReview?.round===state.methodRound&&
+    state.recoveryReview.rows.length===state.unavailableCapabilities.length&&
+    state.recoveryReview.rows.every(row=>['EXHAUSTED','DECLINED','NOT_APPLICABLE'].includes(row.disposition));
 }
 export function selectMethod(state,selection,round) {
   if(state?.phase!=='METHOD'||round!==state.methodRound||!state.methodChoices.includes(selection)||

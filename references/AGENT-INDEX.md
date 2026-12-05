@@ -127,10 +127,10 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-EXECUTION-PROTOCOL-10 | [Local projection helper](EXECUTION-PROTOCOL.md) | 58–60 |
 | CONTROL-EXECUTION-PROTOCOL-11 | [Worked safety and feasibility records](EXECUTION-PROTOCOL.md) | 61–67 |
 | CONTROL-EXECUTION-PROTOCOL-12 | [Question 1 — Mandatory project selection for a bare skill link](EXECUTION-PROTOCOL.md) | 68–83 |
-| CONTROL-EXECUTION-PROTOCOL-13 | [Question 2 — Mandatory execution-method selection](EXECUTION-PROTOCOL.md) | 84–131 |
-| CONTROL-EXECUTION-PROTOCOL-14 | [Question 3 — Optional cross-system recovery (default OFF)](EXECUTION-PROTOCOL.md) | 132–139 |
-| CONTROL-EXECUTION-PROTOCOL-15 | [Execution — Mandatory evidence-backed progress](EXECUTION-PROTOCOL.md) | 140–162 |
-| CONTROL-EXECUTION-PROTOCOL-16 | [Verified security preflight and scoped execution](EXECUTION-PROTOCOL.md) | 163–185 |
+| CONTROL-EXECUTION-PROTOCOL-13 | [Question 2 — Mandatory execution-method selection](EXECUTION-PROTOCOL.md) | 84–143 |
+| CONTROL-EXECUTION-PROTOCOL-14 | [Question 3 — Optional cross-system recovery (default OFF)](EXECUTION-PROTOCOL.md) | 144–151 |
+| CONTROL-EXECUTION-PROTOCOL-15 | [Execution — Mandatory evidence-backed progress](EXECUTION-PROTOCOL.md) | 152–174 |
+| CONTROL-EXECUTION-PROTOCOL-16 | [Verified security preflight and scoped execution](EXECUTION-PROTOCOL.md) | 175–197 |
 | CONTROL-DESIGN-AND-PRODUCT-01 | [Design quality and product opportunities](DESIGN-AND-PRODUCT.md) | 1–4 |
 | CONTROL-DESIGN-AND-PRODUCT-02 | [Visual design and usability (mandatory)](DESIGN-AND-PRODUCT.md) | 5–8 |
 | CONTROL-DESIGN-AND-PRODUCT-03 | [Product completeness (mandatory)](DESIGN-AND-PRODUCT.md) | 9–11 |

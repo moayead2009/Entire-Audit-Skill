@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {startOnboarding,selectProject,presentMethods,selectMethod,offerRecovery,approveRecovery,changeProject,mayExecute,requestHistorySearch,returnHistoryCandidates,verifyRememberedProject,proposeAccessSetup,approveAccessSetup,declineAccessSetup,nextAccessAction,recordAccessOutcome} from '../scripts/onboarding.mjs';
+import {startOnboarding,selectProject,presentMethods,selectMethod,offerRecovery,approveRecovery,changeProject,mayExecute,requestHistorySearch,returnHistoryCandidates,verifyRememberedProject,proposeAccessSetup,approveAccessSetup,declineAccessSetup,nextAccessAction,recordAccessOutcome,reviewRecoveryAlternatives,mayReportTerminalBlocked} from '../scripts/onboarding.mjs';
 const verified=id=>({id,verified:true});
 const projects=[verified('store'),verified('portal'),{id:'unverified',verified:false}];
 // Synthetic evidence records exercise the reference model only.
@@ -84,7 +84,7 @@ test('history results append grounded candidates and never auto-select or author
   assert.equal(listed.historyOptIn,false);
   assert.throws(()=>presentMethods(listed,'prior',methods));
 });
-test('remembered project requires separately verified identity and access before method selection',()=>{
+test('remembered project requires separately verified identity before capability discovery',()=>{
   const state=returnHistoryCandidates(requestHistorySearch(startOnboarding({projects}),true),[{id:'prior',grounded:true}]);
   const candidate=selectProject(state,'prior');
   assert.equal(candidate.phase,'VERIFY_PROJECT');assert.equal(mayExecute(candidate),false);
@@ -211,12 +211,49 @@ test('setup success forces new discovery and cannot automatically select a metho
   assert.equal(menu.phase,'METHOD');
   assert.equal(mayExecute(menu),false);
 });
-test('setup failure stops later actions and requires a fresh discovery round',()=>{
+test('setup failure skips dependent actions and requires a fresh discovery round',()=>{
   const pending=proposeAccessSetup(recoveryMenu(),setupPlan());
   const first=nextAccessAction(approveAccessSetup(pending,'plan-1',['setup-a','setup-b'],true));
   const result=recordAccessOutcome(first,'setup-a','FAILED','evidence');
   assert.equal(result.phase,'METHOD_DISCOVERY');
-  assert.equal(result.accessResults.length,1);
+  assert.equal(result.accessResults.length,2);
+  assert.deepEqual(result.accessResults[1],{id:"setup-b",outcome:"NOT_RUN",evidenceRef:"evidence",blockedBy:"setup-a"});
   assert.throws(()=>nextAccessAction(result));
   assert.throws(()=>offerRecovery(result));
+});
+
+test('failed setup branch does not stop an independent approved branch',()=>{
+  const plan=setupPlan();
+  plan.actions.push({id:'setup-c',capability:'private',descriptionRef:'desc-c',targetRef:'target-c',reviewRef:'review-c',dependsOn:[]});
+  const first=nextAccessAction(approveAccessSetup(proposeAccessSetup(recoveryMenu(),plan),'plan-1',['setup-a','setup-b','setup-c'],true));
+  const result=recordAccessOutcome(first,'setup-a','FAILED','evidence');
+  assert.equal(result.phase,'ACCESS_SETUP');
+  assert.equal(result.accessResults[1].outcome,'NOT_RUN');
+  const independent=nextAccessAction(result);
+  assert.equal(independent.activeAccessAction,'setup-c');
+  assert.equal(recordAccessOutcome(independent,'setup-c','COMPLETED','evidence2').phase,'METHOD_DISCOVERY');
+});
+test('shared safety failure and cancellation stop independent setup work',()=>{
+  const plan=setupPlan();plan.actions[1].dependsOn=[];
+  const first=nextAccessAction(approveAccessSetup(proposeAccessSetup(recoveryMenu(),plan),'plan-1',['setup-a','setup-b'],true));
+  const unsafe=recordAccessOutcome(first,'setup-a','FAILED','evidence',{sharedBoundaryFailure:true});
+  assert.equal(unsafe.phase,'METHOD_DISCOVERY');assert.equal(unsafe.accessResults[1].outcome,'NOT_RUN');
+  const cancelled=recordAccessOutcome(first,'setup-a','CANCELLED','evidence');
+  assert.equal(cancelled.phase,'CANCELLED');assert.equal(mayExecute(cancelled),false);
+});
+test('terminal blocker requires every unavailable capability to be reconciled in the current round',()=>{
+  const blocked=presentMethods(selected(),'store',discovery([probe('direct','store','round-1','BLOCKED'),probe('alternate','store','round-1','UNVERIFIED')]));
+  const row=(capability,disposition)=>({capability,disposition,project:'store',round:'round-1',evidenceRef:'probe-evidence',reasonRef:'reason'});
+  assert.equal(mayReportTerminalBlocked(blocked),false);
+  assert.throws(()=>reviewRecoveryAlternatives(blocked,[row('direct','EXHAUSTED')]));
+  assert.throws(()=>reviewRecoveryAlternatives(blocked,[row('direct','EXHAUSTED'),row('alternate','OWNER_ACTION_REQUIRED')]));
+  const actionable=reviewRecoveryAlternatives(blocked,[row('direct','EXHAUSTED'),{...row('alternate','PROPOSAL_REQUIRED'),actionRef:'plan',actorRef:'agent',verificationRef:'verify'}]);
+  assert.equal(mayReportTerminalBlocked(actionable),false);
+  const owner=reviewRecoveryAlternatives(blocked,[row('direct','EXHAUSTED'),{...row('alternate','OWNER_ACTION_REQUIRED'),actionRef:'grant',actorRef:'admin',verificationRef:'verify'}]);
+  assert.equal(mayReportTerminalBlocked(owner),false);
+  const exhausted=reviewRecoveryAlternatives(blocked,[row('direct','EXHAUSTED'),row('alternate','DECLINED')]);
+  assert.equal(mayReportTerminalBlocked(exhausted),true);
+  assert.equal(mayExecute(exhausted),false);
+  const fresh=presentMethods(exhausted,'store',discovery([probe('direct','store','round-2','BLOCKED')],undefined,'round-2'));
+  assert.equal(mayReportTerminalBlocked(fresh),false);
 });
