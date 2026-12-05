@@ -61,7 +61,7 @@
     "heading": "Mandatory startup selection, optional portability and progress",
     "start": 50,
     "end": 57,
-    "sha256": "7b3fb55e4c2d638141d70d7435ede29ebfe56875fab139c45111817e629ee081"
+    "sha256": "3bcefddf8df209a81efe366f02f114197c1471e7262d4228e245ca86fa40c9a7"
   },
   {
     "id": "CONTROL-OPERATING-RULES-09",
@@ -277,7 +277,7 @@
     "heading": "Question 2 — Mandatory execution-method selection",
     "start": 84,
     "end": 143,
-    "sha256": "83635f5b4cf73478c0e8a17069f82cac2a9f22a56a7a539c95e233f6035321c7"
+    "sha256": "a3fb3bee8d636752dfeef93062ed11f354c20b00cf1df868af78437493f78e05"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-14",
@@ -318,6 +318,14 @@
     "start": 202,
     "end": 211,
     "sha256": "692acdca7f6e2ee7104739480ccdf0913b05ac58b4c3ed1ebb318c1d242f1507"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-19",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Project-associated remote environment and runtime recovery gate (mandatory when applicable)",
+    "start": 212,
+    "end": 222,
+    "sha256": "06d6d83e9bdce0399ac3073d33741852bce26159e4ee25460f3d688a9cb397e0"
   },
   {
     "id": "CONTROL-DESIGN-AND-PRODUCT-01",

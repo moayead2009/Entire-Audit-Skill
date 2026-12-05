@@ -151,6 +151,10 @@ function validateContracts(version) {
   assert(protocol.includes('a bare link is not'));
   assert(protocol.includes('Executable local static preparation route'));
   assert(protocol.includes('Authoritative source-selection gate (mandatory before source setup or method selection)'));
+  assert(protocol.includes('Project-associated remote environment and runtime recovery gate (mandatory when applicable)'));
+  assert(skill.includes('scripts/remote-selection.mjs'));
+  assert(JSON.parse(read('runtime-files.json')).includes('scripts/remote-selection.mjs'));
+  assert(JSON.parse(read('runtime-files.json')).includes('scripts/discover-remote.mjs'));
   assert(skill.includes('scripts/source-selection.mjs'));
   assert(JSON.parse(read('runtime-files.json')).includes('scripts/source-selection.mjs'));
   assert(skill.includes('scripts/prepare-static.mjs') || skill.includes('executable static preparation helper'));

@@ -276,3 +276,30 @@ test('current source gate rejects a stale or unbound source route and prevents s
  plan.actions[0].sourceBinding.revision='c'.repeat(40);
  assert.equal(proposed.accessPlan.actions[0].sourceBinding.revision,'a'.repeat(40));
 });
+
+test('remote execution requires independently verified current environment, not historical authentication',()=>{
+ const r=probe('ssh','store','round-1','VERIFIED',['server']);
+ const remote=(overrides={})=>({id:'normal',project:'store',round:'round-1',environment:'staging',resource:'current-server',outcome:'VERIFIED',evidenceRef:'EV-SSH',role:'CURRENT',strictTrust:true,authenticated:true,projectMatch:true,authorityMatch:true,authorityEvidenceRef:'EV-deploy',...overrides});
+ const row={...r,remoteBound:true,remoteEnvironment:'staging',environment:'staging',resource:'current-server',remoteBinding:{candidate:'normal',environment:'staging',resource:'current-server'}};
+ const d=(probes,extra={})=>({...discovery(probes),remoteDiscoveries:[{project:'store',round:'round-1',environment:'staging',candidateIds:['normal'],probes:[remote(extra)]}]});
+ assert.throws(()=>presentMethods(selected(),'store',discovery([r])));
+ assert.throws(()=>presentMethods(selected(),'store',d([row],{role:'HISTORICAL'})));
+ assert.throws(()=>presentMethods(selected(),'store',d([row],{authorityMatch:false})));
+ assert.throws(()=>presentMethods(selected(),'store',d([{...row,remoteBinding:{...row.remoteBinding,resource:'old-server'}}])));
+ assert.equal(presentMethods(selected(),'store',d([row])).phase,'METHOD');
+ const pending=presentMethods(selected(),'store',d([{...row,outcome:'NEEDS_APPROVAL'}],{role:'UNKNOWN'}));
+ const plan={id:'plan',project:'store',round:'round-1',actions:[{id:'recover',capability:'ssh',descriptionRef:'desc',targetRef:'target',reviewRef:'review',dependsOn:[],remoteBinding:{candidate:'normal',environment:'staging',resource:'current-server'}}]};
+ assert.throws(()=>proposeAccessSetup(pending,plan));
+ plan.actions[0].remoteBinding={purpose:'resolve-remote-metadata',environment:'staging'};
+ assert.equal(proposeAccessSetup(pending,plan).phase,'ACCESS_APPROVAL');
+});
+test('a Docker isolation probe alone cannot advertise application runtime, database or rendered local UI',()=>{
+ const row=probe('runtime','store','round-1','VERIFIED',['source','application-runtime']);
+ assert.throws(()=>presentMethods(selected(),'store',discovery([row])));
+ const pending={...row,runtimeBound:true,runtimeEvidence:{isolationRef:'EV-container'}};
+ assert.throws(()=>presentMethods(selected(),'store',discovery([pending])));
+ pending.runtimeEvidence={isolationRef:'EV-container',applicationBootRef:'EV-boot',syntheticDependenciesRef:'EV-fixtures',outputBoundaryRef:'EV-safe-output',baselineRef:'EV-baseline',sourceBinding:row.sourceBinding};
+ assert.equal(presentMethods(selected(),'store',discovery([pending])).phase,'METHOD');
+ pending.runtimeEvidence.sourceBinding={...row.sourceBinding,revision:'c'.repeat(40)};
+ assert.throws(()=>presentMethods(selected(),'store',discovery([pending])));
+});
