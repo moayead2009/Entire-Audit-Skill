@@ -355,6 +355,7 @@ Mandatory checks:
 - Test Unicode, 4-byte characters, Arabic and RTL text, normalization, homoglyph spoofing where identity matters, locale case-folding, sorting, search, and truncation.
 - Check translations, pluralization, date and number formats, timezone display, DST, month-end, and calendar transitions.
 - Verify branding, logos, favicons, social previews, email sender identity, and document templates.
+- Paste-link preview check for every route type (public, legal, auth, claim/register, customer, helper, admin, dynamic/detail, token, error/404, generated pages): enumerate all routes/pages and metadata sources; verify rendered `og:title`, `og:description`, `og:image`, `twitter:title`, `twitter:description`, and `twitter:image` are present and use the correct brand image. A missing preview image is a Fail even on noindex/private pages, because chat apps may fall back to a footer, badge, avatar, private, or other wrong page image. Private/auth/admin previews must stay noindex, expose no private data or token URL, and use a safe generic brand image/title/description.
 
 Evidence: rendered pages and messages, content inventory, claim-to-source traceability, database or config values without secrets, and crawl artefacts.
 
@@ -500,6 +501,7 @@ Failure or blocked handling: DNS or registrar access gaps are Blocked. Do not ch
 
 Mandatory checks:
 - Verify titles, meta descriptions, canonical URLs, Open Graph, structured data, sitemap, robots, hreflang where relevant, internal links, redirects, and real 404 responses.
+- Enumerate every route/page and metadata source; do not sample only the homepage. For each public, legal, auth, claim/register, customer, helper, admin, dynamic/detail, token, error/404, and generated route, verify title, description, canonical/noindex as applicable, plus `og:image` and `twitter:image` present with the correct brand image. Explicitly test paste-link fallback: no route may rely on a footer/badge/private image because preview metadata is missing, null, or overridden.
 - Check indexability of public pages and non-indexability of private, admin, tenant, staging, search, and duplicate pages.
 - Verify visible content, headings, alt text, performance, mobile rendering, and claim accuracy for search presentation.
 - Check soft-404s, duplicate content, broken links, orphan pages, stale sitemap entries, and incorrect canonical or tenant URLs.
@@ -1017,7 +1019,7 @@ How to read each expansion: "Units" names the concrete things to inventory and t
 - Units: titles, meta descriptions, canonical URLs, Open Graph, structured data, sitemap, robots, hreflang, internal links, redirects, real 404 responses, indexability of public pages, non-indexability of private, admin, tenant, staging, search, and duplicate pages, visible headings, alt text, mobile rendering, and claim accuracy in search presentation.
 - Negative / boundary / combination: soft-404s, duplicate content across tenant or parameter URLs, orphan pages, stale sitemap entries for deleted or renamed pages, canonicals pointing at the wrong tenant or host, private pages indexable through a forgotten robots rule, and combinations such as pagination plus canonical plus sitemap disagreeing about the same list.
 - Evidence: rendered pages, crawl artefacts, sitemap and robots output, HTTP status and headers, structured-data validation output, and search-console data where accessible, reconciled against the inventory. Meta tags alone never prove discoverability.
-- Common misses: SEO checked on the homepage only; admin, staging, or tenant-private URLs indexable; visible content contradicting structured data prices or availability; fixes to canonicals breaking tenant catalogs or category pages.
+- Common misses: SEO checked on the homepage only; auth/private pages nulling Open Graph/Twitter metadata so chat apps paste-link preview falls back to a footer award badge or private image; admin, staging, or tenant-private URLs indexable; visible content contradicting structured data prices or availability; fixes to canonicals breaking tenant catalogs or category pages.
 - Pass / Fail / Blocked: Pass when crawl, rendered content, and indexation controls agree with inventory and claims. Inaccessible search-console data is Blocked or residual uncertainty, stated as such. Indexable private surfaces are security and privacy findings, not SEO IMP items.
 
 ### Expansion Part 2 Section 23 - Privacy, legal, compliance, and commercial readiness
