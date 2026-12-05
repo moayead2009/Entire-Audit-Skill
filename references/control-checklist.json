@@ -61,7 +61,7 @@
     "heading": "Mandatory startup selection, optional portability and progress",
     "start": 50,
     "end": 57,
-    "sha256": "28505fd21c911435810a8e15c0d7bb4e85ffebf532ccbacea28356a9c24e3942"
+    "sha256": "b438d47e271434914ef7528f205f8faad097630891e2bfa4d058b2e3ea711d17"
   },
   {
     "id": "CONTROL-OPERATING-RULES-09",
@@ -69,7 +69,7 @@
     "heading": "Enforced security boundaries (mandatory; no instructions-only substitute)",
     "start": 58,
     "end": 66,
-    "sha256": "f8d35e4cb538f1d0fc45aa7ad1428506b12edaa1fd935198421215b385e39fcf"
+    "sha256": "9c98b297223ff6453f536430ab8c054b61adcbd7e9e97263f244e7ce2df4fbce"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-01",
@@ -268,40 +268,40 @@
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Question 1 — Mandatory project selection for a bare skill link",
     "start": 68,
-    "end": 81,
-    "sha256": "479b1bdc1fca9288bbfc02bb791c7a807a34bce9681be05df92902a95f5c94e6"
+    "end": 83,
+    "sha256": "f0262bf518a694b3f0689c0e0c0c0cd42fad29289d2e166519d4f283f127f7b2"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-13",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Question 2 — Mandatory execution-method selection",
-    "start": 82,
-    "end": 92,
+    "start": 84,
+    "end": 94,
     "sha256": "6281ca2db4ff59f79a47f4ae1cafeb2cbd97e183aed5f9a3d129afd5e5feeea0"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-14",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Question 3 — Optional cross-system recovery (default OFF)",
-    "start": 93,
-    "end": 100,
+    "start": 95,
+    "end": 102,
     "sha256": "5750cb630ea3f19b9873669193e2bfd9eee8b3ca2cae82e1f75263cd96954695"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-15",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Execution — Mandatory evidence-backed progress",
-    "start": 101,
-    "end": 123,
+    "start": 103,
+    "end": 125,
     "sha256": "37d0fcea900397a76101788ad590d3c7945960c463e6fc1fc10523877fd417ca"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-16",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Verified security preflight and scoped execution",
-    "start": 124,
-    "end": 146,
-    "sha256": "046d496c98a5331e408dc1727c60170b7c9a9b30b972b8ca649bc833782d7558"
+    "start": 126,
+    "end": 148,
+    "sha256": "a30b83cf5efcb90c9b586931049a5a43f35389dd037a64990fe339886bc190ef"
   },
   {
     "id": "CONTROL-DESIGN-AND-PRODUCT-01",

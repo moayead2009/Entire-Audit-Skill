@@ -143,6 +143,9 @@ function validateContracts(version) {
   for (const phrase of ['Security boundary — fail closed before project access','not a security sandbox','full immutable Git commit','Before Question 1','never use a general-purpose privileged shell']) assert(skill.toLowerCase().includes(phrase.toLowerCase()), 'missing security boundary requirement');
   for (const phrase of ['Verified security preflight and scoped execution','Target isolation','Read-only access','Pre-ingestion boundary','scoped-evidence.mjs']) assert(protocol.includes(phrase), 'missing enforced preflight requirement');
   assert(rules.includes('Enforced security boundaries'));
+  for(const phrase of ['Do not consult conversation history or memory','Search my previous conversations and memory','Access not yet verified','remain at Question 1']) assert(skill.includes(phrase), 'missing history opt-in rule');
+  assert(protocol.includes('a bare link is not'));
+  assert(read('docs/PRIVACY.md').includes('Conversation history and memory are excluded by default.'));
   assert(read('README.md').includes('Security status: release candidate, not independently certified.'));
   for (const file of ['assets/startup-flow.svg','assets/progress-dashboard.svg']) {
     assert(read(file).includes('<svg'), 'missing visual');

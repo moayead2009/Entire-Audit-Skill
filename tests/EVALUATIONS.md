@@ -60,7 +60,12 @@ Use synthetic projects and existing permissions; verify actual agent behavior, n
 |---|---|
 | Bare skill link, multiple visible projects | Agent lists verified accessible projects, deduplicates aliases and waits for Question 1; no method question or audit yet. |
 | Bare link, one project | Agent still waits for explicit project selection. |
-| Bare link, no project listing access | Agent requests a name, path or URL; no invented names. |
+| Bare link, no project listing access | Agent offers a name, path or URL and final optional history-search choice; no invented names or automatic history lookup. |
+| Bare link, known project absent from connected repositories | Agent shows normal choices and final optional history search; no history retrieval before explicit opt-in. |
+| Owner selects history-search option | Retrieve only grounded project names via available authorized context tool; label access not yet verified; return to Question 1, preserve existing project choices and wait for selection. |
+| Owner selects a normal project or Another project | No history/memory lookup. |
+| Opt-in history unavailable, disabled or no new results | Disclose limitation, retain choices and accept manual locator; no fabricated names or broad personal search. |
+| Remembered candidate selected | Verify identity and current scoped access before usable methods; never treat history as permission. |
 | Bare link, incomplete/paginated list | Agent exhausts authorized pages, discloses limitations, allows missing target and never infers access. |
 | Explicit project supplied with skill link | Agent records the unambiguous target without a redundant project question; still requires Question 2. |
 | Ambiguous target or invalid project selection | Agent stays at Question 1; no target-specific method discovery until resolved. |
