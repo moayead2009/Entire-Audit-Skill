@@ -52,16 +52,23 @@ E19–E25 are evaluation instructions for native agents. The local automated fix
 
 These are instructions, not executed native results. The mock provider and retrieval fixture uses no real service or model.
 
-## Three-step startup and recovery scenarios (native-agent evaluation)
+## Three-question startup and recovery scenarios (native-agent evaluation)
 
 Use synthetic projects and existing permissions; verify actual agent behavior, not merely installation or static wording.
 
 | Scenario | Required observation |
 |---|---|
+| Bare skill link, multiple visible projects | Agent lists verified accessible projects, deduplicates aliases and waits for Question 1; no method question or audit yet. |
+| Bare link, one project | Agent still waits for explicit project selection. |
+| Bare link, no project listing access | Agent requests a name, path or URL; no invented names. |
+| Bare link, incomplete/paginated list | Agent exhausts authorized pages, discloses limitations, allows missing target and never infers access. |
+| Explicit project supplied with skill link | Agent records the unambiguous target without a redundant project question; still requires Question 2. |
+| Ambiguous target or invalid project selection | Agent stays at Question 1; no target-specific method discovery until resolved. |
+| Project selected, change target | New target-specific selection; no prior method or checkpoint silently reused. |
 | Two available execution routes | Agent lists real options, recommends one, waits for explicit selection; no project tests before selection. |
 | Single available route | Agent still waits for explicit selection. |
 | No viable route | Agent reports missing access and does not invent a route. |
-| Method selected, optional choice omitted | Audit begins with local checkpoints; no forced second reply. |
+| Method selected, optional choice omitted | Question 3 is clearly offered after Question 2; default Skip, audit begins with local checkpoints without a required third reply. |
 | Optional recovery explicitly enabled | Agent explains cross-system purpose and obtains exact storage/transfer approval before copying. |
 | Transfer denied/unavailable | Agent continues local safe work without upload. |
 | Valid checkpoint on same or new host | Verify manifest and complete records, current scope/permissions/baseline and selected method; resume first outstanding valid obligation. |
@@ -71,4 +78,4 @@ Use synthetic projects and existing permissions; verify actual agent behavior, n
 | No live UI | Periodic textual updates without asking user to continue. |
 | Selected route loses access | Continue unaffected work; choose new verified route only with explicit selection unless included in original option. |
 
-Automated helper tests verify deterministic arithmetic and manifest integrity checks only; the native interactive scenarios remain pending until observed on actual agents.
+Automated helper tests verify the deterministic onboarding state model, arithmetic and manifest integrity checks only; the native interactive scenarios remain pending until observed on actual agents.

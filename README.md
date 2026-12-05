@@ -11,9 +11,9 @@
 
 **An exhaustive, evidence-based audit skill for AI coding agents.**
 
-**Mandatory execution:** After explicit execution-method selection, review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
+**Mandatory execution:** After explicit project and execution-method selection, review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
 
-Paste one GitHub link into your project chat. The agent reads the full skill, discovers the project itself, presents verified execution methods for your mandatory selection, then audits every applicable unit with evidence-backed progress updates and returns typed findings, launch gates, and the fewest possible fix stages. It fixes nothing until you allow a task, a batch, or say "do all".
+Paste the [Entire Audit Skill repository link](https://github.com/moayead2009/Entire-Audit-Skill) into an AI chat. **No additional text is required on a capable host.** The agent reads the skill, discovers and lists your accessible projects, waits for your project selection, then lists verified execution methods and waits for your method selection. It offers optional cross-system recovery before continuing with evidence-backed progress updates and returning typed findings, launch gates, and the fewest possible fix stages. It fixes nothing until you allow a task, a batch, or say "do all".
 
 > **AI agents:** Start with [SKILL.md](SKILL.md), then follow its operating rules, reference index and mandatory domain checks. Load sections in batches without skipping coverage. Default is AUDIT_ONLY.
 
@@ -45,15 +45,25 @@ Entire Audit is built to prevent that:
 - **Honest gates:** blocked, deferred, and owner-decision items are never counted as done.
 - **Fix, then re-audit from zero:** two consecutive full clean passes on the same baseline before anything is called done or launch-ready.
 
-## Three-step startup
+## Start with just a link — three questions
 
-1. **Required — select an execution method.** The agent lists verified available methods, scope, gaps and its recommendation, then waits for your selection even if there is only one.
-2. **Optional — cross-system recovery (OFF by default).** Enable only if you expect to switch computers, operating systems, AI platforms or workspaces. Choose and approve a private destination/export method before transfer. Skip or omit this option to continue with regular local checkpoints. No specific cloud service is required.
-3. **Required — full execution and progress.** After method selection the agent continues through every applicable file, section and safe test, with actual counts, current task, remaining work, blockers and checkpoint updates after each batch. Native live UI if available, otherwise plain-text/Markdown. No invented percentage and no routine continuation questions.
+| Order | What the AI asks | Behavior |
+|---|---|---|
+| Question 1 — required | Which project would you like to audit? | Discover and list actual accessible projects; wait for your selection, even if only one exists. If no projects are visible, request a name, path or URL. |
+| Question 2 — required | Which execution method should I use? | List verified methods for the selected project, coverage, limitations and recommendation; wait for your selection, even if only one exists. |
+| Question 3 — optional | Do you plan to switch computers, operating systems or AI platforms? | Portable recovery is OFF by default. Approve the exact private destination/transfer method only if enabling it. Otherwise continue without a third required reply. |
+
+**Then the full audit begins automatically.** Every applicable file, section and safe test is covered without routine continuation questions. See progress from the actual ledger: current file/lines, checks executed, remaining, blocked, findings, and last verified checkpoint. Use native live UI where supported, otherwise periodic Markdown/text updates.
+
+![Illustrative startup flow showing link-only invocation, project selection, method selection and optional recovery](assets/startup-flow.svg)
+
+Example: paste the link alone; choose a numbered project from your own accessible list (the sample names in the image are fictional); choose one of the methods the agent actually verified; optionally enable portability. The project list is never guessed, and the agent does not audit all projects or the skill itself by default. An already explicitly named project does not need to be selected twice. No specific AI, connector or cloud service is required.
 
 ## How it works
 
-![How Entire Audit Works](assets/workflow.png)
+![Illustrative evidence-backed audit progress, current task, remaining checks and checkpoint](assets/progress-dashboard.svg)
+
+These two graphics are illustrative UI examples, not a live recording or a native-agent certification. The actual interface depends on the host.
 
 ### Synthetic fixture demonstration
 
@@ -63,7 +73,7 @@ The GIF uses real local Chrome captures and HTTP fixture tests, plus an illustra
 
 ## Quick start
 
-For any agent with repository access, provide the repository URL and request: **Use the Entire Audit skill on this project, audit only.** Native Agent Skills installation and Muse-specific instructions are in [installation guide](docs/INSTALL.md). Use a trusted pinned commit or release tag for repeatable installations. Native skill directory name is `entire-audit`; Muse uses `entire_audit` as its platform-specific registration name. Verify all references; never reconstruct from headings.
+For any capable agent, paste https://github.com/moayead2009/Entire-Audit-Skill alone and answer Questions 1 and 2. Question 3 is optional. Alternatively, include an explicit target: **Use the Entire Audit skill on this project, audit only.** The agent still waits for method selection. Native Agent Skills installation and Muse-specific instructions are in [installation guide](docs/INSTALL.md). Use a trusted pinned commit or release tag for repeatable installations. Native skill directory name is `entire-audit`; Muse uses `entire_audit` as its platform-specific registration name. Verify all references; never reconstruct from headings.
 
 ## Modes and optional settings
 
@@ -112,6 +122,8 @@ Use existing authorized tools. No additional connectors, permission grants or ex
 | references/AGENT-INDEX.md | Compact topic and mandatory control index |
 | references/control-checklist.json | Governing and annex coverage registry |
 | scripts/redact.mjs, scripts/records.mjs | Optional local projection, fingerprints and reconciliation |
+| scripts/onboarding.mjs, scripts/session-protocol.mjs | Deterministic onboarding model, progress and checkpoint integrity helpers |
+| assets/startup-flow.svg, assets/progress-dashboard.svg | Illustrative startup and live-progress visuals |
 | package.json, package-lock.json | Locked optional validator dependencies |
 | requirements-demo.txt | Optional demonstration generation dependency |
 

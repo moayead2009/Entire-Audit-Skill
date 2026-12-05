@@ -100,7 +100,7 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-OPERATING-RULES-05 | [Checkpoints, inventory, execution limits](OPERATING-RULES.md) | 30–36 |
 | CONTROL-OPERATING-RULES-06 | [Canonical gates (single authoritative contract)](OPERATING-RULES.md) | 37–44 |
 | CONTROL-OPERATING-RULES-07 | [Report and approval](OPERATING-RULES.md) | 45–47 |
-| CONTROL-OPERATING-RULES-08 | [Mandatory startup selection, optional portability and progress](OPERATING-RULES.md) | 48–54 |
+| CONTROL-OPERATING-RULES-08 | [Mandatory startup selection, optional portability and progress](OPERATING-RULES.md) | 48–55 |
 | CONTROL-REPORT-FORMAT-01 | [Markdown report contract](REPORT-FORMAT.md) | 1–4 |
 | CONTROL-REPORT-FORMAT-02 | [1. Executive summary](REPORT-FORMAT.md) | 5–13 |
 | CONTROL-REPORT-FORMAT-03 | [2. Audit statistics](REPORT-FORMAT.md) | 14–17 |
@@ -125,9 +125,10 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-EXECUTION-PROTOCOL-09 | [Pre-ingestion redaction and untrusted live views](EXECUTION-PROTOCOL.md) | 50–55 |
 | CONTROL-EXECUTION-PROTOCOL-10 | [Local projection helper](EXECUTION-PROTOCOL.md) | 56–58 |
 | CONTROL-EXECUTION-PROTOCOL-11 | [Worked safety and feasibility records](EXECUTION-PROTOCOL.md) | 59–65 |
-| CONTROL-EXECUTION-PROTOCOL-12 | [Step 1 — Mandatory execution-method selection](EXECUTION-PROTOCOL.md) | 66–76 |
-| CONTROL-EXECUTION-PROTOCOL-13 | [Step 2 — Optional cross-system recovery (default OFF)](EXECUTION-PROTOCOL.md) | 77–84 |
-| CONTROL-EXECUTION-PROTOCOL-14 | [Step 3 — Mandatory evidence-backed progress](EXECUTION-PROTOCOL.md) | 85–107 |
+| CONTROL-EXECUTION-PROTOCOL-12 | [Question 1 — Mandatory project selection for a bare skill link](EXECUTION-PROTOCOL.md) | 66–79 |
+| CONTROL-EXECUTION-PROTOCOL-13 | [Question 2 — Mandatory execution-method selection](EXECUTION-PROTOCOL.md) | 80–90 |
+| CONTROL-EXECUTION-PROTOCOL-14 | [Question 3 — Optional cross-system recovery (default OFF)](EXECUTION-PROTOCOL.md) | 91–98 |
+| CONTROL-EXECUTION-PROTOCOL-15 | [Execution — Mandatory evidence-backed progress](EXECUTION-PROTOCOL.md) | 99–121 |
 | CONTROL-DESIGN-AND-PRODUCT-01 | [Design quality and product opportunities](DESIGN-AND-PRODUCT.md) | 1–4 |
 | CONTROL-DESIGN-AND-PRODUCT-02 | [Visual design and usability (mandatory)](DESIGN-AND-PRODUCT.md) | 5–8 |
 | CONTROL-DESIGN-AND-PRODUCT-03 | [Product completeness (mandatory)](DESIGN-AND-PRODUCT.md) | 9–11 |

@@ -13,7 +13,7 @@
     "heading": "Authority and safe audit execution",
     "start": 3,
     "end": 11,
-    "sha256": "8a7f9d4ec87deb87cbe83246b2c8d28274c08f01987a526e2ae1ee7fc3b331c2"
+    "sha256": "4a470887c75d535330d7b7007decd6df51bd3560cc5ae230e61ef2eafc5a398e"
   },
   {
     "id": "CONTROL-OPERATING-RULES-03",
@@ -60,8 +60,8 @@
     "file": "references/OPERATING-RULES.md",
     "heading": "Mandatory startup selection, optional portability and progress",
     "start": 48,
-    "end": 54,
-    "sha256": "cf39206a0c746b898f9e75baf0fca6d41e099dd798ec721aa698443f7d29729f"
+    "end": 55,
+    "sha256": "28505fd21c911435810a8e15c0d7bb4e85ffebf532ccbacea28356a9c24e3942"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-01",
@@ -258,26 +258,34 @@
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-12",
     "file": "references/EXECUTION-PROTOCOL.md",
-    "heading": "Step 1 — Mandatory execution-method selection",
+    "heading": "Question 1 — Mandatory project selection for a bare skill link",
     "start": 66,
-    "end": 76,
-    "sha256": "888822b5f764e8fe415d6d6f995ab87de249b7331f2f4c42a9934b35a2939e5d"
+    "end": 79,
+    "sha256": "9bdd06a2b17dd3fe4e0c34d13cb728626786ff108f47cd939d5a9462bf15664b"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-13",
     "file": "references/EXECUTION-PROTOCOL.md",
-    "heading": "Step 2 — Optional cross-system recovery (default OFF)",
-    "start": 77,
-    "end": 84,
-    "sha256": "3e34f377027c70374cbb303b2bb28dc4dbb27ffc4dfc67df9055296b34ee7137"
+    "heading": "Question 2 — Mandatory execution-method selection",
+    "start": 80,
+    "end": 90,
+    "sha256": "fb9cc0556236eec2cabe321e860cf8a48cd0087449a24fca184973a896f58131"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-14",
     "file": "references/EXECUTION-PROTOCOL.md",
-    "heading": "Step 3 — Mandatory evidence-backed progress",
-    "start": 85,
-    "end": 107,
-    "sha256": "7a49fa0a9fa340006724ed98ab969ea4af586f782a10bad9780d353a3c0355a7"
+    "heading": "Question 3 — Optional cross-system recovery (default OFF)",
+    "start": 91,
+    "end": 98,
+    "sha256": "5b0ef31b36cdf240133028b75d6bc87f0c774db81e9adf6e54a9cc4fd2d73a8c"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-15",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Execution — Mandatory evidence-backed progress",
+    "start": 99,
+    "end": 121,
+    "sha256": "37d0fcea900397a76101788ad590d3c7945960c463e6fc1fc10523877fd417ca"
   },
   {
     "id": "CONTROL-DESIGN-AND-PRODUCT-01",

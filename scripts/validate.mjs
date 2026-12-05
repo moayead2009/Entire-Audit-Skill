@@ -136,10 +136,14 @@ function validateContracts(version) {
   assert(rules.includes('Continuous full-file audit'));
   const protocol = read('references/EXECUTION-PROTOCOL.md');
   const skill = read('SKILL.md');
-  for (const phrase of ['Three-step audit startup (mandatory order)', 'stop and wait for the owner to explicitly select', 'optional, OFF by default', 'Execute with live progress (required)']) assert(skill.includes(phrase), 'missing startup requirement');
-  for (const phrase of ['Mandatory execution-method selection', 'Optional cross-system recovery (default OFF)', 'Mandatory evidence-backed progress', 'An omitted or explicit Skip choice proceeds directly', 'hashes alone are not authentication']) assert(protocol.includes(phrase), 'missing session protocol requirement');
+  for (const phrase of ['Three startup questions, then continuous execution (mandatory order)', 'Which project would you like to audit?', 'A bare skill link never counts as an explicit project selection', 'stop and wait for the owner to explicitly select', 'optional, OFF by default', 'Full audit with live progress (required)']) assert(skill.includes(phrase), 'missing startup requirement');
+  for (const phrase of ['Question 1 — Mandatory project selection for a bare skill link', 'Question 2 — Mandatory execution-method selection', 'Question 3 — Optional cross-system recovery (default OFF)', 'Mandatory evidence-backed progress', 'without requiring a third reply', 'hashes alone are not authentication']) assert(protocol.includes(phrase), 'missing session protocol requirement');
   assert(!skill.includes('Start immediately when the user asks for an entire audit'));
   assert(rules.includes('Mandatory startup selection, optional portability and progress'));
+  for (const file of ['assets/startup-flow.svg','assets/progress-dashboard.svg']) {
+    assert(read(file).includes('<svg'), 'missing visual');
+    assert(read(file).includes('Illustrative'), 'missing illustration disclosure');
+  }
 
 }
 
