@@ -52,7 +52,7 @@ Entire Audit is built to prevent that:
 | Order | What the AI asks | Behavior |
 |---|---|---|
 | Question 1 — required | Which project would you like to audit? | List projects from authorized registries; offer Another project and a final optional "Search my previous conversations and memory" choice. History search is OFF until explicitly selected. Wait for project selection, even if only one exists. |
-| Question 2 — required | Which execution method should I use? | List verified methods for the selected project, coverage, limitations and recommendation; wait for your selection, even if only one exists. |
+| Question 2 — required | Which execution method should I use? | Automatically probe actual project access and safe alternatives before displaying choices. List only verified usable routes, concrete tools, reachable scope, gaps and recommendation. Unavailable paths are nonselectable; wait for your selection even if only one route exists. |
 | Question 3 — optional | Do you plan to switch computers, operating systems or AI platforms? | Portable recovery is OFF by default. Approve the exact private destination/transfer method only if enabling it. Otherwise continue without a third required reply. |
 
 **Then the full audit begins automatically.** Every applicable file, section and safe test is covered without routine continuation questions. See progress from the actual ledger: current file/lines, checks executed, remaining, blocked, findings, and last verified checkpoint. Use native live UI where supported, otherwise periodic Markdown/text updates.

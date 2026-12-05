@@ -145,6 +145,7 @@ function validateContracts(version) {
   assert(rules.includes('Enforced security boundaries'));
   for(const phrase of ['Do not consult conversation history or memory','Search my previous conversations and memory','Access not yet verified','remain at Question 1']) assert(skill.includes(phrase), 'missing history opt-in rule');
   assert(protocol.includes('a bare link is not'));
+  for(const phrase of ['Mandatory automatic capability-verification gate','Every component of a combined route must pass independently','nonselectable unavailable/blocked/unverified/approval-dependent paths','no verified route exists']) assert(protocol.includes(phrase),'missing automatic method verification gate');
   assert(read('docs/PRIVACY.md').includes('Conversation history and memory are excluded by default.'));
   assert(read('README.md').includes('Security status: release candidate, not independently certified.'));
   for (const file of ['assets/startup-flow.svg','assets/progress-dashboard.svg']) {

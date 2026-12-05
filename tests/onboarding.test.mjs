@@ -3,9 +3,18 @@ import assert from 'node:assert/strict';
 import {startOnboarding,selectProject,presentMethods,selectMethod,offerRecovery,approveRecovery,changeProject,mayExecute,requestHistorySearch,returnHistoryCandidates,verifyRememberedProject} from '../scripts/onboarding.mjs';
 const verified=id=>({id,verified:true});
 const projects=[verified('store'),verified('portal'),{id:'unverified',verified:false}];
-const methods=[verified('native'),verified('connector')];
+// Synthetic evidence records exercise the reference model only.
+const probe=(id,project='store',round='round-1',outcome='VERIFIED',coverage=[id])=>({
+  id,project,round,outcome,toolPath:id,resource:'selected-resource',environment:'fixture',
+  observedAt:'2026-12-05T00:00:00Z',evidenceIds:['EV-ACCESS'],securityEvidenceIds:['EV-BOUNDARY'],
+  allowedOperations:['read'],coverage
+});
+const discovery=(probes,routes=probes.map(row=>({id:row.id,components:[row.id]})),round='round-1')=>({
+  round,complete:true,candidateIds:probes.map(row=>row.id),probes,routes
+});
+const methods=discovery([probe('native'),probe('connector')]);
 const selected=()=>selectProject(startOnboarding({projects}),'store');
-const choose=()=>selectMethod(presentMethods(selected(),'store',methods),'native');
+const choose=()=>selectMethod(presentMethods(selected(),'store',methods),'native','round-1');
 test('bare link presents only verified projects, never auto-selects a project or method',()=>{
   const s=startOnboarding({projects});
   assert.equal(s.phase,'PROJECT');assert.deepEqual(s.projectChoices,['store','portal']);
@@ -28,15 +37,15 @@ test('explicit verified target avoids redundant project question, not method que
 });
 test('method list is scoped to chosen project; one method still waits for selection',()=>{
   const s=selected();assert.throws(()=>presentMethods(s,'portal',methods));
-  const m=presentMethods(s,'store',[verified('native')]);
+  const m=presentMethods(s,'store',discovery([probe('native')]));
   assert.equal(m.phase,'METHOD');assert.equal(m.method,null);assert.equal(mayExecute(m),false);
-  assert.throws(()=>selectMethod(m,'connector'));
+  assert.throws(()=>selectMethod(m,'connector','round-1'));
   assert.throws(()=>offerRecovery(m));
 });
 test('no viable method leaves audit blocked at mandatory method selection',()=>{
-  const m=presentMethods(selected(),'store',[]);
-  assert.deepEqual(m.methodChoices,[]);assert.equal(mayExecute(m),false);
-  assert.throws(()=>selectMethod(m,'native'));
+  const m=presentMethods(selected(),'store',discovery([]));
+  assert.equal(m.phase,'METHOD_BLOCKED');assert.deepEqual(m.methodChoices,[]);assert.equal(mayExecute(m),false);
+  assert.throws(()=>selectMethod(m,'native','round-1'));
 });
 test('optional third question defaults to skip and permits execution without further owner reply',()=>{
   const s=choose();assert.equal(s.phase,'OPTIONAL_RECOVERY');assert.equal(mayExecute(s),false);
@@ -83,9 +92,9 @@ test('remembered project requires separately verified identity and access before
   assert.throws(()=>verifyRememberedProject(candidate,'store',true));
   assert.throws(()=>verifyRememberedProject(candidate,'prior'));
   const verified=verifyRememberedProject(candidate,'prior',true);
-  const method=presentMethods(verified,'prior',methods);
+  const method=presentMethods(verified,'prior',discovery([probe('native','prior')]));
   assert.equal(mayExecute(method),false);
-  assert.equal(mayExecute(offerRecovery(selectMethod(method,'native'))),true);
+  assert.equal(mayExecute(offerRecovery(selectMethod(method,'native','round-1'))),true);
 });
 test('empty or invalid history results fail safely without changing registry choices',()=>{
   const search=requestHistorySearch(startOnboarding({projects}),true);
@@ -94,4 +103,59 @@ test('empty or invalid history results fail safely without changing registry cho
   const empty=returnHistoryCandidates(search,[]);
   assert.deepEqual(empty.projectChoices,['store','portal']);assert.deepEqual(empty.rememberedChoices,[]);
   assert.equal(empty.phase,'PROJECT');assert.equal(empty.historyOptIn,false);
+});
+
+test('generic connected or online status cannot establish a verified route',()=>{
+  assert.throws(()=>presentMethods(selected(),'store',[{id:'online',verified:true}]));
+  const row=probe('device');delete row.securityEvidenceIds;
+  assert.throws(()=>presentMethods(selected(),'store',discovery([row])));
+  const m=presentMethods(selected(),'store',discovery([probe('device','store','round-1','UNVERIFIED')]));
+  assert.deepEqual(m.methodChoices,[]);assert.equal(m.phase,'METHOD_BLOCKED');
+  assert.throws(()=>selectMethod(m,'device','round-1'));assert.throws(()=>offerRecovery(m));
+});
+test('incomplete, wrong-project, wrong-round and missing candidate probes cannot produce a menu',()=>{
+  for(const d of [
+    {...methods,complete:false},
+    {...methods,candidateIds:[...methods.candidateIds,'missing']},
+    discovery([probe('native','other')]),
+    discovery([probe('native','store','old-round')]),
+    discovery([{...probe('native'),evidenceIds:[]}])
+  ]) assert.throws(()=>presentMethods(selected(),'store',d));
+});
+test('combined routes require every component verified; coverage is only the verified union',()=>{
+  const d=discovery([
+    probe('route-a','store','round-1','VERIFIED',['source','ci']),
+    probe('route-b','store','round-1','VERIFIED',['ci','public-ui']),
+    probe('route-c','store','round-1','BLOCKED',['server']),
+    probe('route-d','store','round-1','NEEDS_APPROVAL',['database'])
+  ],[
+    {id:'a',components:['route-a']},{id:'b',components:['route-b']},
+    {id:'combined-safe',components:['route-a','route-b'],coverage:['invented']},
+    {id:'combined-unsafe',components:['route-a','route-c','route-d']},
+    {id:'unknown',components:['route-a','not-discovered']}
+  ]);
+  const menu=presentMethods(selected(),'store',d);
+  assert.deepEqual(menu.methodChoices,['a','b','combined-safe']);
+  assert.deepEqual(menu.unavailableRoutes,['combined-unsafe','unknown']);
+  assert.deepEqual(menu.verifiedRoutes[2].coverage,['source','ci','public-ui']);
+  assert.throws(()=>selectMethod(menu,'combined-unsafe','round-1'));
+  assert.equal(mayExecute(offerRecovery(selectMethod(menu,'combined-safe','round-1'))),true);
+});
+test('new discovery round invalidates unavailable routes and stale selection replies',()=>{
+  const first=presentMethods(selected(),'store',methods);
+  assert.throws(()=>presentMethods(first,'store',methods));
+  const second=presentMethods(first,'store',discovery([
+    probe('native','store','round-2','BLOCKED'),
+    probe('alternative','store','round-2','VERIFIED')
+  ],undefined,'round-2'));
+  assert.deepEqual(second.methodChoices,['alternative']);
+  assert.throws(()=>selectMethod(second,'native','round-2'));
+  assert.throws(()=>selectMethod(second,'alternative','round-1'));
+  assert.equal(mayExecute(offerRecovery(selectMethod(second,'alternative','round-2'))),true);
+});
+test('a new verified alternative can recover a blocked discovery without a generic tool choice',()=>{
+  const blocked=presentMethods(selected(),'store',discovery([probe('direct','store','round-1','BLOCKED')]));
+  const next=presentMethods(blocked,'store',discovery([probe('different-native-tool','store','round-2')],undefined,'round-2'));
+  assert.deepEqual(next.methodChoices,['different-native-tool']);
+  assert.equal(mayExecute(next),false);
 });
