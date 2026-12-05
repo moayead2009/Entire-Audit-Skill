@@ -316,7 +316,28 @@
         "start": 78,
         "end": 78,
         "sha256": "6af6830d2ecfd9fbd3c7313bc4b43c1df0aad6d92282d9f535d5b185d8ab4aaf",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18",
+          "T19",
+          "T20"
+        ]
       },
       {
         "id": "P1-3-B-C005",
@@ -1772,9 +1793,9 @@
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 11 - Text, content, language, and branding audit",
     "start": 350,
-    "end": 362,
+    "end": 363,
     "id": "P2-11-B",
-    "sha256": "cfc5d7a87f22ff002fb6c99a423812cd0680ac066cd5a6f6b44c225f49a502c0",
+    "sha256": "7209a00c97803671ecd96088299e1286575bf24b27dc8b1fdfa86b480cae3878",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
@@ -1822,15 +1843,22 @@
       },
       {
         "id": "P2-11-B-C007",
-        "start": 359,
-        "end": 359,
-        "sha256": "0e565664ddaea4697b9baae52274f2efe0cd7d04f181eff3113743e1620d86ee",
+        "start": 358,
+        "end": 358,
+        "sha256": "013335ee48653973e6eefffdf449b40de88c78cbe36893c82350e2570e8f12d7",
         "test_type_mentions": []
       },
       {
         "id": "P2-11-B-C008",
-        "start": 361,
-        "end": 361,
+        "start": 360,
+        "end": 360,
+        "sha256": "0e565664ddaea4697b9baae52274f2efe0cd7d04f181eff3113743e1620d86ee",
+        "test_type_mentions": []
+      },
+      {
+        "id": "P2-11-B-C009",
+        "start": 362,
+        "end": 362,
         "sha256": "ba3e2c1e2eca44dc2d0dcdaf3ec8b39366bb57d9564dc2d7756f3e09d4a0fef7",
         "test_type_mentions": []
       }
@@ -1839,8 +1867,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 12 - Complete administrative panel audit",
-    "start": 363,
-    "end": 376,
+    "start": 364,
+    "end": 377,
     "id": "P2-12-B",
     "sha256": "006704b34ffa4fc0fde0063a290f0f015af80c9f68731c1f04eac8d1f030918a",
     "mandatory_if_applicable": true,
@@ -1848,64 +1876,64 @@
     "source_chunks": [
       {
         "id": "P2-12-B-C001",
-        "start": 365,
-        "end": 365,
+        "start": 366,
+        "end": 366,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-B-C002",
-        "start": 366,
-        "end": 366,
+        "start": 367,
+        "end": 367,
         "sha256": "7a14da8ce233bef155709134dbf90158da9c8b2161cfa9c43c95874b37dfb9ef",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-B-C003",
-        "start": 367,
-        "end": 367,
+        "start": 368,
+        "end": 368,
         "sha256": "b678bb96c315fc9763d31887745c6754a7e71265d93251ee688db7dca18fc952",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-B-C004",
-        "start": 368,
-        "end": 368,
+        "start": 369,
+        "end": 369,
         "sha256": "953515dbb7483e83c862cf33f21f1cbfcdf510cc6eb3aa2ba30ae76f0667b6ce",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-B-C005",
-        "start": 369,
-        "end": 369,
+        "start": 370,
+        "end": 370,
         "sha256": "26616afdaa65edc77be01d2efac607251a0cc4c0935c37e94d05499f2c148e89",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-B-C006",
-        "start": 370,
-        "end": 370,
+        "start": 371,
+        "end": 371,
         "sha256": "0c25861d3a321826b16b73ecc6464a05ce4fcb81535b824c22a18c223324683b",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-B-C007",
-        "start": 371,
-        "end": 371,
+        "start": 372,
+        "end": 372,
         "sha256": "72476b2fa5e2c289bea15e93033a2fbdba462315aafbacb6f032f51840456cd3",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-B-C008",
-        "start": 373,
-        "end": 373,
+        "start": 374,
+        "end": 374,
         "sha256": "d8a2ea8783c64928e1d8b8c9dcbe000eb8d01c3486eb8e28fd4d2f7670d3c839",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-B-C009",
-        "start": 375,
-        "end": 375,
+        "start": 376,
+        "end": 376,
         "sha256": "ead9fb9f73e55c4c2aa0a24fb492ee31037f4768ea9a59e8185798d6466b91c9",
         "test_type_mentions": []
       }
@@ -1914,8 +1942,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 13 - Complete cybersecurity audit",
-    "start": 377,
-    "end": 393,
+    "start": 378,
+    "end": 394,
     "id": "P2-13-B",
     "sha256": "0a9f1aa14e5267a024f5c43d9a758f03850635bca93a0644ac80f82f88fa7372",
     "mandatory_if_applicable": true,
@@ -1923,85 +1951,85 @@
     "source_chunks": [
       {
         "id": "P2-13-B-C001",
-        "start": 379,
-        "end": 379,
+        "start": 380,
+        "end": 380,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-B-C002",
-        "start": 380,
-        "end": 380,
+        "start": 381,
+        "end": 381,
         "sha256": "1cbc35b9b4b088c699d10ff3e8b6bced953701568d7ef7e90ee65e86f695ec66",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-B-C003",
-        "start": 381,
-        "end": 381,
+        "start": 382,
+        "end": 382,
         "sha256": "881a9b438b516d791f9afd7a240b96cdf39b2d6a9f7f8387038d053af293cacf",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-B-C004",
-        "start": 382,
-        "end": 382,
+        "start": 383,
+        "end": 383,
         "sha256": "1097e34e30bb36d9ec2353f9f7cdc22c1bd0c27e6f723fc7e5ef9900fa7481aa",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-B-C005",
-        "start": 383,
-        "end": 383,
+        "start": 384,
+        "end": 384,
         "sha256": "54bac908265a7b4d3d9dd3c8239408d63c28a4d1e5855c8f9df77605ff8e8c8a",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-B-C006",
-        "start": 384,
-        "end": 384,
+        "start": 385,
+        "end": 385,
         "sha256": "ad0e22675a6cdb233dbf0ea140148710ee7f6f15e87aba6c528cee9e249ca7f7",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-B-C007",
-        "start": 385,
-        "end": 385,
+        "start": 386,
+        "end": 386,
         "sha256": "b767dbb227b884a0b63b1cc62963a2e8b7824eb66783d2cb3c4508a97dae492f",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-B-C008",
-        "start": 386,
-        "end": 386,
+        "start": 387,
+        "end": 387,
         "sha256": "4692ff30b4d23ec6e571ca3b6294df15923c723389da4fa8172e2f0d34f84d07",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-B-C009",
-        "start": 387,
-        "end": 387,
+        "start": 388,
+        "end": 388,
         "sha256": "7d82062f56a596635a0dda15d7dca0421e4eef47c664ce8671b6daa1bfcb79fe",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-B-C010",
-        "start": 388,
-        "end": 388,
+        "start": 389,
+        "end": 389,
         "sha256": "1aa520890a0d5e1f6bce21ea1297f246a2d51d0d58b44e5168b003e87a190bca",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-B-C011",
-        "start": 390,
-        "end": 390,
+        "start": 391,
+        "end": 391,
         "sha256": "3d141b5a04275593daaf2d1c064b7aa9032a31efd470a9eb098538e30897bf5b",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-B-C012",
-        "start": 392,
-        "end": 392,
+        "start": 393,
+        "end": 393,
         "sha256": "f9647f8d6304666c79b09ec886ff6a425c7c23ec525b0da8a3b2fef422fba2a3",
         "test_type_mentions": []
       }
@@ -2010,8 +2038,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 14 - Database, data storage, and data integrity audit",
-    "start": 394,
-    "end": 407,
+    "start": 395,
+    "end": 408,
     "id": "P2-14-B",
     "sha256": "df6d823260c11a52bb4a641e6c04a88db609f5f841ba141fcaed3f95c2c87e73",
     "mandatory_if_applicable": true,
@@ -2019,64 +2047,64 @@
     "source_chunks": [
       {
         "id": "P2-14-B-C001",
-        "start": 396,
-        "end": 396,
+        "start": 397,
+        "end": 397,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-B-C002",
-        "start": 397,
-        "end": 397,
+        "start": 398,
+        "end": 398,
         "sha256": "58b69951b21f6c14f77e3edcca32b38c8913611ade7429e8bd06d3522ddbc9ea",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-B-C003",
-        "start": 398,
-        "end": 398,
+        "start": 399,
+        "end": 399,
         "sha256": "d80b97730329e06bd7746a44d2b13381826ed7dfd8c5576ac9e0ab798f933783",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-B-C004",
-        "start": 399,
-        "end": 399,
+        "start": 400,
+        "end": 400,
         "sha256": "c8e105d1135bf5343162466f69dceef0f761df001c023d21af3e9ce35f64f192",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-B-C005",
-        "start": 400,
-        "end": 400,
+        "start": 401,
+        "end": 401,
         "sha256": "15c69dc42460911e0292bc627e312aacacf030ca14e0de86382f82a7e05e1812",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-B-C006",
-        "start": 401,
-        "end": 401,
+        "start": 402,
+        "end": 402,
         "sha256": "cbb0c6604b7149ad68de59348bb1a73e863cc7c6c579f065aa4cf75984253125",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-B-C007",
-        "start": 402,
-        "end": 402,
+        "start": 403,
+        "end": 403,
         "sha256": "11c1d9e243cd56f85eb7bf3b8c660117948d3f52a8e9cd998112f63f0d4af092",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-B-C008",
-        "start": 404,
-        "end": 404,
+        "start": 405,
+        "end": 405,
         "sha256": "f79313624f1731428d7271432a06c7cdb05358b8d4ed0dc437e11fa7eb1c36fd",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-B-C009",
-        "start": 406,
-        "end": 406,
+        "start": 407,
+        "end": 407,
         "sha256": "31fd81ad256b8b0976b9c77630c13358f2225306bd2149f6897dd432be515b65",
         "test_type_mentions": []
       }
@@ -2085,8 +2113,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 15 - Backup, disaster recovery, and business continuity",
-    "start": 408,
-    "end": 420,
+    "start": 409,
+    "end": 421,
     "id": "P2-15-B",
     "sha256": "ac6f48360a3c601fd185d79f1867d6e12ca7e899e6165f15909feb5e400ff13c",
     "mandatory_if_applicable": true,
@@ -2094,57 +2122,57 @@
     "source_chunks": [
       {
         "id": "P2-15-B-C001",
-        "start": 410,
-        "end": 410,
+        "start": 411,
+        "end": 411,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-15-B-C002",
-        "start": 411,
-        "end": 411,
+        "start": 412,
+        "end": 412,
         "sha256": "87f7b37f3cc79709ffe480fa8fdbe35f6d025aba00e39523dd71832f64bfcc73",
         "test_type_mentions": []
       },
       {
         "id": "P2-15-B-C003",
-        "start": 412,
-        "end": 412,
+        "start": 413,
+        "end": 413,
         "sha256": "2bc5e145c38c0cd72372dc60bf8a1a7e86d2d61125357760250c8bdd605691b2",
         "test_type_mentions": []
       },
       {
         "id": "P2-15-B-C004",
-        "start": 413,
-        "end": 413,
+        "start": 414,
+        "end": 414,
         "sha256": "1dfe1ae7f9a3872b4defc37e6afaec3a5d050b3a57c13ea28985bc581b7b99a6",
         "test_type_mentions": []
       },
       {
         "id": "P2-15-B-C005",
-        "start": 414,
-        "end": 414,
+        "start": 415,
+        "end": 415,
         "sha256": "b6973d5c94b70033e117a35619bc5134df522f942d8bda09c7d74f73b152fdab",
         "test_type_mentions": []
       },
       {
         "id": "P2-15-B-C006",
-        "start": 415,
-        "end": 415,
+        "start": 416,
+        "end": 416,
         "sha256": "2fdb8808181c8eca4f2a78477c60c76576b8a458c0ab6b5f48a6598a9989a16c",
         "test_type_mentions": []
       },
       {
         "id": "P2-15-B-C007",
-        "start": 417,
-        "end": 417,
+        "start": 418,
+        "end": 418,
         "sha256": "0b1fb4825e0816976e158e1193ff428aa32960855371adc430e0e01ac0b728c0",
         "test_type_mentions": []
       },
       {
         "id": "P2-15-B-C008",
-        "start": 419,
-        "end": 419,
+        "start": 420,
+        "end": 420,
         "sha256": "9e53f1f9b9eb55ccb93c7ba1b789af24d8c32c33fb2cdec02c890d9c4a1b8a20",
         "test_type_mentions": []
       }
@@ -2153,8 +2181,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 16 - Email, notifications, and communication systems",
-    "start": 421,
-    "end": 433,
+    "start": 422,
+    "end": 434,
     "id": "P2-16-B",
     "sha256": "5265d74c5d81d07eafa2b5f474c3aec57f31001df5373011f2e5939ca6c3e89b",
     "mandatory_if_applicable": true,
@@ -2162,57 +2190,57 @@
     "source_chunks": [
       {
         "id": "P2-16-B-C001",
-        "start": 423,
-        "end": 423,
+        "start": 424,
+        "end": 424,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-16-B-C002",
-        "start": 424,
-        "end": 424,
+        "start": 425,
+        "end": 425,
         "sha256": "37257798dec495b656d498bcc9376da3ff2f3fbf193daf831f880636c8664257",
         "test_type_mentions": []
       },
       {
         "id": "P2-16-B-C003",
-        "start": 425,
-        "end": 425,
+        "start": 426,
+        "end": 426,
         "sha256": "efa0ef2e5616d75c59efefd955dbad3b2973590697447fee047bf557d2b794bb",
         "test_type_mentions": []
       },
       {
         "id": "P2-16-B-C004",
-        "start": 426,
-        "end": 426,
+        "start": 427,
+        "end": 427,
         "sha256": "40d708786db7aa2f7259ce9315855d601f185df95341f6932bf97d6233bb78b7",
         "test_type_mentions": []
       },
       {
         "id": "P2-16-B-C005",
-        "start": 427,
-        "end": 427,
+        "start": 428,
+        "end": 428,
         "sha256": "6ee74b1afd98f2dfc334fafac0a995b9de12fe033ee9394109b04bd2bec7e290",
         "test_type_mentions": []
       },
       {
         "id": "P2-16-B-C006",
-        "start": 428,
-        "end": 428,
+        "start": 429,
+        "end": 429,
         "sha256": "b655fa2fe7b65a340d08afb0424825e9d244714d14883a1f45a6fb403367106d",
         "test_type_mentions": []
       },
       {
         "id": "P2-16-B-C007",
-        "start": 430,
-        "end": 430,
+        "start": 431,
+        "end": 431,
         "sha256": "5a4748b3cebc5b2558bcae53adc23ca7089318a7fa772fe1c758691bf0a0a467",
         "test_type_mentions": []
       },
       {
         "id": "P2-16-B-C008",
-        "start": 432,
-        "end": 432,
+        "start": 433,
+        "end": 433,
         "sha256": "4c0d30b7c697d62c83df5523973acca7b6babc92e08ad01b8a4d58f1a5877d1d",
         "test_type_mentions": []
       }
@@ -2221,8 +2249,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 17 - Performance and resource optimization",
-    "start": 434,
-    "end": 446,
+    "start": 435,
+    "end": 447,
     "id": "P2-17-B",
     "sha256": "7f8bc3b79f67fbdf76deb68b94c79d3dce4287529abc2ecb0f0b9ebbec1cdf40",
     "mandatory_if_applicable": true,
@@ -2230,57 +2258,57 @@
     "source_chunks": [
       {
         "id": "P2-17-B-C001",
-        "start": 436,
-        "end": 436,
+        "start": 437,
+        "end": 437,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-17-B-C002",
-        "start": 437,
-        "end": 437,
+        "start": 438,
+        "end": 438,
         "sha256": "a8c743f8d9954c5dc56adbb8c092e9f9145d18452f4496e223d459dab61726bd",
         "test_type_mentions": []
       },
       {
         "id": "P2-17-B-C003",
-        "start": 438,
-        "end": 438,
+        "start": 439,
+        "end": 439,
         "sha256": "e83ce8d739a0790674abdb8f96156be6cc37199053c7667233360b5f5ebb9140",
         "test_type_mentions": []
       },
       {
         "id": "P2-17-B-C004",
-        "start": 439,
-        "end": 439,
+        "start": 440,
+        "end": 440,
         "sha256": "c5321b0941f393718b59fe7d89325ebab1b5096b41419f7e5c27e1ce79b3c3c1",
         "test_type_mentions": []
       },
       {
         "id": "P2-17-B-C005",
-        "start": 440,
-        "end": 440,
+        "start": 441,
+        "end": 441,
         "sha256": "cb6d263d4ab5b76eea573bee2c3e52e6d50dd6b6648a8afc76384e5fe4dd3922",
         "test_type_mentions": []
       },
       {
         "id": "P2-17-B-C006",
-        "start": 441,
-        "end": 441,
+        "start": 442,
+        "end": 442,
         "sha256": "a0b19a2c925ffa0bbf854cfeac3eb93e7708c0665b305bb4ab2480a8dbdb41f1",
         "test_type_mentions": []
       },
       {
         "id": "P2-17-B-C007",
-        "start": 443,
-        "end": 443,
+        "start": 444,
+        "end": 444,
         "sha256": "fd15de87a94e5432fce5fe0267d1f4cac41e77480964015dc9f034db9e48178c",
         "test_type_mentions": []
       },
       {
         "id": "P2-17-B-C008",
-        "start": 445,
-        "end": 445,
+        "start": 446,
+        "end": 446,
         "sha256": "6e645a8e94ffea3b6a93dbf3cc4adab91901c899e29c05ee0402c9422082c49f",
         "test_type_mentions": []
       }
@@ -2289,8 +2317,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 18 - Reliability, monitoring, logging, and observability",
-    "start": 447,
-    "end": 459,
+    "start": 448,
+    "end": 460,
     "id": "P2-18-B",
     "sha256": "98a6d676cae8a5acc1066e9923fbc407fd2be3541d375ccca789ee0be94b5860",
     "mandatory_if_applicable": true,
@@ -2298,57 +2326,57 @@
     "source_chunks": [
       {
         "id": "P2-18-B-C001",
-        "start": 449,
-        "end": 449,
+        "start": 450,
+        "end": 450,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-18-B-C002",
-        "start": 450,
-        "end": 450,
+        "start": 451,
+        "end": 451,
         "sha256": "2d615d579cf9497934da176a3f925dd1a962928d0730ee03d87c42841ae5af06",
         "test_type_mentions": []
       },
       {
         "id": "P2-18-B-C003",
-        "start": 451,
-        "end": 451,
+        "start": 452,
+        "end": 452,
         "sha256": "f40da018b8c28ab1f1a7f14083a1404c612715f724b7ea149d11b91545cfd645",
         "test_type_mentions": []
       },
       {
         "id": "P2-18-B-C004",
-        "start": 452,
-        "end": 452,
+        "start": 453,
+        "end": 453,
         "sha256": "f48813c9800046393bcda5f87c5156c0cd9485117878c1e699059dcddbb6f77a",
         "test_type_mentions": []
       },
       {
         "id": "P2-18-B-C005",
-        "start": 453,
-        "end": 453,
+        "start": 454,
+        "end": 454,
         "sha256": "37723e3230d49db95baccd9828ee9f85baf9df26c893bbf2c82577237ad18ff4",
         "test_type_mentions": []
       },
       {
         "id": "P2-18-B-C006",
-        "start": 454,
-        "end": 454,
+        "start": 455,
+        "end": 455,
         "sha256": "e7dab33d38a1f753683003301630ebe20913817deec4e89b0f48087846abefee",
         "test_type_mentions": []
       },
       {
         "id": "P2-18-B-C007",
-        "start": 456,
-        "end": 456,
+        "start": 457,
+        "end": 457,
         "sha256": "298129d14abe849f1587d3ed6e2c595bd540b9f6f580edc7a27fa04328f330c5",
         "test_type_mentions": []
       },
       {
         "id": "P2-18-B-C008",
-        "start": 458,
-        "end": 458,
+        "start": 459,
+        "end": 459,
         "sha256": "40cd46155b39c0935a93beb73a131f01505679292c9eb0b1ad6746bc4886a396",
         "test_type_mentions": []
       }
@@ -2357,8 +2385,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 19 - Background jobs, scheduled tasks, and automation",
-    "start": 460,
-    "end": 472,
+    "start": 461,
+    "end": 473,
     "id": "P2-19-B",
     "sha256": "6aed8aa1c7f07bc8211daa164671f9654ebec9fa6d128fef2755caf695a1afe3",
     "mandatory_if_applicable": true,
@@ -2366,57 +2394,57 @@
     "source_chunks": [
       {
         "id": "P2-19-B-C001",
-        "start": 462,
-        "end": 462,
+        "start": 463,
+        "end": 463,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-19-B-C002",
-        "start": 463,
-        "end": 463,
+        "start": 464,
+        "end": 464,
         "sha256": "f90908d0a70fa7601126e4b7d98c878e8a116bcf8d0e08d2fe108614dbf507a6",
         "test_type_mentions": []
       },
       {
         "id": "P2-19-B-C003",
-        "start": 464,
-        "end": 464,
+        "start": 465,
+        "end": 465,
         "sha256": "4d1acc6be7a59e9cb4f97b3621d7c03585f1569418b8232dbeb7af367fab8046",
         "test_type_mentions": []
       },
       {
         "id": "P2-19-B-C004",
-        "start": 465,
-        "end": 465,
+        "start": 466,
+        "end": 466,
         "sha256": "6b0f3adbf4647340795149ce22f335ec484b78cc6715e9272bb51c6909514b5c",
         "test_type_mentions": []
       },
       {
         "id": "P2-19-B-C005",
-        "start": 466,
-        "end": 466,
+        "start": 467,
+        "end": 467,
         "sha256": "19ee3371b81008afe51cd04ab89cf0cd95d1d60f1e674505e591a27843dbf679",
         "test_type_mentions": []
       },
       {
         "id": "P2-19-B-C006",
-        "start": 467,
-        "end": 467,
+        "start": 468,
+        "end": 468,
         "sha256": "122118b4af9610f3776f5f6510cdb5ce6920d33951a7e78e248e86ce880d4dc7",
         "test_type_mentions": []
       },
       {
         "id": "P2-19-B-C007",
-        "start": 469,
-        "end": 469,
+        "start": 470,
+        "end": 470,
         "sha256": "ea8286ed837fbafb43062c2a522356a8f6bf5f2c59fa3719d4d84b40cbc372ec",
         "test_type_mentions": []
       },
       {
         "id": "P2-19-B-C008",
-        "start": 471,
-        "end": 471,
+        "start": 472,
+        "end": 472,
         "sha256": "618016c085fbcf49e7d9b78400fa790bc011a0cb8e595e89fdb627ae4f03248b",
         "test_type_mentions": []
       }
@@ -2425,8 +2453,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 20 - Deployment, CI/CD, and environment management",
-    "start": 473,
-    "end": 486,
+    "start": 474,
+    "end": 487,
     "id": "P2-20-B",
     "sha256": "487caa8a315b05cb1af394a77341a3075270a021d81b2e22eedaa79f02619fe6",
     "mandatory_if_applicable": true,
@@ -2434,64 +2462,64 @@
     "source_chunks": [
       {
         "id": "P2-20-B-C001",
-        "start": 475,
-        "end": 475,
+        "start": 476,
+        "end": 476,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-B-C002",
-        "start": 476,
-        "end": 476,
+        "start": 477,
+        "end": 477,
         "sha256": "dd4626c1dd3d19342fda94962cb9d7cfc36b8dc44365ff83a61c7ea9584766e1",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-B-C003",
-        "start": 477,
-        "end": 477,
+        "start": 478,
+        "end": 478,
         "sha256": "7f8311b9d0cd0da4df509090040ad343ae4231ad4738758947ff57cbb2e3fb0d",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-B-C004",
-        "start": 478,
-        "end": 478,
+        "start": 479,
+        "end": 479,
         "sha256": "fd72e7356201eb7bfef50d66e7e03dd8b0ba05d1b7295509b4239e6dbe24e3cc",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-B-C005",
-        "start": 479,
-        "end": 479,
+        "start": 480,
+        "end": 480,
         "sha256": "86147e82bc105ec25da07f9e6308786855fd9c9001e5c876fdc7bb0ad95eb58c",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-B-C006",
-        "start": 480,
-        "end": 480,
+        "start": 481,
+        "end": 481,
         "sha256": "9e778ea380196ecd1a77f850b6248da2350e1daf5c524707cff3e1c9d58d0bc3",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-B-C007",
-        "start": 481,
-        "end": 481,
+        "start": 482,
+        "end": 482,
         "sha256": "0e5fce11c1639b1fa8ad93c1e046e938226acdfd396c8c4c34ef6b30454fdd35",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-B-C008",
-        "start": 483,
-        "end": 483,
+        "start": 484,
+        "end": 484,
         "sha256": "0118e372cedabff975a5376bf0b8d82f2b51e9d0edf3090b0116edfed02d9873",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-B-C009",
-        "start": 485,
-        "end": 485,
+        "start": 486,
+        "end": 486,
         "sha256": "33e80d698fccd2dcaa51885a913bf21f4637201b2ae21ff488470ced66768a8d",
         "test_type_mentions": []
       }
@@ -2500,8 +2528,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 21 - Domain, DNS, SSL, and public availability",
-    "start": 487,
-    "end": 498,
+    "start": 488,
+    "end": 499,
     "id": "P2-21-B",
     "sha256": "9e7fecd2f6de7eee95374abcc5b3638a8d1638c31d122929ece6a121aabeccc2",
     "mandatory_if_applicable": true,
@@ -2509,50 +2537,50 @@
     "source_chunks": [
       {
         "id": "P2-21-B-C001",
-        "start": 489,
-        "end": 489,
+        "start": 490,
+        "end": 490,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-21-B-C002",
-        "start": 490,
-        "end": 490,
+        "start": 491,
+        "end": 491,
         "sha256": "a68a34ab956df9ad770982961823a1dda63d90ddbfea45ea8ad085b18cb668f4",
         "test_type_mentions": []
       },
       {
         "id": "P2-21-B-C003",
-        "start": 491,
-        "end": 491,
+        "start": 492,
+        "end": 492,
         "sha256": "3deb6decf27114f85984db2d4acb39220fac1071a6232d16865a24ddeb1b3668",
         "test_type_mentions": []
       },
       {
         "id": "P2-21-B-C004",
-        "start": 492,
-        "end": 492,
+        "start": 493,
+        "end": 493,
         "sha256": "a9cc41940b1d2d358ac10b2ce1009a12c6aa10eea777595eaf446dd9fb91a804",
         "test_type_mentions": []
       },
       {
         "id": "P2-21-B-C005",
-        "start": 493,
-        "end": 493,
+        "start": 494,
+        "end": 494,
         "sha256": "6d38a32bafaa99562f4c121cb7be383104b4a32fe5f53ab9a1669d625a74eb69",
         "test_type_mentions": []
       },
       {
         "id": "P2-21-B-C006",
-        "start": 495,
-        "end": 495,
+        "start": 496,
+        "end": 496,
         "sha256": "f68d60ad1b3921250f64b1bdb984833344569ccc16768f64ace1ead6fc1e0662",
         "test_type_mentions": []
       },
       {
         "id": "P2-21-B-C007",
-        "start": 497,
-        "end": 497,
+        "start": 498,
+        "end": 498,
         "sha256": "7d4bfb57bc869cb641644cc17226c4ecab427f8c1db4552340d86ccaf4782bf9",
         "test_type_mentions": []
       }
@@ -2561,59 +2589,66 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 22 - SEO, discoverability, and public presentation",
-    "start": 499,
-    "end": 510,
+    "start": 500,
+    "end": 512,
     "id": "P2-22-B",
-    "sha256": "0bb41890c7afca875488585531e21fbc6baab0298ce4df8434d9f2531c4368d2",
+    "sha256": "baff7fdd7ecb2d293f324dada8eafa4d0309bd269bfd9c3c5b2f7bc73ee15df6",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
       {
         "id": "P2-22-B-C001",
-        "start": 501,
-        "end": 501,
+        "start": 502,
+        "end": 502,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-22-B-C002",
-        "start": 502,
-        "end": 502,
+        "start": 503,
+        "end": 503,
         "sha256": "a9424e304d604418f25a0bd532d831efb61383c0f306c36850d2109c57c93129",
         "test_type_mentions": []
       },
       {
         "id": "P2-22-B-C003",
-        "start": 503,
-        "end": 503,
-        "sha256": "895fd1ec9011c885473394f64050c197c8ee81d2f368094c264b525e602d3a85",
+        "start": 504,
+        "end": 504,
+        "sha256": "0419ed9ab55a2332d5742683a0c9bbdeb85115a602bfd85897b3c7fd0b7a5a5e",
         "test_type_mentions": []
       },
       {
         "id": "P2-22-B-C004",
-        "start": 504,
-        "end": 504,
-        "sha256": "897354a9b23f83a0d85081f3f978e400f5cabe40e48ac678ada907729c756c09",
+        "start": 505,
+        "end": 505,
+        "sha256": "895fd1ec9011c885473394f64050c197c8ee81d2f368094c264b525e602d3a85",
         "test_type_mentions": []
       },
       {
         "id": "P2-22-B-C005",
-        "start": 505,
-        "end": 505,
-        "sha256": "9301f61a5facd99785dfc235ffa698cf6e96ade15c3f27bc4f09bca514b64472",
+        "start": 506,
+        "end": 506,
+        "sha256": "897354a9b23f83a0d85081f3f978e400f5cabe40e48ac678ada907729c756c09",
         "test_type_mentions": []
       },
       {
         "id": "P2-22-B-C006",
         "start": 507,
         "end": 507,
-        "sha256": "2bbe93fcd07b39a441e031ef2633fb3d8f0764cbd83a5d5ed507fa2373b044b5",
+        "sha256": "9301f61a5facd99785dfc235ffa698cf6e96ade15c3f27bc4f09bca514b64472",
         "test_type_mentions": []
       },
       {
         "id": "P2-22-B-C007",
         "start": 509,
         "end": 509,
+        "sha256": "2bbe93fcd07b39a441e031ef2633fb3d8f0764cbd83a5d5ed507fa2373b044b5",
+        "test_type_mentions": []
+      },
+      {
+        "id": "P2-22-B-C008",
+        "start": 511,
+        "end": 511,
         "sha256": "a87d76daf5ba3293b2f2d780700e54cbd7cb22ed02bf606f44fc83af4527d76e",
         "test_type_mentions": []
       }
@@ -2622,8 +2657,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 23 - Privacy, legal, compliance, and commercial readiness",
-    "start": 511,
-    "end": 523,
+    "start": 513,
+    "end": 525,
     "id": "P2-23-B",
     "sha256": "40e6540bd707d2b2cc3dd83c92fb6a5b16a0f77ff4081ba3f391eb0d05d7ec26",
     "mandatory_if_applicable": true,
@@ -2631,57 +2666,57 @@
     "source_chunks": [
       {
         "id": "P2-23-B-C001",
-        "start": 513,
-        "end": 513,
+        "start": 515,
+        "end": 515,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-23-B-C002",
-        "start": 514,
-        "end": 514,
+        "start": 516,
+        "end": 516,
         "sha256": "e9d1c89062cd73b9bb1b756a18e050126dc4581e36959effa5f9aa96351ea0f6",
         "test_type_mentions": []
       },
       {
         "id": "P2-23-B-C003",
-        "start": 515,
-        "end": 515,
+        "start": 517,
+        "end": 517,
         "sha256": "94ae3ac7b8b11118fdcdb600ad48d655d52a01c93abc1d69448345cfb6dd10e3",
         "test_type_mentions": []
       },
       {
         "id": "P2-23-B-C004",
-        "start": 516,
-        "end": 516,
+        "start": 518,
+        "end": 518,
         "sha256": "7ff680930522d46fe4014e27480e4ed929ffff1d37531cfff2d3e97a1f771fa9",
         "test_type_mentions": []
       },
       {
         "id": "P2-23-B-C005",
-        "start": 517,
-        "end": 517,
+        "start": 519,
+        "end": 519,
         "sha256": "e29e92501f0bc9bd8d89f26881625e116f54979deab73448865cce9923274093",
         "test_type_mentions": []
       },
       {
         "id": "P2-23-B-C006",
-        "start": 518,
-        "end": 518,
+        "start": 520,
+        "end": 520,
         "sha256": "1cd7cf3142fa40bbe81e44b782b234491cbf8b2a038da46fe3b90e17c8c96ab8",
         "test_type_mentions": []
       },
       {
         "id": "P2-23-B-C007",
-        "start": 520,
-        "end": 520,
+        "start": 522,
+        "end": 522,
         "sha256": "0f9a544a9d4f63e6b723d1fa6d28af1f0fe073f0de17c0544ed4c6ac1d74f6e0",
         "test_type_mentions": []
       },
       {
         "id": "P2-23-B-C008",
-        "start": 522,
-        "end": 522,
+        "start": 524,
+        "end": 524,
         "sha256": "1ae6fb83ba4df11ce8ab62428b8cd076c4e57859dfecd5ff19fb01771da0888d",
         "test_type_mentions": []
       }
@@ -2690,8 +2725,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 24 - Payment, billing, subscription, and financial workflows",
-    "start": 524,
-    "end": 537,
+    "start": 526,
+    "end": 539,
     "id": "P2-24-B",
     "sha256": "5c429921e7bd52f2a6ac8376ae72a1780d65e266266bfd5dff4607349a5bafd8",
     "mandatory_if_applicable": true,
@@ -2699,64 +2734,64 @@
     "source_chunks": [
       {
         "id": "P2-24-B-C001",
-        "start": 526,
-        "end": 526,
+        "start": 528,
+        "end": 528,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-B-C002",
-        "start": 527,
-        "end": 527,
+        "start": 529,
+        "end": 529,
         "sha256": "114cc8f9618f03ac4c65b3673bf5ec3d8e7ff98fa364dbd20318e2a9d283d5b4",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-B-C003",
-        "start": 528,
-        "end": 528,
+        "start": 530,
+        "end": 530,
         "sha256": "b98eba35653283e8f4dc14a92ba52b94ee7f6e0cd7abc2e885fb63de9eda3866",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-B-C004",
-        "start": 529,
-        "end": 529,
+        "start": 531,
+        "end": 531,
         "sha256": "d7a24becf2fa93d7d97d1dcdaef21690258f88eb08a9e73866868ff95dd6cec6",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-B-C005",
-        "start": 530,
-        "end": 530,
+        "start": 532,
+        "end": 532,
         "sha256": "954609ebc21a30937fc5c92cd71bd73fab7173bbc21453b7038082023ded87fb",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-B-C006",
-        "start": 531,
-        "end": 531,
+        "start": 533,
+        "end": 533,
         "sha256": "2f0aa346d957467511b3d92480231e7d900af4b1c0db3d899572d320b06bbf99",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-B-C007",
-        "start": 532,
-        "end": 532,
+        "start": 534,
+        "end": 534,
         "sha256": "fa20f3a0007198f8d3be1080326d644cb2e83fb4cef895fac8f2606df376e839",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-B-C008",
-        "start": 534,
-        "end": 534,
+        "start": 536,
+        "end": 536,
         "sha256": "1825fefe7a2931e9abe1664ca86084352251be33fea95d33f6585443661bf22a",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-B-C009",
-        "start": 536,
-        "end": 536,
+        "start": 538,
+        "end": 538,
         "sha256": "cd2f2bd357850a841761b560d85cab00775f0eafd74a64e26e7458bb8e08f0ef",
         "test_type_mentions": []
       }
@@ -2765,8 +2800,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 25 - AI features and intelligent automation",
-    "start": 538,
-    "end": 550,
+    "start": 540,
+    "end": 552,
     "id": "P2-25-B",
     "sha256": "10c756fe5186c3081e82a13caabea4c241125eac31b2b456a687f117bac26d90",
     "mandatory_if_applicable": true,
@@ -2774,57 +2809,57 @@
     "source_chunks": [
       {
         "id": "P2-25-B-C001",
-        "start": 540,
-        "end": 540,
+        "start": 542,
+        "end": 542,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-25-B-C002",
-        "start": 541,
-        "end": 541,
+        "start": 543,
+        "end": 543,
         "sha256": "2e21735247e96484e2473cd16b2eca0670c46ba139402105f4c229a7e76d8b3b",
         "test_type_mentions": []
       },
       {
         "id": "P2-25-B-C003",
-        "start": 542,
-        "end": 542,
+        "start": 544,
+        "end": 544,
         "sha256": "0aa88184b938abc6f007ecb7ee28f9965defe778132c9d599646d539f5793afa",
         "test_type_mentions": []
       },
       {
         "id": "P2-25-B-C004",
-        "start": 543,
-        "end": 543,
+        "start": 545,
+        "end": 545,
         "sha256": "f44de850717462811dace4c19ef55af5587c423e931da3a2a5bf210b1646f41b",
         "test_type_mentions": []
       },
       {
         "id": "P2-25-B-C005",
-        "start": 544,
-        "end": 544,
+        "start": 546,
+        "end": 546,
         "sha256": "d187d298a00503bc8294adc410f568fb7114f599a94289b32c02ba2a26df8eb7",
         "test_type_mentions": []
       },
       {
         "id": "P2-25-B-C006",
-        "start": 545,
-        "end": 545,
+        "start": 547,
+        "end": 547,
         "sha256": "d471e774afea7f490c9e1ba248333aaccb2d07bf487b0d151fb199b42c6f0e93",
         "test_type_mentions": []
       },
       {
         "id": "P2-25-B-C007",
-        "start": 547,
-        "end": 547,
+        "start": 549,
+        "end": 549,
         "sha256": "debed56ef63a5997efedccfb7269311c415269d48d030c815ebd376991d6ab17",
         "test_type_mentions": []
       },
       {
         "id": "P2-25-B-C008",
-        "start": 549,
-        "end": 549,
+        "start": 551,
+        "end": 551,
         "sha256": "074fcb38b3126253b5b6550ec70e9617907f1c640df25492cce1861f5fe7485e",
         "test_type_mentions": []
       }
@@ -2833,8 +2868,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 26 - Testing and quality assurance",
-    "start": 551,
-    "end": 565,
+    "start": 553,
+    "end": 567,
     "id": "P2-26-B",
     "sha256": "45f8156828fadcef4db4519563f22a515cdb80c453c422926f146933956a6aaf",
     "mandatory_if_applicable": true,
@@ -2842,71 +2877,71 @@
     "source_chunks": [
       {
         "id": "P2-26-B-C001",
-        "start": 553,
-        "end": 553,
+        "start": 555,
+        "end": 555,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-B-C002",
-        "start": 554,
-        "end": 554,
+        "start": 556,
+        "end": 556,
         "sha256": "1b727a18c1d642c9c68e00754b458622b2ad7e9bfaad360852e02d5977d82e4c",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-B-C003",
-        "start": 555,
-        "end": 555,
+        "start": 557,
+        "end": 557,
         "sha256": "586e1f61364778907feaa77bcc87102cc6b423fb6053f80ffe1c01500cdef9e4",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-B-C004",
-        "start": 556,
-        "end": 556,
+        "start": 558,
+        "end": 558,
         "sha256": "400bb83260d02ef0e57a85b30d2f5e49c6a220eb9ae57f800bade90549d04109",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-B-C005",
-        "start": 557,
-        "end": 557,
+        "start": 559,
+        "end": 559,
         "sha256": "a41ff9bf5e68b2e515417f275236b8d7c1a1436406e83e2b36eb2c7077b4dae3",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-B-C006",
-        "start": 558,
-        "end": 558,
+        "start": 560,
+        "end": 560,
         "sha256": "1e5e2726f987c764ee0dcf1fb81fbe17327255254fe8f1f3f9745d0bbb5c5ff5",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-B-C007",
-        "start": 559,
-        "end": 559,
+        "start": 561,
+        "end": 561,
         "sha256": "6a19c02510cc2e0bb560b1d85ac8a07825abc94a9c9b8fccb562f2382b7c4f50",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-B-C008",
-        "start": 560,
-        "end": 560,
+        "start": 562,
+        "end": 562,
         "sha256": "b90b850b231f4a2e31547e452c0d359e80a2e79f72581bba6f85717ad71140e9",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-B-C009",
-        "start": 562,
-        "end": 562,
+        "start": 564,
+        "end": 564,
         "sha256": "28fa81d445ac9e0b17e3aa45e32df94511f8b6021a45739c0994adda4faad9d5",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-B-C010",
-        "start": 564,
-        "end": 564,
+        "start": 566,
+        "end": 566,
         "sha256": "021acd39487269d81c69aaa9a02fa1d71a1353c15ace6204c0f48a92907c5224",
         "test_type_mentions": []
       }
@@ -2915,8 +2950,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 27 - Documentation and long-term maintainability",
-    "start": 566,
-    "end": 577,
+    "start": 568,
+    "end": 579,
     "id": "P2-27-B",
     "sha256": "73343a2b6888950ed598b354fe466b059325418282526a6c9948f7fabf5d0ab8",
     "mandatory_if_applicable": true,
@@ -2924,50 +2959,50 @@
     "source_chunks": [
       {
         "id": "P2-27-B-C001",
-        "start": 568,
-        "end": 568,
+        "start": 570,
+        "end": 570,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-27-B-C002",
-        "start": 569,
-        "end": 569,
+        "start": 571,
+        "end": 571,
         "sha256": "e3e1ae42a94ae81a27a914aa8fc0c30219d4834f70d696fcd8074099b3d9113b",
         "test_type_mentions": []
       },
       {
         "id": "P2-27-B-C003",
-        "start": 570,
-        "end": 570,
+        "start": 572,
+        "end": 572,
         "sha256": "4a4040da1f00a51a884d2fb9597877561e36fe382e7883a3144fd10b3210a330",
         "test_type_mentions": []
       },
       {
         "id": "P2-27-B-C004",
-        "start": 571,
-        "end": 571,
+        "start": 573,
+        "end": 573,
         "sha256": "60f58e18eb32507f39a327ca6a67d1bc38a692a7a6460b21a54b47fff497b8d8",
         "test_type_mentions": []
       },
       {
         "id": "P2-27-B-C005",
-        "start": 572,
-        "end": 572,
+        "start": 574,
+        "end": 574,
         "sha256": "96c74fce5e70de34f58d26ccb9ce49fe5b46f689f08838b33f92e7c226f392ad",
         "test_type_mentions": []
       },
       {
         "id": "P2-27-B-C006",
-        "start": 574,
-        "end": 574,
+        "start": 576,
+        "end": 576,
         "sha256": "0cbccdd25da6d4c55afecd7ed64c7412594ac5ad9c4e4c6bec4ecc8b3dc23141",
         "test_type_mentions": []
       },
       {
         "id": "P2-27-B-C007",
-        "start": 576,
-        "end": 576,
+        "start": 578,
+        "end": 578,
         "sha256": "256425e8e47df3aeed63858e12a1236085982d574753b2f41f2da601d3ab193b",
         "test_type_mentions": []
       }
@@ -2976,8 +3011,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 28 - Cost, efficiency, and resource waste",
-    "start": 578,
-    "end": 589,
+    "start": 580,
+    "end": 591,
     "id": "P2-28-B",
     "sha256": "32dac668762245322deb6a7cb1949cc1f73d05a4daf748e285a6184ad252572c",
     "mandatory_if_applicable": true,
@@ -2985,50 +3020,50 @@
     "source_chunks": [
       {
         "id": "P2-28-B-C001",
-        "start": 580,
-        "end": 580,
+        "start": 582,
+        "end": 582,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-28-B-C002",
-        "start": 581,
-        "end": 581,
+        "start": 583,
+        "end": 583,
         "sha256": "5bee47ec9db63b35cfeb56cc2e84dcfaf9f6b7596ba04f0708ab22db3b7bcbc5",
         "test_type_mentions": []
       },
       {
         "id": "P2-28-B-C003",
-        "start": 582,
-        "end": 582,
+        "start": 584,
+        "end": 584,
         "sha256": "a018fe751611d2fbb8ce2b14bc0c671ecc31e7c85c89c396ef70e1b85dc54936",
         "test_type_mentions": []
       },
       {
         "id": "P2-28-B-C004",
-        "start": 583,
-        "end": 583,
+        "start": 585,
+        "end": 585,
         "sha256": "6c5579bccd27efecb76f3cfb82e8997e16891aa4f2eb870ed3983844826f80ac",
         "test_type_mentions": []
       },
       {
         "id": "P2-28-B-C005",
-        "start": 584,
-        "end": 584,
+        "start": 586,
+        "end": 586,
         "sha256": "8c11d2b76cfe37f13c527a003004b57078d9f9683342970bcb69611472cbe926",
         "test_type_mentions": []
       },
       {
         "id": "P2-28-B-C006",
-        "start": 586,
-        "end": 586,
+        "start": 588,
+        "end": 588,
         "sha256": "09e10b3e04c27c33384c1c503d922270659a1def9171b86396eaa95eb4bf5c51",
         "test_type_mentions": []
       },
       {
         "id": "P2-28-B-C007",
-        "start": 588,
-        "end": 588,
+        "start": 590,
+        "end": 590,
         "sha256": "e843ab8d4486b579937c42b8c50bcae9d7bc8417fdf4cc5d64da602d004dfbd0",
         "test_type_mentions": []
       }
@@ -3037,8 +3072,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 29 - Product completeness and missing features",
-    "start": 590,
-    "end": 602,
+    "start": 592,
+    "end": 604,
     "id": "P2-29-B",
     "sha256": "90fc067f86803200ce36922e4739ee3eba8135d9f76def028f049bcfad999986",
     "mandatory_if_applicable": true,
@@ -3046,57 +3081,57 @@
     "source_chunks": [
       {
         "id": "P2-29-B-C001",
-        "start": 592,
-        "end": 592,
+        "start": 594,
+        "end": 594,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-29-B-C002",
-        "start": 593,
-        "end": 593,
+        "start": 595,
+        "end": 595,
         "sha256": "8d380743c9a874e673b7ffaae90e43082f5b5b5af7e1de29a126a249ac054c99",
         "test_type_mentions": []
       },
       {
         "id": "P2-29-B-C003",
-        "start": 594,
-        "end": 594,
+        "start": 596,
+        "end": 596,
         "sha256": "dfb82b0b1f5d8769b2670109a8ada4975662c1a9cc0df8715474c1a352f778c8",
         "test_type_mentions": []
       },
       {
         "id": "P2-29-B-C004",
-        "start": 595,
-        "end": 595,
+        "start": 597,
+        "end": 597,
         "sha256": "06151fdc772c726314a8d276041e5b23f62774ef9b3ece7437d90d013445f725",
         "test_type_mentions": []
       },
       {
         "id": "P2-29-B-C005",
-        "start": 596,
-        "end": 596,
+        "start": 598,
+        "end": 598,
         "sha256": "a7d421cf4026d195ea836568a146464a9c31edd6839cae5417725727882e1dc5",
         "test_type_mentions": []
       },
       {
         "id": "P2-29-B-C006",
-        "start": 597,
-        "end": 597,
+        "start": 599,
+        "end": 599,
         "sha256": "a03fb4e2d78810962dd6e3ee2f0a71ff47cf87f2a0c696ebaf69a6d61c1f3c1d",
         "test_type_mentions": []
       },
       {
         "id": "P2-29-B-C007",
-        "start": 599,
-        "end": 599,
+        "start": 601,
+        "end": 601,
         "sha256": "346ee2d7f2b977f36020aef403e5c9170059f8c00f8bb224e7d2e29a78ebaa8e",
         "test_type_mentions": []
       },
       {
         "id": "P2-29-B-C008",
-        "start": 601,
-        "end": 601,
+        "start": 603,
+        "end": 603,
         "sha256": "d3ec9657d0ebe3abbd5a5b1e2b61656149dad9ffd9bcdfd4e60071d607a22031",
         "test_type_mentions": []
       }
@@ -3105,8 +3140,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 30 - Competitor and industry benchmarking",
-    "start": 603,
-    "end": 616,
+    "start": 605,
+    "end": 618,
     "id": "P2-30-B",
     "sha256": "0d7c76e5009ae9ea50c6ca3ff2c057055b059c2bd4f7dad80178c7ef15e8cdba",
     "mandatory_if_applicable": true,
@@ -3114,57 +3149,57 @@
     "source_chunks": [
       {
         "id": "P2-30-B-C001",
-        "start": 605,
-        "end": 605,
+        "start": 607,
+        "end": 607,
         "sha256": "7f5d845a71e7970b742829a8ce8f3e0f218920086679a4e3c3fc530be59228ed",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-B-C002",
-        "start": 607,
-        "end": 607,
+        "start": 609,
+        "end": 609,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-B-C003",
-        "start": 608,
-        "end": 608,
+        "start": 610,
+        "end": 610,
         "sha256": "9ff346c152c90b9490d67cb852d4197be355fbcf2f7f98d6c394e7d327f1229e",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-B-C004",
-        "start": 609,
-        "end": 609,
+        "start": 611,
+        "end": 611,
         "sha256": "7657de7fe7bbe6ec1c8e98da51733b4e556e7b4ca2552dc882eb591857aa6abc",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-B-C005",
-        "start": 610,
-        "end": 610,
+        "start": 612,
+        "end": 612,
         "sha256": "4e42959085af4c9d60324d0fefc1542276125600e66f890f53240538669e0812",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-B-C006",
-        "start": 611,
-        "end": 611,
+        "start": 613,
+        "end": 613,
         "sha256": "69eca3cb1a3c5d379d9f62fd40b64882d8531d4579254299a9d715ce2cb02403",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-B-C007",
-        "start": 613,
-        "end": 613,
+        "start": 615,
+        "end": 615,
         "sha256": "e327676d3df8fbf6be88fbf2c990f838c2691e10f5f86eee3940673589f24ce9",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-B-C008",
-        "start": 615,
-        "end": 615,
+        "start": 617,
+        "end": 617,
         "sha256": "543445e17680fcf082d8d73795d293bf1b3f95023946aa565bc16e09f0738072",
         "test_type_mentions": []
       }
@@ -3173,8 +3208,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 31 - Customer support and operational readiness",
-    "start": 617,
-    "end": 628,
+    "start": 619,
+    "end": 630,
     "id": "P2-31-B",
     "sha256": "c574f51ff67bb67e80b5e191a4311638f9400f2856049f055e64f35d00b4fa22",
     "mandatory_if_applicable": true,
@@ -3182,50 +3217,50 @@
     "source_chunks": [
       {
         "id": "P2-31-B-C001",
-        "start": 619,
-        "end": 619,
+        "start": 621,
+        "end": 621,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-31-B-C002",
-        "start": 620,
-        "end": 620,
+        "start": 622,
+        "end": 622,
         "sha256": "19a99678cfbd7e96cddc6630b4319f59f35760dfa807695699b3a481ffa01cc5",
         "test_type_mentions": []
       },
       {
         "id": "P2-31-B-C003",
-        "start": 621,
-        "end": 621,
+        "start": 623,
+        "end": 623,
         "sha256": "cc130c393ce571e6ad19719f62aee9458ffdd5854e3fc09c422b15374e2eadd2",
         "test_type_mentions": []
       },
       {
         "id": "P2-31-B-C004",
-        "start": 622,
-        "end": 622,
+        "start": 624,
+        "end": 624,
         "sha256": "5a7fe03d2a1f27d2f529f2aac9943c8100d8234d8b1976047a262b6a5604c905",
         "test_type_mentions": []
       },
       {
         "id": "P2-31-B-C005",
-        "start": 623,
-        "end": 623,
+        "start": 625,
+        "end": 625,
         "sha256": "4f1175efb9ad65df729166d9d00d4b08d87395f8eb168d7f5f6daeef9c5fec71",
         "test_type_mentions": []
       },
       {
         "id": "P2-31-B-C006",
-        "start": 625,
-        "end": 625,
+        "start": 627,
+        "end": 627,
         "sha256": "9779f92004bd7f6bfc0f8f2d4a2423e3e5d3ba6db3180db21a62ff5b3743c4a4",
         "test_type_mentions": []
       },
       {
         "id": "P2-31-B-C007",
-        "start": 627,
-        "end": 627,
+        "start": 629,
+        "end": 629,
         "sha256": "8d1c32d3cb170f2bb66b4f56e05bef7cb9379fc38bf33a6b23d2009ea922f00b",
         "test_type_mentions": []
       }
@@ -3234,8 +3269,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 32 - Final launch and public announcement readiness",
-    "start": 629,
-    "end": 640,
+    "start": 631,
+    "end": 642,
     "id": "P2-32-B",
     "sha256": "534b82c44c0b203e37af15594c8a3b750fbf9a76f8ac6a18cdd67e69d9ef3054",
     "mandatory_if_applicable": true,
@@ -3243,50 +3278,50 @@
     "source_chunks": [
       {
         "id": "P2-32-B-C001",
-        "start": 631,
-        "end": 631,
+        "start": 633,
+        "end": 633,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-32-B-C002",
-        "start": 632,
-        "end": 632,
+        "start": 634,
+        "end": 634,
         "sha256": "f650bb43ea9c2a368a7e31cf40f1a266f4c5904174a8420247876bd64c864863",
         "test_type_mentions": []
       },
       {
         "id": "P2-32-B-C003",
-        "start": 633,
-        "end": 633,
+        "start": 635,
+        "end": 635,
         "sha256": "5dc29ee7847004826e970783a29d52e5b297f2b484063b7eb29b6a20e96a97ed",
         "test_type_mentions": []
       },
       {
         "id": "P2-32-B-C004",
-        "start": 634,
-        "end": 634,
+        "start": 636,
+        "end": 636,
         "sha256": "b3823945c35d586844381b2745504bda6c7e3f00268fbeec822ed36f44cd71b7",
         "test_type_mentions": []
       },
       {
         "id": "P2-32-B-C005",
-        "start": 635,
-        "end": 635,
+        "start": 637,
+        "end": 637,
         "sha256": "256b66581265484a14275b29b6431e7f376b478a07578a236b44a4194a17b02e",
         "test_type_mentions": []
       },
       {
         "id": "P2-32-B-C006",
-        "start": 637,
-        "end": 637,
+        "start": 639,
+        "end": 639,
         "sha256": "23e70bfb6cc290ef93c59051f902148b3e6e7bbe5297e81b453abecf3a0d868d",
         "test_type_mentions": []
       },
       {
         "id": "P2-32-B-C007",
-        "start": 639,
-        "end": 639,
+        "start": 641,
+        "end": 641,
         "sha256": "d37c0ed373a8cf3a03b335b08e2d7043d2c26bc12722fc1032fc964db72e9ba9",
         "test_type_mentions": []
       }
@@ -3295,8 +3330,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 33 - Audit execution methodology",
-    "start": 641,
-    "end": 653,
+    "start": 643,
+    "end": 655,
     "id": "P2-33-B",
     "sha256": "d1edaecf7b7e5e1a71994ce4e16b6cd9f90afa7e2d203ce3668c915d360a9d15",
     "mandatory_if_applicable": true,
@@ -3304,57 +3339,57 @@
     "source_chunks": [
       {
         "id": "P2-33-B-C001",
-        "start": 643,
-        "end": 643,
+        "start": 645,
+        "end": 645,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-33-B-C002",
-        "start": 644,
-        "end": 644,
+        "start": 646,
+        "end": 646,
         "sha256": "0c0800edd2377c6b730ba0e97e6d3a6d3ee65924ae4b956061235dff90c61d88",
         "test_type_mentions": []
       },
       {
         "id": "P2-33-B-C003",
-        "start": 645,
-        "end": 645,
+        "start": 647,
+        "end": 647,
         "sha256": "966f50d3166f3c94f4649c7e6ac66b3a7cf33820f37bf9172fb9c3023ea5f3f5",
         "test_type_mentions": []
       },
       {
         "id": "P2-33-B-C004",
-        "start": 646,
-        "end": 646,
+        "start": 648,
+        "end": 648,
         "sha256": "556f1dea3bf45db8630738561865d6ba9f4e134beb31d4c045e74d167c19296b",
         "test_type_mentions": []
       },
       {
         "id": "P2-33-B-C005",
-        "start": 647,
-        "end": 647,
+        "start": 649,
+        "end": 649,
         "sha256": "85833e1335d3c58c9c7f718d5d5433a07d6d21b5498dfe2e178d5ded986a4183",
         "test_type_mentions": []
       },
       {
         "id": "P2-33-B-C006",
-        "start": 648,
-        "end": 648,
+        "start": 650,
+        "end": 650,
         "sha256": "af6173ae7756ee75767d9c3a7185adfafe5ed5fe9bf569efc366a55604174d5f",
         "test_type_mentions": []
       },
       {
         "id": "P2-33-B-C007",
-        "start": 650,
-        "end": 650,
+        "start": 652,
+        "end": 652,
         "sha256": "18c1cdea7b122b37c38c7fcc8d1f3ee30b7b314666caa91332b0e3e361eba8d0",
         "test_type_mentions": []
       },
       {
         "id": "P2-33-B-C008",
-        "start": 652,
-        "end": 652,
+        "start": 654,
+        "end": 654,
         "sha256": "a0cf8a114f5811a5383c7678f9c34743a641e2297b445bb707706ce72f7f05e7",
         "test_type_mentions": []
       }
@@ -3363,8 +3398,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 34 - Audit coverage and progress tracking",
-    "start": 654,
-    "end": 666,
+    "start": 656,
+    "end": 668,
     "id": "P2-34-B",
     "sha256": "78f50b3af0223b26a92509d01615e76036a158d3c1505e6de3d9abf7b69bfbb0",
     "mandatory_if_applicable": true,
@@ -3372,57 +3407,57 @@
     "source_chunks": [
       {
         "id": "P2-34-B-C001",
-        "start": 656,
-        "end": 656,
+        "start": 658,
+        "end": 658,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-34-B-C002",
-        "start": 657,
-        "end": 657,
+        "start": 659,
+        "end": 659,
         "sha256": "e3495421ceba273f00ff815ce61671244e80589fe5d785b5efe8b7bba0e8a07e",
         "test_type_mentions": []
       },
       {
         "id": "P2-34-B-C003",
-        "start": 658,
-        "end": 658,
+        "start": 660,
+        "end": 660,
         "sha256": "2340c8bd489d0f9d93916691a8e4178730a1ebdb7ce08e31c5f97931df0fe8bd",
         "test_type_mentions": []
       },
       {
         "id": "P2-34-B-C004",
-        "start": 659,
-        "end": 659,
+        "start": 661,
+        "end": 661,
         "sha256": "5eb0fea8bb2538878b890d2e860aea857cfca0515f4944e8e4e51d844d41e8a3",
         "test_type_mentions": []
       },
       {
         "id": "P2-34-B-C005",
-        "start": 660,
-        "end": 660,
+        "start": 662,
+        "end": 662,
         "sha256": "6ce33194af244f006e40c1604f94984e994f16d8a1a10514ca0a0dbe2a370980",
         "test_type_mentions": []
       },
       {
         "id": "P2-34-B-C006",
-        "start": 661,
-        "end": 661,
+        "start": 663,
+        "end": 663,
         "sha256": "cf7aadace57e84e64879fbbeae43d86ccdecbc77cad557fad00e5dca3b7e814c",
         "test_type_mentions": []
       },
       {
         "id": "P2-34-B-C007",
-        "start": 663,
-        "end": 663,
+        "start": 665,
+        "end": 665,
         "sha256": "22d857836d40bac5e261926c3529478100f2d2a68358a4c5a0cc5954cbcb21ee",
         "test_type_mentions": []
       },
       {
         "id": "P2-34-B-C008",
-        "start": 665,
-        "end": 665,
+        "start": 667,
+        "end": 667,
         "sha256": "233d2c2917dad89f9ef5181460dc3ab39a6cab43c32dde7aaffc93dec7727f7a",
         "test_type_mentions": []
       }
@@ -3431,8 +3466,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 35 - Evidence requirements",
-    "start": 667,
-    "end": 679,
+    "start": 669,
+    "end": 681,
     "id": "P2-35-B",
     "sha256": "bf3771056f25cb64fca98bdf910a934ff8f57a665fb2629723bcb6a14d26ad00",
     "mandatory_if_applicable": true,
@@ -3440,57 +3475,68 @@
     "source_chunks": [
       {
         "id": "P2-35-B-C001",
-        "start": 669,
-        "end": 669,
+        "start": 671,
+        "end": 671,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-35-B-C002",
-        "start": 670,
-        "end": 670,
+        "start": 672,
+        "end": 672,
         "sha256": "108e20ffd8bff572482a5e7e0b533050b450b6e7f8eab8affa148b6765b015ef",
         "test_type_mentions": []
       },
       {
         "id": "P2-35-B-C003",
-        "start": 671,
-        "end": 671,
+        "start": 673,
+        "end": 673,
         "sha256": "c8fb79aa58f2ba121a1433dc98d5d9000cea1d8da6c88380d3b1110f0ab5808d",
         "test_type_mentions": []
       },
       {
         "id": "P2-35-B-C004",
-        "start": 672,
-        "end": 672,
+        "start": 674,
+        "end": 674,
         "sha256": "86c0456d568dad8f9bbf82f8aa6326bd42f489df87c1c85fdcf07a0d1e5e125a",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T11",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18",
+          "T19",
+          "T20"
+        ]
       },
       {
         "id": "P2-35-B-C005",
-        "start": 673,
-        "end": 673,
+        "start": 675,
+        "end": 675,
         "sha256": "e8a5761ab22f82889ab251326fa8866e072d486ac790bd014f1af55fb410d2e6",
         "test_type_mentions": []
       },
       {
         "id": "P2-35-B-C006",
-        "start": 674,
-        "end": 674,
+        "start": 676,
+        "end": 676,
         "sha256": "8802da4f288efeb1654d6095f7a2d00fca6d1b1ba6011c2751ed0028384d114e",
         "test_type_mentions": []
       },
       {
         "id": "P2-35-B-C007",
-        "start": 676,
-        "end": 676,
+        "start": 678,
+        "end": 678,
         "sha256": "3532faa970d9aa1c83675f337af0780ca0add226ff4f529daa4a8f0c54caaf52",
         "test_type_mentions": []
       },
       {
         "id": "P2-35-B-C008",
-        "start": 678,
-        "end": 678,
+        "start": 680,
+        "end": 680,
         "sha256": "80fc2d6a1206f0239a9de35d8da57e88e7238102f88dc2950390d1144350c4db",
         "test_type_mentions": []
       }
@@ -3499,8 +3545,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 36 - Severity and priority classification",
-    "start": 680,
-    "end": 695,
+    "start": 682,
+    "end": 697,
     "id": "P2-36-B",
     "sha256": "6cb7590698ba6abb5e87793bd44c56581d1d5a9d45e18cb30e303a0c9418b47f",
     "mandatory_if_applicable": true,
@@ -3508,78 +3554,78 @@
     "source_chunks": [
       {
         "id": "P2-36-B-C001",
-        "start": 682,
-        "end": 682,
+        "start": 684,
+        "end": 684,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-B-C002",
-        "start": 683,
-        "end": 683,
+        "start": 685,
+        "end": 685,
         "sha256": "3f8ec626440f5bf7c77bfbd9d4525e78b16fd3cee2ff8bd2c74fc34a6b2df1a5",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-B-C003",
-        "start": 684,
-        "end": 684,
+        "start": 686,
+        "end": 686,
         "sha256": "40bdcc0c576074d9d311df33d61bf775707e7d3ab7c76c152ac4e889e7b32d23",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-B-C004",
-        "start": 685,
-        "end": 685,
+        "start": 687,
+        "end": 687,
         "sha256": "ffae342a12a140f9127c301180899ff07b8e106a8a8e57791791e70beb7d9db0",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-B-C005",
-        "start": 686,
-        "end": 686,
+        "start": 688,
+        "end": 688,
         "sha256": "a0aa15d7062fa83b7236beb112b335e3ead14a67b9ea21b6c5d19a64ef009190",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-B-C006",
-        "start": 687,
-        "end": 687,
+        "start": 689,
+        "end": 689,
         "sha256": "e811b3da880650825240159117cccec6249e73fe8806f58346f57622329682ba",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-B-C007",
-        "start": 688,
-        "end": 688,
+        "start": 690,
+        "end": 690,
         "sha256": "20dbe5fb3757ad059d5e88adaebc3d7d5dbce00f5b6b6196160375d7388ec006",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-B-C008",
-        "start": 689,
-        "end": 689,
+        "start": 691,
+        "end": 691,
         "sha256": "151d97d6aff97bcb7b22f57c692a759adbd8a3dbc3b7c97ef60c85841918b0c5",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-B-C009",
-        "start": 690,
-        "end": 690,
+        "start": 692,
+        "end": 692,
         "sha256": "4a774e4392fc76806bdd8670660da0fd2b0a353b6d1d745432db46d32e60d080",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-B-C010",
-        "start": 692,
-        "end": 692,
+        "start": 694,
+        "end": 694,
         "sha256": "373260d45ac50fc6f52634704e96fd104299044540598b89ac9ff47a1c5cf09b",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-B-C011",
-        "start": 694,
-        "end": 694,
+        "start": 696,
+        "end": 696,
         "sha256": "3298ce4fc702acb94f3bdc8d36e550253b6a33c4b7630096269fa85bb471a4cd",
         "test_type_mentions": []
       }
@@ -3588,8 +3634,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 37 - Mandatory final report format",
-    "start": 696,
-    "end": 708,
+    "start": 698,
+    "end": 710,
     "id": "P2-37-B",
     "sha256": "a0faa150f385b1c951d5fa9973d99b2dd16db77773befa5d6fb5515f49ef65f0",
     "mandatory_if_applicable": true,
@@ -3597,57 +3643,57 @@
     "source_chunks": [
       {
         "id": "P2-37-B-C001",
-        "start": 698,
-        "end": 698,
+        "start": 700,
+        "end": 700,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-37-B-C002",
-        "start": 699,
-        "end": 699,
+        "start": 701,
+        "end": 701,
         "sha256": "1a26afaf3a633a7bf1ed04932703482a3225b133285eb44cbb1a3b39b86270e4",
         "test_type_mentions": []
       },
       {
         "id": "P2-37-B-C003",
-        "start": 700,
-        "end": 700,
+        "start": 702,
+        "end": 702,
         "sha256": "3390e2a28b5fef942028da81bbcdbb13bafc32152168dbf6e611cabf3eeb67d2",
         "test_type_mentions": []
       },
       {
         "id": "P2-37-B-C004",
-        "start": 701,
-        "end": 701,
+        "start": 703,
+        "end": 703,
         "sha256": "12c0c8e08ff03f60cd5b95717213b046b5ea50b99e0d7e8d2e5ff77f509bf29d",
         "test_type_mentions": []
       },
       {
         "id": "P2-37-B-C005",
-        "start": 702,
-        "end": 702,
+        "start": 704,
+        "end": 704,
         "sha256": "cbb55bd5cdf3d4406c6501c64e49f5356631c3b635822c026a46c6e0ca6cc75a",
         "test_type_mentions": []
       },
       {
         "id": "P2-37-B-C006",
-        "start": 703,
-        "end": 703,
+        "start": 705,
+        "end": 705,
         "sha256": "bb01209e24dfb779f14cd0ab34716e14047ad2fe93edb86bf3108c674413365a",
         "test_type_mentions": []
       },
       {
         "id": "P2-37-B-C007",
-        "start": 705,
-        "end": 705,
+        "start": 707,
+        "end": 707,
         "sha256": "97485b3e14103fce9294233b4f07c630653490fe28780c5934d70630143c6f44",
         "test_type_mentions": []
       },
       {
         "id": "P2-37-B-C008",
-        "start": 707,
-        "end": 707,
+        "start": 709,
+        "end": 709,
         "sha256": "0be737792776b81ff25f3c522e27475767e68c43afd3bf04dd598909a753d083",
         "test_type_mentions": []
       }
@@ -3656,8 +3702,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 38 - Consolidated implementation roadmap",
-    "start": 709,
-    "end": 722,
+    "start": 711,
+    "end": 724,
     "id": "P2-38-B",
     "sha256": "810a1f00c768635c2c6196debf1cbb80c744e79bec0f8a85f1bf734bd2dbcd07",
     "mandatory_if_applicable": true,
@@ -3665,64 +3711,64 @@
     "source_chunks": [
       {
         "id": "P2-38-B-C001",
-        "start": 711,
-        "end": 711,
+        "start": 713,
+        "end": 713,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-B-C002",
-        "start": 712,
-        "end": 712,
+        "start": 714,
+        "end": 714,
         "sha256": "57b82d4e67323ee8e1af21876e4e299cbad2ac34a9c47edf184a869bac6bc0d1",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-B-C003",
-        "start": 713,
-        "end": 713,
+        "start": 715,
+        "end": 715,
         "sha256": "ec65a8f3f8bb1607109125e4415bc104d42b806ffa5c9fb7025d4c1c38f4feab",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-B-C004",
-        "start": 714,
-        "end": 714,
+        "start": 716,
+        "end": 716,
         "sha256": "6a5ba87849b1898f43faf9d1174e57c090baf197331270cd8101af3d1ca92652",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-B-C005",
-        "start": 715,
-        "end": 715,
+        "start": 717,
+        "end": 717,
         "sha256": "b81e757298c566e091fb767241f47ddc3038a61fccd6c262a7768c319058bbf0",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-B-C006",
-        "start": 716,
-        "end": 716,
+        "start": 718,
+        "end": 718,
         "sha256": "53898f0017ec2b92f286607df443a8f34152a4c5dd49fc8032948e2e528fbd8a",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-B-C007",
-        "start": 717,
-        "end": 717,
+        "start": 719,
+        "end": 719,
         "sha256": "1e46dcaa991fd85deddc1b762645844a86ca032d8bf1e9af00b541c2160f3376",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-B-C008",
-        "start": 719,
-        "end": 719,
+        "start": 721,
+        "end": 721,
         "sha256": "a8c18942d44c4b9f4e84ff703c071531e0ead7b88a614eacd18a626ff6d2387b",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-B-C009",
-        "start": 721,
-        "end": 721,
+        "start": 723,
+        "end": 723,
         "sha256": "d287a2c49437c587e1a63c06d427b19d78c3d6507ce3cf1e51304a7b4d44c533",
         "test_type_mentions": []
       }
@@ -3731,8 +3777,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 39 - Mandatory final verification gates",
-    "start": 723,
-    "end": 735,
+    "start": 725,
+    "end": 737,
     "id": "P2-39-B",
     "sha256": "ccd83b182cac3aaf551775d9db2ad046321ddc1b2e9a71ec3cd7e26f6d982580",
     "mandatory_if_applicable": true,
@@ -3740,57 +3786,57 @@
     "source_chunks": [
       {
         "id": "P2-39-B-C001",
-        "start": 725,
-        "end": 725,
+        "start": 727,
+        "end": 727,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-39-B-C002",
-        "start": 726,
-        "end": 726,
+        "start": 728,
+        "end": 728,
         "sha256": "dc68b6593410a6bf5f2a842a0fbe49e2f0cfab90e292cd0a0c78533e92536288",
         "test_type_mentions": []
       },
       {
         "id": "P2-39-B-C003",
-        "start": 727,
-        "end": 727,
+        "start": 729,
+        "end": 729,
         "sha256": "6457b014a5b223624e1be0554e1f2b79a275027e7209d1e37605288bef97fbe9",
         "test_type_mentions": []
       },
       {
         "id": "P2-39-B-C004",
-        "start": 728,
-        "end": 728,
+        "start": 730,
+        "end": 730,
         "sha256": "9a41b6256b3643225b9756f61864759441940300adda0508bae668faf8337cd7",
         "test_type_mentions": []
       },
       {
         "id": "P2-39-B-C005",
-        "start": 729,
-        "end": 729,
+        "start": 731,
+        "end": 731,
         "sha256": "c1f8117ec3d1c9393aeb921912d7e14c449782e35e7e502eb80ebe6f22c08392",
         "test_type_mentions": []
       },
       {
         "id": "P2-39-B-C006",
-        "start": 730,
-        "end": 730,
+        "start": 732,
+        "end": 732,
         "sha256": "33c206e23eafeebefe9b4f3bdedf5922d3d2b2325fa568f68042ea9356f69cfc",
         "test_type_mentions": []
       },
       {
         "id": "P2-39-B-C007",
-        "start": 732,
-        "end": 732,
+        "start": 734,
+        "end": 734,
         "sha256": "1385b963b1db3e5818b719efc34ca473a853cadf4a8b4589f210299a20c0061d",
         "test_type_mentions": []
       },
       {
         "id": "P2-39-B-C008",
-        "start": 734,
-        "end": 734,
+        "start": 736,
+        "end": 736,
         "sha256": "3d041936793c70547636cfde214c4901d003831442804dcd038bcd03aac937ab",
         "test_type_mentions": []
       }
@@ -3799,8 +3845,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 40 - Instructions for subsequent implementation",
-    "start": 736,
-    "end": 749,
+    "start": 738,
+    "end": 751,
     "id": "P2-40-B",
     "sha256": "16fa7267be6ebbc6322393c45bba06e75e106ce757f2d2752b78981e55b8593e",
     "mandatory_if_applicable": true,
@@ -3808,64 +3854,64 @@
     "source_chunks": [
       {
         "id": "P2-40-B-C001",
-        "start": 738,
-        "end": 738,
+        "start": 740,
+        "end": 740,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-B-C002",
-        "start": 739,
-        "end": 739,
+        "start": 741,
+        "end": 741,
         "sha256": "f174c5e128034612f2b35207be19520628a3130613e9fde4e77e0acf702e6f6c",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-B-C003",
-        "start": 740,
-        "end": 740,
+        "start": 742,
+        "end": 742,
         "sha256": "a6abff1b752e8aaea14f2b7034fc0966af95453f7bfa7d2f751189a2090dfaf2",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-B-C004",
-        "start": 741,
-        "end": 741,
+        "start": 743,
+        "end": 743,
         "sha256": "051ef7c298b39867dcd23223322548bc390c78d10238a2a10d8c4a061431d8dd",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-B-C005",
-        "start": 742,
-        "end": 742,
+        "start": 744,
+        "end": 744,
         "sha256": "1af651a541994eef3ab4449129302a765d9e16dea0b2e39b37c232abb16d38fd",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-B-C006",
-        "start": 743,
-        "end": 743,
+        "start": 745,
+        "end": 745,
         "sha256": "8308ee06cc83b2eec435bee46f840b64faa8c5a493d9cbf2b0c2cc78e4cc6b1c",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-B-C007",
-        "start": 744,
-        "end": 744,
+        "start": 746,
+        "end": 746,
         "sha256": "47fe545cef0c88c7795897d91027f9b74d5c84ea31c147f61303a372e2d113b9",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-B-C008",
-        "start": 746,
-        "end": 746,
+        "start": 748,
+        "end": 748,
         "sha256": "220869ec127822f1cd442b199788f9f4deee3ce12e543aafc9403530edb3f6c4",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-B-C009",
-        "start": 748,
-        "end": 748,
+        "start": 750,
+        "end": 750,
         "sha256": "35f0397af8702863c4afc8a3c829e47beb14a1cfbc6151ec9dbfa26c4962c865",
         "test_type_mentions": []
       }
@@ -3874,8 +3920,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 41 - Reference standards and research requirements",
-    "start": 750,
-    "end": 762,
+    "start": 752,
+    "end": 764,
     "id": "P2-41-B",
     "sha256": "e56de27cda221a2c11d9f6b8f569b1f115e27aee1faafb9d9b1c53fc0055e57a",
     "mandatory_if_applicable": true,
@@ -3883,57 +3929,57 @@
     "source_chunks": [
       {
         "id": "P2-41-B-C001",
-        "start": 752,
-        "end": 752,
+        "start": 754,
+        "end": 754,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-41-B-C002",
-        "start": 753,
-        "end": 753,
+        "start": 755,
+        "end": 755,
         "sha256": "a50e73752bce6b9700ee615070177e8c6956259de9e8ee70e15356c4da863419",
         "test_type_mentions": []
       },
       {
         "id": "P2-41-B-C003",
-        "start": 754,
-        "end": 754,
+        "start": 756,
+        "end": 756,
         "sha256": "cf14c7ae1dc46526c5dcf42cab079ba35df5db6c64932633e313a4d6aad78714",
         "test_type_mentions": []
       },
       {
         "id": "P2-41-B-C004",
-        "start": 755,
-        "end": 755,
+        "start": 757,
+        "end": 757,
         "sha256": "ce037c159ca3e45db65284f8e046713dd411e77918a4a78209a657ecba99ee46",
         "test_type_mentions": []
       },
       {
         "id": "P2-41-B-C005",
-        "start": 756,
-        "end": 756,
+        "start": 758,
+        "end": 758,
         "sha256": "2ac647a1f900a21ce44bbc138b81d029333a5a56fdc5a7c0a776f1883b14c0db",
         "test_type_mentions": []
       },
       {
         "id": "P2-41-B-C006",
-        "start": 757,
-        "end": 757,
+        "start": 759,
+        "end": 759,
         "sha256": "5f7e5ee64f41eaa886eee093deb04d5663ae38fefff0ef26bd86c409783eb81a",
         "test_type_mentions": []
       },
       {
         "id": "P2-41-B-C007",
-        "start": 759,
-        "end": 759,
+        "start": 761,
+        "end": 761,
         "sha256": "082655ce5e141ab382246a48d14d3da88f40dae8a44a1bdc3719f0fb2877f455",
         "test_type_mentions": []
       },
       {
         "id": "P2-41-B-C008",
-        "start": 761,
-        "end": 761,
+        "start": 763,
+        "end": 763,
         "sha256": "9cb7b3ead650bacf882ab9830edee8ece19539aca482f826552b4e12e1518983",
         "test_type_mentions": []
       }
@@ -3942,8 +3988,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Part 2 Section 42 - Final instructions",
-    "start": 763,
-    "end": 784,
+    "start": 765,
+    "end": 786,
     "id": "P2-42-B",
     "sha256": "2568d9d97bea864f2ae4fee43301ad2dbba6f7c9aa3707dc283b860e8af537a2",
     "mandatory_if_applicable": true,
@@ -3951,92 +3997,92 @@
     "source_chunks": [
       {
         "id": "P2-42-B-C001",
-        "start": 765,
-        "end": 765,
+        "start": 767,
+        "end": 767,
         "sha256": "34b1c5a178aa7108ed5ccaadb79d75c8fc9a58bfb3b12fadc4a83daf85f8b4ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C002",
-        "start": 766,
-        "end": 766,
+        "start": 768,
+        "end": 768,
         "sha256": "0d9d5f8d133f0863a5961eefda04e95a774d1f092d1118f8425060e85269fb7b",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C003",
-        "start": 767,
-        "end": 767,
+        "start": 769,
+        "end": 769,
         "sha256": "8d45232f71422625ae5dac190cd5c95c3dfae82dcf272fa016a80f70b7171ee5",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C004",
-        "start": 768,
-        "end": 768,
+        "start": 770,
+        "end": 770,
         "sha256": "fd594116286aea6e3c4fab3c80d34a37dec7c7925c870c3a2074ad02fa914e5d",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C005",
-        "start": 769,
-        "end": 769,
+        "start": 771,
+        "end": 771,
         "sha256": "b18436caee3f62908904a829449e613285ca9aec86f5e0913310a8f6f8b4b9fa",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C006",
-        "start": 770,
-        "end": 770,
+        "start": 772,
+        "end": 772,
         "sha256": "e8e693e461170c03e56b0c6c8c096105c8a5bbd445a115262d162d8b2a3902db",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C007",
-        "start": 771,
-        "end": 771,
+        "start": 773,
+        "end": 773,
         "sha256": "dbb0e0fc36ade183d7dc6f6e24b81f8af401ea3f1aadbfdcc28cfa1f28bb89b7",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C008",
-        "start": 773,
-        "end": 773,
+        "start": 775,
+        "end": 775,
         "sha256": "292a2317d10a1802e5a7ea7e54b100d71e22808d8332d53263cd56dc215300f5",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C009",
-        "start": 775,
-        "end": 775,
+        "start": 777,
+        "end": 777,
         "sha256": "f82b25e7f12d1d3744aa3c4c7fcbdc9c1caf8d0b1e110abb6b191890126a6d2e",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C010",
-        "start": 777,
-        "end": 777,
+        "start": 779,
+        "end": 779,
         "sha256": "76dd44ff585dbb061e1e1140eea925a326ca17aeac2b4aa3d03c433e8d3b20bd",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C011",
-        "start": 779,
-        "end": 779,
+        "start": 781,
+        "end": 781,
         "sha256": "2c96a194bdf4895d37dabfbe59c7114dea34b8024f7c9d74e3624fdbdb1ec84a",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C012",
-        "start": 781,
-        "end": 781,
+        "start": 783,
+        "end": 783,
         "sha256": "9d5c443636672ea912b604458fa969ca53a32bf0272af2225e9f5baf76383364",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-B-C013",
-        "start": 783,
-        "end": 783,
+        "start": 785,
+        "end": 785,
         "sha256": "dbb8cebe9d6eb700707b527a82e1a382c1dbbdb0fba9fdb9af35eeb14e20bbeb",
         "test_type_mentions": []
       }
@@ -4045,8 +4091,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 0 - Truth rules",
-    "start": 785,
-    "end": 791,
+    "start": 787,
+    "end": 793,
     "id": "P1-0-X",
     "sha256": "1cc28c625cf8b4623c923fa4b1463903f276185a34f5580173f7c2e6c6c94141",
     "mandatory_if_applicable": true,
@@ -4054,36 +4100,36 @@
     "source_chunks": [
       {
         "id": "P1-0-X-C001",
-        "start": 786,
-        "end": 786,
+        "start": 788,
+        "end": 788,
         "sha256": "0704a76e794dad8a00fd6497e347980cc67dd645e1f4046fbe051d2bd2768109",
         "test_type_mentions": []
       },
       {
         "id": "P1-0-X-C002",
-        "start": 787,
-        "end": 787,
+        "start": 789,
+        "end": 789,
         "sha256": "1f3e97917fca95a72e57a12f9423ee1e5e714612428c341a10c1e7fe60d364f8",
         "test_type_mentions": []
       },
       {
         "id": "P1-0-X-C003",
-        "start": 788,
-        "end": 788,
+        "start": 790,
+        "end": 790,
         "sha256": "99af41decf208bd40869ac96857e96ffd2b645814aa345e9a2d54e9ac3670f90",
         "test_type_mentions": []
       },
       {
         "id": "P1-0-X-C004",
-        "start": 789,
-        "end": 789,
+        "start": 791,
+        "end": 791,
         "sha256": "10fcafca1b49b6e22a864d9ec177c59c465da9d591ab5c3ba92ec0c6ffb4b12f",
         "test_type_mentions": []
       },
       {
         "id": "P1-0-X-C005",
-        "start": 790,
-        "end": 790,
+        "start": 792,
+        "end": 792,
         "sha256": "7cb9005637d7353929fc038669cbd71043cd870468e6a78e9fda5c5de7108e62",
         "test_type_mentions": []
       }
@@ -4092,8 +4138,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 1 - Freeze the baseline first",
-    "start": 792,
-    "end": 798,
+    "start": 794,
+    "end": 800,
     "id": "P1-1-X",
     "sha256": "5911eb69cbb369e63e743af6d15f6f78e45f6159cbee8aa27799fb4157bae0ae",
     "mandatory_if_applicable": true,
@@ -4101,36 +4147,36 @@
     "source_chunks": [
       {
         "id": "P1-1-X-C001",
-        "start": 793,
-        "end": 793,
+        "start": 795,
+        "end": 795,
         "sha256": "06a17df1a761c32de29966dd57f66b0a5a5db1a7cdf67aab62b084f07bbf1f6a",
         "test_type_mentions": []
       },
       {
         "id": "P1-1-X-C002",
-        "start": 794,
-        "end": 794,
+        "start": 796,
+        "end": 796,
         "sha256": "afb6970b09c97662fd03c7372b2b6183101eefb80527c429176ac541eb00747f",
         "test_type_mentions": []
       },
       {
         "id": "P1-1-X-C003",
-        "start": 795,
-        "end": 795,
+        "start": 797,
+        "end": 797,
         "sha256": "f15fc4cdba47b19b83acf7dc787a20cc0205119dd3e7002ba2204beda984a6bf",
         "test_type_mentions": []
       },
       {
         "id": "P1-1-X-C004",
-        "start": 796,
-        "end": 796,
+        "start": 798,
+        "end": 798,
         "sha256": "9925c258e484b90d532812e0ad60e42d3b8c49dce64ee6c3c9640eb846648a38",
         "test_type_mentions": []
       },
       {
         "id": "P1-1-X-C005",
-        "start": 797,
-        "end": 797,
+        "start": 799,
+        "end": 799,
         "sha256": "395d7fccf973453fcddb73a2bf9e0361c5bd6d7e5f04ff53f679d86c776414fa",
         "test_type_mentions": []
       }
@@ -4139,8 +4185,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 2 - Build the complete inventory from independent sources",
-    "start": 799,
-    "end": 805,
+    "start": 801,
+    "end": 807,
     "id": "P1-2-X",
     "sha256": "317dec24d02d371c7f5f96fb2901fc55f4ec0e1a9d09e1c08d4ab758caaad5ed",
     "mandatory_if_applicable": true,
@@ -4148,36 +4194,36 @@
     "source_chunks": [
       {
         "id": "P1-2-X-C001",
-        "start": 800,
-        "end": 800,
+        "start": 802,
+        "end": 802,
         "sha256": "133fb0899452274f3c5a52c9ab9c6c5e6c59a3e8f640a662f9a55695eac77a44",
         "test_type_mentions": []
       },
       {
         "id": "P1-2-X-C002",
-        "start": 801,
-        "end": 801,
+        "start": 803,
+        "end": 803,
         "sha256": "007789a80485a9d438fe45526f1e4004f1a9f5e1c2155e21b39f3d617ed17fbc",
         "test_type_mentions": []
       },
       {
         "id": "P1-2-X-C003",
-        "start": 802,
-        "end": 802,
+        "start": 804,
+        "end": 804,
         "sha256": "13127d0e3bcf47d42a3a94a9dc49a245b3f698ed0a96b2186b14d1b1edb3a203",
         "test_type_mentions": []
       },
       {
         "id": "P1-2-X-C004",
-        "start": 803,
-        "end": 803,
+        "start": 805,
+        "end": 805,
         "sha256": "c8b844bddd28c2b2e5c523835e730c588dfdf6cbfe4e866dc967b6e2a3a91d2e",
         "test_type_mentions": []
       },
       {
         "id": "P1-2-X-C005",
-        "start": 804,
-        "end": 804,
+        "start": 806,
+        "end": 806,
         "sha256": "ed6e83501fda9fbf9310eaacdfcc5f38996fdcde882cf2d8a92fa9c1eb53fe57",
         "test_type_mentions": []
       }
@@ -4186,8 +4232,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 3 - Coverage ledger: every unit by every test type",
-    "start": 806,
-    "end": 812,
+    "start": 808,
+    "end": 814,
     "id": "P1-3-X",
     "sha256": "3d965bc5b90c539a96fcf09943f7f86bc0b295619bb75ae1245701a69179702c",
     "mandatory_if_applicable": true,
@@ -4195,36 +4241,57 @@
     "source_chunks": [
       {
         "id": "P1-3-X-C001",
-        "start": 807,
-        "end": 807,
+        "start": 809,
+        "end": 809,
         "sha256": "6d9567c79d30968a6ecc8fb1bb93ff9355ed57524b851c110e25d4329a3a8e19",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18",
+          "T19",
+          "T20"
+        ]
       },
       {
         "id": "P1-3-X-C002",
-        "start": 808,
-        "end": 808,
+        "start": 810,
+        "end": 810,
         "sha256": "b82a276bdd5b978790b367d177b19099f28b9a18f5a3baea91b76334f53d3a61",
         "test_type_mentions": []
       },
       {
         "id": "P1-3-X-C003",
-        "start": 809,
-        "end": 809,
+        "start": 811,
+        "end": 811,
         "sha256": "f0a13349482efd8fb92e0924ba7be54d309f5921407c0f81024aefc7ea6d881d",
         "test_type_mentions": []
       },
       {
         "id": "P1-3-X-C004",
-        "start": 810,
-        "end": 810,
+        "start": 812,
+        "end": 812,
         "sha256": "cf1003f7b7bb4da0958446f22bccb55ade509dc86337c2c1cde8a54a6b134887",
         "test_type_mentions": []
       },
       {
         "id": "P1-3-X-C005",
-        "start": 811,
-        "end": 811,
+        "start": 813,
+        "end": 813,
         "sha256": "8508b67760cd33ef0b6b769913e1ab862c8e9d76975eed3469cf41853128b7a4",
         "test_type_mentions": []
       }
@@ -4233,8 +4300,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 4 - Detailed checks",
-    "start": 813,
-    "end": 819,
+    "start": 815,
+    "end": 821,
     "id": "P1-4-X",
     "sha256": "3de8e652ff857ff18477b624ecd4fbd57a9ff28fdd2eacae178589fa662a96ca",
     "mandatory_if_applicable": true,
@@ -4242,36 +4309,36 @@
     "source_chunks": [
       {
         "id": "P1-4-X-C001",
-        "start": 814,
-        "end": 814,
+        "start": 816,
+        "end": 816,
         "sha256": "6aa652476028d200b498761e7c27c38204e94301877f1af44042567e033b252f",
         "test_type_mentions": []
       },
       {
         "id": "P1-4-X-C002",
-        "start": 815,
-        "end": 815,
+        "start": 817,
+        "end": 817,
         "sha256": "322a2bea1705e3d7aa7c4ba8dd1b01816f311a5af8cb086adc1a2cf7b27d0864",
         "test_type_mentions": []
       },
       {
         "id": "P1-4-X-C003",
-        "start": 816,
-        "end": 816,
+        "start": 818,
+        "end": 818,
         "sha256": "d80848096f950bc6f8637cd33b264ffc08f598f62784420a4d3aae1ef6c2b786",
         "test_type_mentions": []
       },
       {
         "id": "P1-4-X-C004",
-        "start": 817,
-        "end": 817,
+        "start": 819,
+        "end": 819,
         "sha256": "74d76ac0e3f5a9fabb5328706907aa4cf0800016d11099f5596bf525675a6470",
         "test_type_mentions": []
       },
       {
         "id": "P1-4-X-C005",
-        "start": 818,
-        "end": 818,
+        "start": 820,
+        "end": 820,
         "sha256": "6d248d0179e329b853aec018c802e067aeddedba86b4179709725e63dbfe909f",
         "test_type_mentions": []
       }
@@ -4280,8 +4347,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 5 - Finding rules",
-    "start": 820,
-    "end": 826,
+    "start": 822,
+    "end": 828,
     "id": "P1-5-X",
     "sha256": "1500b0b9cc525237415b78b899ab79730afc213e11792c5c18a1dc8dd1b8d924",
     "mandatory_if_applicable": true,
@@ -4289,36 +4356,36 @@
     "source_chunks": [
       {
         "id": "P1-5-X-C001",
-        "start": 821,
-        "end": 821,
+        "start": 823,
+        "end": 823,
         "sha256": "deb8d735d0d9b0fab1b752d51e2025c4b9461d409106fb8235d69b15d4d61a98",
         "test_type_mentions": []
       },
       {
         "id": "P1-5-X-C002",
-        "start": 822,
-        "end": 822,
+        "start": 824,
+        "end": 824,
         "sha256": "902ed69084ac1a61355a798df4ebd8ec4f7ec95be76a5db5624e5fd32781c8a1",
         "test_type_mentions": []
       },
       {
         "id": "P1-5-X-C003",
-        "start": 823,
-        "end": 823,
+        "start": 825,
+        "end": 825,
         "sha256": "ed04d41036aa3c988457c112cb0e7979c633532021f9801888295fb0ad9ecb4e",
         "test_type_mentions": []
       },
       {
         "id": "P1-5-X-C004",
-        "start": 824,
-        "end": 824,
+        "start": 826,
+        "end": 826,
         "sha256": "5be6043ef30e4db3cca4ea97ec9adce91dff977275b9a418240dafb60d7aa127",
         "test_type_mentions": []
       },
       {
         "id": "P1-5-X-C005",
-        "start": 825,
-        "end": 825,
+        "start": 827,
+        "end": 827,
         "sha256": "ed992c76ed55c3cc1cedb98d81f2ffa3440aab08a617286b77ebfc6aa51db2a2",
         "test_type_mentions": []
       }
@@ -4327,8 +4394,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 6 - If mode is AUDIT_ONLY",
-    "start": 827,
-    "end": 833,
+    "start": 829,
+    "end": 835,
     "id": "P1-6-X",
     "sha256": "eaade1f2a399ebdee7ea1dad9adac1f91f5dce7c79182f01032e55ef4b390edc",
     "mandatory_if_applicable": true,
@@ -4336,36 +4403,36 @@
     "source_chunks": [
       {
         "id": "P1-6-X-C001",
-        "start": 828,
-        "end": 828,
+        "start": 830,
+        "end": 830,
         "sha256": "13dd2876be4790e637133cdd5b65208ec4a7d28613fa8b45ab60b886deb62aa6",
         "test_type_mentions": []
       },
       {
         "id": "P1-6-X-C002",
-        "start": 829,
-        "end": 829,
+        "start": 831,
+        "end": 831,
         "sha256": "76c99b56f361198145d1cf9c6570b8c334868320379659f8b1f3257ca78819fd",
         "test_type_mentions": []
       },
       {
         "id": "P1-6-X-C003",
-        "start": 830,
-        "end": 830,
+        "start": 832,
+        "end": 832,
         "sha256": "c57bf71f56d78151f8a40e9440f36f0c3b9bafb2b358cce07e42ead91ed22534",
         "test_type_mentions": []
       },
       {
         "id": "P1-6-X-C004",
-        "start": 831,
-        "end": 831,
+        "start": 833,
+        "end": 833,
         "sha256": "e37341170db4e9da16ea2f7e0edbf2fbe309d3ec64836c2973ee4161aa39f6d0",
         "test_type_mentions": []
       },
       {
         "id": "P1-6-X-C005",
-        "start": 832,
-        "end": 832,
+        "start": 834,
+        "end": 834,
         "sha256": "d20204e1240b254a4aecb6dbc45e0b2ad500fff4f2f7544e62fef2565e060b90",
         "test_type_mentions": []
       }
@@ -4374,8 +4441,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 7 - If mode is AUDIT_FIX_REAUDIT",
-    "start": 834,
-    "end": 840,
+    "start": 836,
+    "end": 842,
     "id": "P1-7-X",
     "sha256": "e8b68f0afe3c310460e1dd6c3a01fb4120ef80bb7fae44d7229f8875dd9d45cf",
     "mandatory_if_applicable": true,
@@ -4383,36 +4450,36 @@
     "source_chunks": [
       {
         "id": "P1-7-X-C001",
-        "start": 835,
-        "end": 835,
+        "start": 837,
+        "end": 837,
         "sha256": "985a64efab636e1803841b556854f1675d4aaa57aaaa58dfcbee9384b3653f87",
         "test_type_mentions": []
       },
       {
         "id": "P1-7-X-C002",
-        "start": 836,
-        "end": 836,
+        "start": 838,
+        "end": 838,
         "sha256": "6b579ce466100dcecd5ce92c237d2ba92d03aab93ec3722aaf5d6aa912e879a2",
         "test_type_mentions": []
       },
       {
         "id": "P1-7-X-C003",
-        "start": 837,
-        "end": 837,
+        "start": 839,
+        "end": 839,
         "sha256": "354db36625ee38514323835b9dfc25c2cbd4d7c37d7a95179596232e37dcbb37",
         "test_type_mentions": []
       },
       {
         "id": "P1-7-X-C004",
-        "start": 838,
-        "end": 838,
+        "start": 840,
+        "end": 840,
         "sha256": "f182b7f8c466ca621e92406ed03f84daeb3ef20fd165fa00a9544d5ed8b15a80",
         "test_type_mentions": []
       },
       {
         "id": "P1-7-X-C005",
-        "start": 839,
-        "end": 839,
+        "start": 841,
+        "end": 841,
         "sha256": "98093087e8c5db573f110c15484dea981a1ceaa458ba0bee7fc1c1cc5bf96bbc",
         "test_type_mentions": []
       }
@@ -4421,8 +4488,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 8 - Independent re-audit loop",
-    "start": 841,
-    "end": 847,
+    "start": 843,
+    "end": 849,
     "id": "P1-8-X",
     "sha256": "edf3598c3cdf486bc49ad9e58a44d512007ef2eea5c3a957c0f5c4eb3d6c38ce",
     "mandatory_if_applicable": true,
@@ -4430,36 +4497,36 @@
     "source_chunks": [
       {
         "id": "P1-8-X-C001",
-        "start": 842,
-        "end": 842,
+        "start": 844,
+        "end": 844,
         "sha256": "deb46c8d71c0e9147367d1127acedd57ac7d24177bd7cba691284656d10bb0dd",
         "test_type_mentions": []
       },
       {
         "id": "P1-8-X-C002",
-        "start": 843,
-        "end": 843,
+        "start": 845,
+        "end": 845,
         "sha256": "5f38b3d1e2c325abcb670358bae8b4495d630727708df722421eeb1226fef85c",
         "test_type_mentions": []
       },
       {
         "id": "P1-8-X-C003",
-        "start": 844,
-        "end": 844,
+        "start": 846,
+        "end": 846,
         "sha256": "f8287ee4e450f2cf4063e1e588c8e1811e595cc55a21e75a30b1c14e7ac973ef",
         "test_type_mentions": []
       },
       {
         "id": "P1-8-X-C004",
-        "start": 845,
-        "end": 845,
+        "start": 847,
+        "end": 847,
         "sha256": "6763f780989ba88155bc953b11190bdce9e0829ec8c421d4f4b847873f325e39",
         "test_type_mentions": []
       },
       {
         "id": "P1-8-X-C005",
-        "start": 846,
-        "end": 846,
+        "start": 848,
+        "end": 848,
         "sha256": "b44691106ae5213cb10e7fc20294293f2adaccd4f901559a972b92efa699f3ca",
         "test_type_mentions": []
       }
@@ -4468,8 +4535,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 9 - Done Gate and canonical Gate A, B, and C verdicts",
-    "start": 848,
-    "end": 854,
+    "start": 850,
+    "end": 856,
     "id": "P1-9-X",
     "sha256": "0da15cc5edc203f7ead7b418f699d489b0e12b9b485874c2aee19e8daf55acaa",
     "mandatory_if_applicable": true,
@@ -4477,36 +4544,36 @@
     "source_chunks": [
       {
         "id": "P1-9-X-C001",
-        "start": 849,
-        "end": 849,
+        "start": 851,
+        "end": 851,
         "sha256": "071c0930fb0fe7708a1d43e8840b6a654eda22d19df0f2c74b4a4e41630e8c2c",
         "test_type_mentions": []
       },
       {
         "id": "P1-9-X-C002",
-        "start": 850,
-        "end": 850,
+        "start": 852,
+        "end": 852,
         "sha256": "7e2592b17e8d5a75695e70e63d05cbb075811f429db194b49bdf484f5c91f97f",
         "test_type_mentions": []
       },
       {
         "id": "P1-9-X-C003",
-        "start": 851,
-        "end": 851,
+        "start": 853,
+        "end": 853,
         "sha256": "a8d506ed52257cdf15d596ac814d362c305df29ff6756e5d3185583c98646d6f",
         "test_type_mentions": []
       },
       {
         "id": "P1-9-X-C004",
-        "start": 852,
-        "end": 852,
+        "start": 854,
+        "end": 854,
         "sha256": "a181c62f67eb94a0a880b3b7e310de0d2e2832b8f7bd7ac3fb2ada8faf3afc31",
         "test_type_mentions": []
       },
       {
         "id": "P1-9-X-C005",
-        "start": 853,
-        "end": 853,
+        "start": 855,
+        "end": 855,
         "sha256": "eed6ab3b3ff4bc2b554c4c269beb5db5da3ebe22f5e15a39c11fb81919f62bc8",
         "test_type_mentions": []
       }
@@ -4515,8 +4582,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 10 - Report format: owner format only",
-    "start": 855,
-    "end": 861,
+    "start": 857,
+    "end": 863,
     "id": "P1-10-X",
     "sha256": "f10cf11b82a1f8a928a8d51ee61800db4d977dc2cd25b631e483969d66529021",
     "mandatory_if_applicable": true,
@@ -4524,36 +4591,36 @@
     "source_chunks": [
       {
         "id": "P1-10-X-C001",
-        "start": 856,
-        "end": 856,
+        "start": 858,
+        "end": 858,
         "sha256": "a49f88ca8805b56a83b64c3fff6759f938a379679b78d8405a0937616e3fae61",
         "test_type_mentions": []
       },
       {
         "id": "P1-10-X-C002",
-        "start": 857,
-        "end": 857,
+        "start": 859,
+        "end": 859,
         "sha256": "38bb4650f9faf294a24864abb3064e3e2d2339cf65d0c8361a4009e75d274ff1",
         "test_type_mentions": []
       },
       {
         "id": "P1-10-X-C003",
-        "start": 858,
-        "end": 858,
+        "start": 860,
+        "end": 860,
         "sha256": "bd7c1a4f40c7a8f3b72d35230ff15de0af9043201acd9d99a23e3ca39ff76741",
         "test_type_mentions": []
       },
       {
         "id": "P1-10-X-C004",
-        "start": 859,
-        "end": 859,
+        "start": 861,
+        "end": 861,
         "sha256": "0eca5fa67d0de2c7665f8aa9327522157567d9b181d13c8bb9b5f6d34765d001",
         "test_type_mentions": []
       },
       {
         "id": "P1-10-X-C005",
-        "start": 860,
-        "end": 860,
+        "start": 862,
+        "end": 862,
         "sha256": "f9bca80e90ac48063e9542f68b1513c622df186b7e219c49414ff9c8685b453d",
         "test_type_mentions": []
       }
@@ -4562,8 +4629,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 1 Section 11 - Forbidden shortcuts",
-    "start": 862,
-    "end": 868,
+    "start": 864,
+    "end": 870,
     "id": "P1-11-X",
     "sha256": "3e1cc241a3d62828d8aa2048da9455ebaad39a489458911680161d315573152c",
     "mandatory_if_applicable": true,
@@ -4571,36 +4638,36 @@
     "source_chunks": [
       {
         "id": "P1-11-X-C001",
-        "start": 863,
-        "end": 863,
+        "start": 865,
+        "end": 865,
         "sha256": "015030336d3e70fc9356e86113ac59f9c8a0279c569ef8179653f342f532a2d3",
         "test_type_mentions": []
       },
       {
         "id": "P1-11-X-C002",
-        "start": 864,
-        "end": 864,
+        "start": 866,
+        "end": 866,
         "sha256": "bcd6f3f07ce6bcf5e4dd6e5845a63dacf542ea6d69c65da47192ca2363c0f00c",
         "test_type_mentions": []
       },
       {
         "id": "P1-11-X-C003",
-        "start": 865,
-        "end": 865,
+        "start": 867,
+        "end": 867,
         "sha256": "6cd87f717ea2224b87923d80f974fbda4774a9f08aeb8f3d2b5acb2314398e38",
         "test_type_mentions": []
       },
       {
         "id": "P1-11-X-C004",
-        "start": 866,
-        "end": 866,
+        "start": 868,
+        "end": 868,
         "sha256": "0bc8e19cc2efcf16b0e69d3dade95b920692710929110b50361a38cd7ae705df",
         "test_type_mentions": []
       },
       {
         "id": "P1-11-X-C005",
-        "start": 867,
-        "end": 867,
+        "start": 869,
+        "end": 869,
         "sha256": "74498d8e20ede1db3327693a848c2b6948068e27a12da8873155d2bc61aaa757",
         "test_type_mentions": []
       }
@@ -4609,8 +4676,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 1 - Primary objective",
-    "start": 869,
-    "end": 875,
+    "start": 871,
+    "end": 877,
     "id": "P2-1-X",
     "sha256": "6f9eb801c6576bc0ebf16be641aefb0526afae21a89517988b13f61b128d9fc5",
     "mandatory_if_applicable": true,
@@ -4618,36 +4685,36 @@
     "source_chunks": [
       {
         "id": "P2-1-X-C001",
-        "start": 870,
-        "end": 870,
+        "start": 872,
+        "end": 872,
         "sha256": "efb966430ce826543aaa52b7cf6c1a738a6221ec887d72d9b52f790a30c3a5d9",
         "test_type_mentions": []
       },
       {
         "id": "P2-1-X-C002",
-        "start": 871,
-        "end": 871,
+        "start": 873,
+        "end": 873,
         "sha256": "d42d7d226d350fccf5dfd98003e42d8af55ec11aefa1bae5499b135869e70274",
         "test_type_mentions": []
       },
       {
         "id": "P2-1-X-C003",
-        "start": 872,
-        "end": 872,
+        "start": 874,
+        "end": 874,
         "sha256": "bae0cb66701242a0723719694c5bf0a73b18ebb66465c68d1f49035c37a8bfca",
         "test_type_mentions": []
       },
       {
         "id": "P2-1-X-C004",
-        "start": 873,
-        "end": 873,
+        "start": 875,
+        "end": 875,
         "sha256": "1c20da3a6fcc5a484342c2f708a0d653603b3b83a3385d4fc59967e6d63b4ffe",
         "test_type_mentions": []
       },
       {
         "id": "P2-1-X-C005",
-        "start": 874,
-        "end": 874,
+        "start": 876,
+        "end": 876,
         "sha256": "93e27e3dd4030a4d58d180bfc94c0bdd40cb1c1b3c395042759d1e19d0188517",
         "test_type_mentions": []
       }
@@ -4656,8 +4723,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 2 - Your responsibilities",
-    "start": 876,
-    "end": 882,
+    "start": 878,
+    "end": 884,
     "id": "P2-2-X",
     "sha256": "012197bcc68a542b0d6f0dd9460db6bb99d2db1750dbfabc8b849c87dc898afd",
     "mandatory_if_applicable": true,
@@ -4665,36 +4732,36 @@
     "source_chunks": [
       {
         "id": "P2-2-X-C001",
-        "start": 877,
-        "end": 877,
+        "start": 879,
+        "end": 879,
         "sha256": "9efa53310c9db035eacf1c439ff00b0e0d8e6ce2a729204360fc60d2d9e66c55",
         "test_type_mentions": []
       },
       {
         "id": "P2-2-X-C002",
-        "start": 878,
-        "end": 878,
+        "start": 880,
+        "end": 880,
         "sha256": "d62195dda444ca62c5f5c05dcaf486218c860b33fa5a8512885eb8f7044bf26b",
         "test_type_mentions": []
       },
       {
         "id": "P2-2-X-C003",
-        "start": 879,
-        "end": 879,
+        "start": 881,
+        "end": 881,
         "sha256": "a45040bbfaefc986b26d80d1c10ce1193c428aba9282b4dc9b2d6849a00d38a2",
         "test_type_mentions": []
       },
       {
         "id": "P2-2-X-C004",
-        "start": 880,
-        "end": 880,
+        "start": 882,
+        "end": 882,
         "sha256": "10ffaf672ef6bf4e70168d1295281c0a1d8a3d9faa9c9d88c648af95b5c6f911",
         "test_type_mentions": []
       },
       {
         "id": "P2-2-X-C005",
-        "start": 881,
-        "end": 881,
+        "start": 883,
+        "end": 883,
         "sha256": "150f37496183663a88e9e6f72622c3cee07e3c24e43383dc41054461799af42a",
         "test_type_mentions": []
       }
@@ -4703,8 +4770,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 3 - Mandatory operating rules",
-    "start": 883,
-    "end": 889,
+    "start": 885,
+    "end": 891,
     "id": "P2-3-X",
     "sha256": "e2b7686f58c98cd1800374afeb04ea53c7c1595ffb87ae376da1f31403eef114",
     "mandatory_if_applicable": true,
@@ -4712,36 +4779,36 @@
     "source_chunks": [
       {
         "id": "P2-3-X-C001",
-        "start": 884,
-        "end": 884,
+        "start": 886,
+        "end": 886,
         "sha256": "880d7f636d5b1a4838126670ba66553cf935cca535be9e977dd7f1509b8a41f5",
         "test_type_mentions": []
       },
       {
         "id": "P2-3-X-C002",
-        "start": 885,
-        "end": 885,
+        "start": 887,
+        "end": 887,
         "sha256": "7522784869ebd4cf6d2f2a4c6cf890ffa155890f7b50d0c4718001bd293a5ba1",
         "test_type_mentions": []
       },
       {
         "id": "P2-3-X-C003",
-        "start": 886,
-        "end": 886,
+        "start": 888,
+        "end": 888,
         "sha256": "fad346fc6ccb5ecf87e3ed7cbdb8c2643cb2708e7f67788b48ce83a74cd33610",
         "test_type_mentions": []
       },
       {
         "id": "P2-3-X-C004",
-        "start": 887,
-        "end": 887,
+        "start": 889,
+        "end": 889,
         "sha256": "a9db750faa8d56fdc9b0b68f372ae1969de362922e925b99cd12e6f83e92bf19",
         "test_type_mentions": []
       },
       {
         "id": "P2-3-X-C005",
-        "start": 888,
-        "end": 888,
+        "start": 890,
+        "end": 890,
         "sha256": "2e1f448b100f17ed8dee27f291a91e11acd583940455aca7bfcc86f77e209bed",
         "test_type_mentions": []
       }
@@ -4750,8 +4817,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 4 - Complete project discovery and inventory",
-    "start": 890,
-    "end": 896,
+    "start": 892,
+    "end": 898,
     "id": "P2-4-X",
     "sha256": "8e0317d4ee94cc13280c71c5747f787cc1d3ac7dc8f163cd24becb6f398e9b60",
     "mandatory_if_applicable": true,
@@ -4759,36 +4826,36 @@
     "source_chunks": [
       {
         "id": "P2-4-X-C001",
-        "start": 891,
-        "end": 891,
+        "start": 893,
+        "end": 893,
         "sha256": "d6ffeb58c006823826d541a6bf9d50c0ddac893bc8b18dbacc41e10186c3d20b",
         "test_type_mentions": []
       },
       {
         "id": "P2-4-X-C002",
-        "start": 892,
-        "end": 892,
+        "start": 894,
+        "end": 894,
         "sha256": "336bbfd4535dad0049650e3f581afecace08209ad480d808e6c55fd17b279652",
         "test_type_mentions": []
       },
       {
         "id": "P2-4-X-C003",
-        "start": 893,
-        "end": 893,
+        "start": 895,
+        "end": 895,
         "sha256": "c16ef0f6fd9a160a3669e54b76ba534010450157c9b8e6fc305b9da55ee01bf5",
         "test_type_mentions": []
       },
       {
         "id": "P2-4-X-C004",
-        "start": 894,
-        "end": 894,
+        "start": 896,
+        "end": 896,
         "sha256": "9301ed9f10d079483a9a9cf5b56222d5c6c083dbac047f7603c2af03ca09bbcc",
         "test_type_mentions": []
       },
       {
         "id": "P2-4-X-C005",
-        "start": 895,
-        "end": 895,
+        "start": 897,
+        "end": 897,
         "sha256": "96024d3daab6809146eb664f8b396fbeefaa06a5c15b6204e84b29ddc4e50a3c",
         "test_type_mentions": []
       }
@@ -4797,8 +4864,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 5 - Exhaustive source code audit",
-    "start": 897,
-    "end": 903,
+    "start": 899,
+    "end": 905,
     "id": "P2-5-X",
     "sha256": "50ac53a000556b6509a57d93f73e9ddb527e0cce8fc03a91247a8530b2ba55b4",
     "mandatory_if_applicable": true,
@@ -4806,36 +4873,36 @@
     "source_chunks": [
       {
         "id": "P2-5-X-C001",
-        "start": 898,
-        "end": 898,
+        "start": 900,
+        "end": 900,
         "sha256": "90adfc5c398c6a3fa018c6312dcd33be0ad9316bfb3da9cc949397d3812d967e",
         "test_type_mentions": []
       },
       {
         "id": "P2-5-X-C002",
-        "start": 899,
-        "end": 899,
+        "start": 901,
+        "end": 901,
         "sha256": "6c902bcb4179d1f9d325961fc912a14ced7ed8cf91007ef86f4e1d571e5cad48",
         "test_type_mentions": []
       },
       {
         "id": "P2-5-X-C003",
-        "start": 900,
-        "end": 900,
+        "start": 902,
+        "end": 902,
         "sha256": "b4714e5e6e9cfa49052b37556cb0c88f9179f836d0c4b5be815d606a6133bae4",
         "test_type_mentions": []
       },
       {
         "id": "P2-5-X-C004",
-        "start": 901,
-        "end": 901,
+        "start": 903,
+        "end": 903,
         "sha256": "3821d0b9f8183e1a66e9f638279aafeb167f68e0c1113491af78d732518c7c30",
         "test_type_mentions": []
       },
       {
         "id": "P2-5-X-C005",
-        "start": 902,
-        "end": 902,
+        "start": 904,
+        "end": 904,
         "sha256": "5473462c14f0873a34766eeab9e369aca12e19da4473b43c5c3bf4b1488bc078",
         "test_type_mentions": []
       }
@@ -4844,8 +4911,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 6 - Software architecture and engineering assessment",
-    "start": 904,
-    "end": 910,
+    "start": 906,
+    "end": 912,
     "id": "P2-6-X",
     "sha256": "f58bd128c185215c6ee6f533ccb50772a10b5047faddc1a9cb70d8b225fdece3",
     "mandatory_if_applicable": true,
@@ -4853,36 +4920,36 @@
     "source_chunks": [
       {
         "id": "P2-6-X-C001",
-        "start": 905,
-        "end": 905,
+        "start": 907,
+        "end": 907,
         "sha256": "a511557514ad24f9f3fe2547a74d2915639e6a12216cd9c6b3398366b8659749",
         "test_type_mentions": []
       },
       {
         "id": "P2-6-X-C002",
-        "start": 906,
-        "end": 906,
+        "start": 908,
+        "end": 908,
         "sha256": "26b90087c8cadf78349278942f13c4a3ff3bb67161806c471df5577a4fd8f6b3",
         "test_type_mentions": []
       },
       {
         "id": "P2-6-X-C003",
-        "start": 907,
-        "end": 907,
+        "start": 909,
+        "end": 909,
         "sha256": "e60986ed4dff2a452faf6526116bc4f93c695043b6d433340e8e5eed337aa058",
         "test_type_mentions": []
       },
       {
         "id": "P2-6-X-C004",
-        "start": 908,
-        "end": 908,
+        "start": 910,
+        "end": 910,
         "sha256": "39c1da5357ae1f5f5ddeabfc50b0f14d9594cafb51f9a33a9baf992149c917a4",
         "test_type_mentions": []
       },
       {
         "id": "P2-6-X-C005",
-        "start": 909,
-        "end": 909,
+        "start": 911,
+        "end": 911,
         "sha256": "3621dd618d9a587ec748177eb5c44f789dbcfc42bcdf5d934d633ff9c2f2a876",
         "test_type_mentions": []
       }
@@ -4891,8 +4958,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 7 - Complete functional and business logic audit",
-    "start": 911,
-    "end": 917,
+    "start": 913,
+    "end": 919,
     "id": "P2-7-X",
     "sha256": "250fc1e131875516e43142ef3480848e957ea00d123493dbb476cba93a4a98dc",
     "mandatory_if_applicable": true,
@@ -4900,36 +4967,36 @@
     "source_chunks": [
       {
         "id": "P2-7-X-C001",
-        "start": 912,
-        "end": 912,
+        "start": 914,
+        "end": 914,
         "sha256": "e3236dec25529111df43b21bed727c57215c3d7459a34b8b9616bc5543b06716",
         "test_type_mentions": []
       },
       {
         "id": "P2-7-X-C002",
-        "start": 913,
-        "end": 913,
+        "start": 915,
+        "end": 915,
         "sha256": "8d1237dfdae4e52abeedc0bd25cebe15e0d051f2957e46533d1db3b58575c262",
         "test_type_mentions": []
       },
       {
         "id": "P2-7-X-C003",
-        "start": 914,
-        "end": 914,
+        "start": 916,
+        "end": 916,
         "sha256": "3a30b171e670eb8193dc25e2400b3801081af13a8f397e3dda5587e11cb93831",
         "test_type_mentions": []
       },
       {
         "id": "P2-7-X-C004",
-        "start": 915,
-        "end": 915,
+        "start": 917,
+        "end": 917,
         "sha256": "aa2109872318e1c2ca876a4e77f9c7aa4b68b6a927e7b562b55024599301bcc6",
         "test_type_mentions": []
       },
       {
         "id": "P2-7-X-C005",
-        "start": 916,
-        "end": 916,
+        "start": 918,
+        "end": 918,
         "sha256": "9cdbe17ed97ca6a819309c4b9854d55f8014b77ae2935477a8a8d4e1f16875ea",
         "test_type_mentions": []
       }
@@ -4938,8 +5005,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 8 - Frontend, website style, and UI/UX audit",
-    "start": 918,
-    "end": 924,
+    "start": 920,
+    "end": 926,
     "id": "P2-8-X",
     "sha256": "d7189c8a89cec3b07a5994ccfa9a9dd4943cea5b56a2c8ec53a3b6ca2735a065",
     "mandatory_if_applicable": true,
@@ -4947,36 +5014,36 @@
     "source_chunks": [
       {
         "id": "P2-8-X-C001",
-        "start": 919,
-        "end": 919,
+        "start": 921,
+        "end": 921,
         "sha256": "4ba1be9357580702ce8704b323089f0ed55a4621182aef51e59218cf912a4619",
         "test_type_mentions": []
       },
       {
         "id": "P2-8-X-C002",
-        "start": 920,
-        "end": 920,
+        "start": 922,
+        "end": 922,
         "sha256": "17ff1947973e3ef9a8a1eb321140ac5971f959e5d34be5849bbcb1a9b0a9e480",
         "test_type_mentions": []
       },
       {
         "id": "P2-8-X-C003",
-        "start": 921,
-        "end": 921,
+        "start": 923,
+        "end": 923,
         "sha256": "4c00a37d2f86f47a12fb556c13841334312f70d12e216e80b9d1729d38a2ca77",
         "test_type_mentions": []
       },
       {
         "id": "P2-8-X-C004",
-        "start": 922,
-        "end": 922,
+        "start": 924,
+        "end": 924,
         "sha256": "6ff4747b610a9d1c93585a9bb13355e0dd5d7ae1a7d824e06d45092e744de5e0",
         "test_type_mentions": []
       },
       {
         "id": "P2-8-X-C005",
-        "start": 923,
-        "end": 923,
+        "start": 925,
+        "end": 925,
         "sha256": "b6cdc98e2817f3d572704dfec3a9e775ef3a53a5d8141e117ddc51c0e98fd3e5",
         "test_type_mentions": []
       }
@@ -4985,8 +5052,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 9 - Responsive design and cross-device compatibility",
-    "start": 925,
-    "end": 931,
+    "start": 927,
+    "end": 933,
     "id": "P2-9-X",
     "sha256": "9124e09d8c7792d29e34103c87e2fe3389d24b7773581873b1732ea92ac8c8c6",
     "mandatory_if_applicable": true,
@@ -4994,36 +5061,36 @@
     "source_chunks": [
       {
         "id": "P2-9-X-C001",
-        "start": 926,
-        "end": 926,
+        "start": 928,
+        "end": 928,
         "sha256": "c0e1c2c9c4ae525f1400c31343323daaf945a4eeeab6e619fc79c8d5db34bad4",
         "test_type_mentions": []
       },
       {
         "id": "P2-9-X-C002",
-        "start": 927,
-        "end": 927,
+        "start": 929,
+        "end": 929,
         "sha256": "4c8b05d39c62ddf897729f497ca365afe5258cd414984c7839b38896c229c7fd",
         "test_type_mentions": []
       },
       {
         "id": "P2-9-X-C003",
-        "start": 928,
-        "end": 928,
+        "start": 930,
+        "end": 930,
         "sha256": "62fc1ade9c55229fc76e83ea68c93961d39ba0af3fa38a8be9fc29d420fa8b4f",
         "test_type_mentions": []
       },
       {
         "id": "P2-9-X-C004",
-        "start": 929,
-        "end": 929,
+        "start": 931,
+        "end": 931,
         "sha256": "af566767beb65eeabe04f2485e3edf81ddd4ab977ea7e00296c015ef33083ca7",
         "test_type_mentions": []
       },
       {
         "id": "P2-9-X-C005",
-        "start": 930,
-        "end": 930,
+        "start": 932,
+        "end": 932,
         "sha256": "1dff2d2c485be874aa5af12ed2d930bfe145bfd04a592c7d8949436c5e43eb4c",
         "test_type_mentions": []
       }
@@ -5032,8 +5099,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 10 - Accessibility audit",
-    "start": 932,
-    "end": 938,
+    "start": 934,
+    "end": 940,
     "id": "P2-10-X",
     "sha256": "717486f172d22d1f7b0325b6c794e65fb7036803d90e1512b07cf2171b7eabac",
     "mandatory_if_applicable": true,
@@ -5041,36 +5108,36 @@
     "source_chunks": [
       {
         "id": "P2-10-X-C001",
-        "start": 933,
-        "end": 933,
+        "start": 935,
+        "end": 935,
         "sha256": "82a0baf8566ef81929f2722fee49fcf218b2287350c96dcf932a2f316510da2a",
         "test_type_mentions": []
       },
       {
         "id": "P2-10-X-C002",
-        "start": 934,
-        "end": 934,
+        "start": 936,
+        "end": 936,
         "sha256": "fc591f03da3cd3eb653c8af14bb9782592ecc0571a4df27f2ca87f8cf6617f99",
         "test_type_mentions": []
       },
       {
         "id": "P2-10-X-C003",
-        "start": 935,
-        "end": 935,
+        "start": 937,
+        "end": 937,
         "sha256": "e309a8996acc0bbd3b54783efaf1a4bc53ec9c37d59753a2fdfaf64048f7edf5",
         "test_type_mentions": []
       },
       {
         "id": "P2-10-X-C004",
-        "start": 936,
-        "end": 936,
+        "start": 938,
+        "end": 938,
         "sha256": "b4305a468c0c7d5831114a3f9592e0806859d246c0835a6af3d5d28abc4a5515",
         "test_type_mentions": []
       },
       {
         "id": "P2-10-X-C005",
-        "start": 937,
-        "end": 937,
+        "start": 939,
+        "end": 939,
         "sha256": "2b0ac937c76142926b9b6fe7821ee533a95b94bd18d3ae8e0f1b59bb7c49ea4f",
         "test_type_mentions": []
       }
@@ -5079,8 +5146,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 11 - Text, content, language, and branding audit",
-    "start": 939,
-    "end": 945,
+    "start": 941,
+    "end": 947,
     "id": "P2-11-X",
     "sha256": "7392ccedf455127aa5f3a3bbf87f094e0f0c1120842cd15d34e733155d079be1",
     "mandatory_if_applicable": true,
@@ -5088,36 +5155,36 @@
     "source_chunks": [
       {
         "id": "P2-11-X-C001",
-        "start": 940,
-        "end": 940,
+        "start": 942,
+        "end": 942,
         "sha256": "3f7afa7ff6994aab1ade0066aeb920e7763b2bb1411461ca26ac20528b911699",
         "test_type_mentions": []
       },
       {
         "id": "P2-11-X-C002",
-        "start": 941,
-        "end": 941,
+        "start": 943,
+        "end": 943,
         "sha256": "4ac9ddb995d5267292ec3b116815cb8abc0eb0ca0587f3248519bbef6e02e2a7",
         "test_type_mentions": []
       },
       {
         "id": "P2-11-X-C003",
-        "start": 942,
-        "end": 942,
+        "start": 944,
+        "end": 944,
         "sha256": "c7615e586b97bb4eb0a32e1ed491ba349c165f27d20d4a9a59bde8066483ddae",
         "test_type_mentions": []
       },
       {
         "id": "P2-11-X-C004",
-        "start": 943,
-        "end": 943,
+        "start": 945,
+        "end": 945,
         "sha256": "956ed0cced54686a7bc62cd97c33f538aa1b859877cf16d3524673e99ebf6a36",
         "test_type_mentions": []
       },
       {
         "id": "P2-11-X-C005",
-        "start": 944,
-        "end": 944,
+        "start": 946,
+        "end": 946,
         "sha256": "ddf9d270c0929979732cc1d9fd9b2aca8378bf7a5e40e2e3bf960c10d4f0ba25",
         "test_type_mentions": []
       }
@@ -5126,8 +5193,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 12 - Complete administrative panel audit",
-    "start": 946,
-    "end": 952,
+    "start": 948,
+    "end": 954,
     "id": "P2-12-X",
     "sha256": "e581e248d52e8e8804de3fffe9654a234d669ccc58830a657529231a7c06b276",
     "mandatory_if_applicable": true,
@@ -5135,36 +5202,36 @@
     "source_chunks": [
       {
         "id": "P2-12-X-C001",
-        "start": 947,
-        "end": 947,
+        "start": 949,
+        "end": 949,
         "sha256": "82143cdbdc9a061d9f93d1027c8bd4dab134a69cf61c1e8530d93f34ca9d27c3",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-X-C002",
-        "start": 948,
-        "end": 948,
+        "start": 950,
+        "end": 950,
         "sha256": "9a5dca1d9f50025133b0b6306de8d1893ad36c819639b4284d7b25ae57fe602b",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-X-C003",
-        "start": 949,
-        "end": 949,
+        "start": 951,
+        "end": 951,
         "sha256": "c0ca29624505b4cdc6492205bcc23f24ac939e152d2d82197c64b7fd63e17238",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-X-C004",
-        "start": 950,
-        "end": 950,
+        "start": 952,
+        "end": 952,
         "sha256": "98895a2954c46cd9c7d5256bc8709ed531ff809680552afd2fbd6bf4702591a6",
         "test_type_mentions": []
       },
       {
         "id": "P2-12-X-C005",
-        "start": 951,
-        "end": 951,
+        "start": 953,
+        "end": 953,
         "sha256": "2d0f4897ec545e0a69e65d98af144d3b2414cd4e9afdac60e2113897d468e29e",
         "test_type_mentions": []
       }
@@ -5173,8 +5240,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 13 - Complete cybersecurity audit",
-    "start": 953,
-    "end": 959,
+    "start": 955,
+    "end": 961,
     "id": "P2-13-X",
     "sha256": "cb5887681ca23f1d8c3c12dd7325cfb301330cb76c8568c8d75d570095a4db68",
     "mandatory_if_applicable": true,
@@ -5182,36 +5249,36 @@
     "source_chunks": [
       {
         "id": "P2-13-X-C001",
-        "start": 954,
-        "end": 954,
+        "start": 956,
+        "end": 956,
         "sha256": "515398de0fef275ede7db6aa134597f169f06ce88e69f4f61f5ff46e30ad923b",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-X-C002",
-        "start": 955,
-        "end": 955,
+        "start": 957,
+        "end": 957,
         "sha256": "0718104bb8dc1c9bdb51769b09379b8bbb8c10d733654bca04344b5f167b7290",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-X-C003",
-        "start": 956,
-        "end": 956,
+        "start": 958,
+        "end": 958,
         "sha256": "bbd7b7b0a252aa52b9d47cd4d653d6d7592725602f628981ac6548a8ca50792b",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-X-C004",
-        "start": 957,
-        "end": 957,
+        "start": 959,
+        "end": 959,
         "sha256": "fea1e1d63f1f2dd6e6eb73ce40d223a85cdd9f6b6f36344694cbac6d781f4188",
         "test_type_mentions": []
       },
       {
         "id": "P2-13-X-C005",
-        "start": 958,
-        "end": 958,
+        "start": 960,
+        "end": 960,
         "sha256": "c3d175e2c05bc857330d17f25a66850a4ef06162459ed273dd51de4b1af2975a",
         "test_type_mentions": []
       }
@@ -5220,8 +5287,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 14 - Database, data storage, and data integrity audit",
-    "start": 960,
-    "end": 966,
+    "start": 962,
+    "end": 968,
     "id": "P2-14-X",
     "sha256": "cd5aaa22000ca98bd777ab240bca6e9b0c4c955a972ef8d1e7b5d2aa132bf8fd",
     "mandatory_if_applicable": true,
@@ -5229,36 +5296,36 @@
     "source_chunks": [
       {
         "id": "P2-14-X-C001",
-        "start": 961,
-        "end": 961,
+        "start": 963,
+        "end": 963,
         "sha256": "ac9e398f7bdbb318f666922fbcd8487dac48286e2927a1f34f4e3d15572c56a8",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-X-C002",
-        "start": 962,
-        "end": 962,
+        "start": 964,
+        "end": 964,
         "sha256": "4885201b572cf889166be043bf9df4757b15d1cc6d17e42c29fefb28c2532fbc",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-X-C003",
-        "start": 963,
-        "end": 963,
+        "start": 965,
+        "end": 965,
         "sha256": "1ed27083beaf0c302e7beb7db85dd44be1c0f37364b2a7708467ed9fbfcaca68",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-X-C004",
-        "start": 964,
-        "end": 964,
+        "start": 966,
+        "end": 966,
         "sha256": "1542af7ccd1831f7a121f5123ddefec612ca16004100bb7ccd71e16bde38fd8c",
         "test_type_mentions": []
       },
       {
         "id": "P2-14-X-C005",
-        "start": 965,
-        "end": 965,
+        "start": 967,
+        "end": 967,
         "sha256": "15310655afd1828d93814df9c6435b60e2ba0e65e26d95d086c8709161e2af45",
         "test_type_mentions": []
       }
@@ -5267,8 +5334,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 15 - Backup, disaster recovery, and business continuity",
-    "start": 967,
-    "end": 973,
+    "start": 969,
+    "end": 975,
     "id": "P2-15-X",
     "sha256": "770dbf808a370b5d2104116e0723b8f0e4498cf450ce633758a0b939d8b7c360",
     "mandatory_if_applicable": true,
@@ -5276,36 +5343,36 @@
     "source_chunks": [
       {
         "id": "P2-15-X-C001",
-        "start": 968,
-        "end": 968,
+        "start": 970,
+        "end": 970,
         "sha256": "2634d66dec197d2ec1d1bdb35f8c1406c42ee4e2ff71c757dad835880e19b092",
         "test_type_mentions": []
       },
       {
         "id": "P2-15-X-C002",
-        "start": 969,
-        "end": 969,
+        "start": 971,
+        "end": 971,
         "sha256": "4f5c3b2a8d76c35c9f860f2cc718be930cdcca58d402f26f96c17b4cb548dd81",
         "test_type_mentions": []
       },
       {
         "id": "P2-15-X-C003",
-        "start": 970,
-        "end": 970,
+        "start": 972,
+        "end": 972,
         "sha256": "4f77dced2a915b2d4e29b4b862494a51dc18440030118028f99c23d83e738369",
         "test_type_mentions": []
       },
       {
         "id": "P2-15-X-C004",
-        "start": 971,
-        "end": 971,
+        "start": 973,
+        "end": 973,
         "sha256": "3f5f7dd91adc6a9b52dece4aec9c820e09f9e3e151ef48ef2729a3b3371c1b5c",
         "test_type_mentions": []
       },
       {
         "id": "P2-15-X-C005",
-        "start": 972,
-        "end": 972,
+        "start": 974,
+        "end": 974,
         "sha256": "409a58dec17f2bd6000f943c4f11262a27439d5b8c5db3ffca867f350ed6608c",
         "test_type_mentions": []
       }
@@ -5314,8 +5381,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 16 - Email, notifications, and communication systems",
-    "start": 974,
-    "end": 980,
+    "start": 976,
+    "end": 982,
     "id": "P2-16-X",
     "sha256": "0d4cfa803ccd683721fd9c32d5067c1c971a8cfe56765581e336eee7ab35901e",
     "mandatory_if_applicable": true,
@@ -5323,36 +5390,36 @@
     "source_chunks": [
       {
         "id": "P2-16-X-C001",
-        "start": 975,
-        "end": 975,
+        "start": 977,
+        "end": 977,
         "sha256": "4a796bab739cf58291d68550f75d174dee98680175de288e30608ba110621743",
         "test_type_mentions": []
       },
       {
         "id": "P2-16-X-C002",
-        "start": 976,
-        "end": 976,
+        "start": 978,
+        "end": 978,
         "sha256": "305d83a874fb334cf695dea65c975fe3bde9d4b4bf1a39f40e0f0bd80bf720a7",
         "test_type_mentions": []
       },
       {
         "id": "P2-16-X-C003",
-        "start": 977,
-        "end": 977,
+        "start": 979,
+        "end": 979,
         "sha256": "8bb77f8cfae05f98bb18ba07351b44c28f8b4768784541bbdbab0aca6d930643",
         "test_type_mentions": []
       },
       {
         "id": "P2-16-X-C004",
-        "start": 978,
-        "end": 978,
+        "start": 980,
+        "end": 980,
         "sha256": "3ac73c4875016dac2bcd9b9e901db2648dfbd146db7a706f3e55f1cf56d88abe",
         "test_type_mentions": []
       },
       {
         "id": "P2-16-X-C005",
-        "start": 979,
-        "end": 979,
+        "start": 981,
+        "end": 981,
         "sha256": "7898aed5a69e27d6b0034d3c2278d7f9ac647e6fd37586bae5a69bd08b551b6d",
         "test_type_mentions": []
       }
@@ -5361,8 +5428,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 17 - Performance and resource optimization",
-    "start": 981,
-    "end": 987,
+    "start": 983,
+    "end": 989,
     "id": "P2-17-X",
     "sha256": "9a86b5b52e63f355a7bb5bc429fd7ae208cfd9db27d956b9705a49af6d791a82",
     "mandatory_if_applicable": true,
@@ -5370,36 +5437,36 @@
     "source_chunks": [
       {
         "id": "P2-17-X-C001",
-        "start": 982,
-        "end": 982,
+        "start": 984,
+        "end": 984,
         "sha256": "aba94e1708217f6984e01c4bb1526b8b521bdb92b83813445e9b767786ae8d34",
         "test_type_mentions": []
       },
       {
         "id": "P2-17-X-C002",
-        "start": 983,
-        "end": 983,
+        "start": 985,
+        "end": 985,
         "sha256": "394959162bab35a6ea625ce621d2362156cdfcd27a257c9f8bbd5d21f6cdd476",
         "test_type_mentions": []
       },
       {
         "id": "P2-17-X-C003",
-        "start": 984,
-        "end": 984,
+        "start": 986,
+        "end": 986,
         "sha256": "d0b9b81bb6b61200aff4eea2be554fb67317bb4325f953c4453c70647defa124",
         "test_type_mentions": []
       },
       {
         "id": "P2-17-X-C004",
-        "start": 985,
-        "end": 985,
+        "start": 987,
+        "end": 987,
         "sha256": "3f932b856b9683565eef152f7eecad923b86bd0e79ea23d801487bf5020e43b1",
         "test_type_mentions": []
       },
       {
         "id": "P2-17-X-C005",
-        "start": 986,
-        "end": 986,
+        "start": 988,
+        "end": 988,
         "sha256": "ee13bd6c973ce2469cf39c2b0ad533157cada2483b792b141b8cfe2152c6202e",
         "test_type_mentions": []
       }
@@ -5408,8 +5475,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 18 - Reliability, monitoring, logging, and observability",
-    "start": 988,
-    "end": 994,
+    "start": 990,
+    "end": 996,
     "id": "P2-18-X",
     "sha256": "921332cb833c2a7e06c65bff5d3f704fbe70ad7780efd7c3371d669f9f0cbf5c",
     "mandatory_if_applicable": true,
@@ -5417,36 +5484,36 @@
     "source_chunks": [
       {
         "id": "P2-18-X-C001",
-        "start": 989,
-        "end": 989,
+        "start": 991,
+        "end": 991,
         "sha256": "937e52fabb711f55a0190312546a154efdc8f23f51c481f7ba89cf621492e9a4",
         "test_type_mentions": []
       },
       {
         "id": "P2-18-X-C002",
-        "start": 990,
-        "end": 990,
+        "start": 992,
+        "end": 992,
         "sha256": "26997c14e6aaba464633c0519100dc52278f7b72198cb3cc343e44caf59dbc8a",
         "test_type_mentions": []
       },
       {
         "id": "P2-18-X-C003",
-        "start": 991,
-        "end": 991,
+        "start": 993,
+        "end": 993,
         "sha256": "02b51768bbaa32da1adb195caf69e8605d87077b0a530e8f3554366185dcb340",
         "test_type_mentions": []
       },
       {
         "id": "P2-18-X-C004",
-        "start": 992,
-        "end": 992,
+        "start": 994,
+        "end": 994,
         "sha256": "8f89382e9734344ff0fba0ea8c6681f0f4071bea098f6f872575d93a072e765c",
         "test_type_mentions": []
       },
       {
         "id": "P2-18-X-C005",
-        "start": 993,
-        "end": 993,
+        "start": 995,
+        "end": 995,
         "sha256": "c7f9574ae4969960a9b1366597cdbc0c8f709ee0d646ecbe582e50cd26462644",
         "test_type_mentions": []
       }
@@ -5455,8 +5522,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 19 - Background jobs, scheduled tasks, and automation",
-    "start": 995,
-    "end": 1001,
+    "start": 997,
+    "end": 1003,
     "id": "P2-19-X",
     "sha256": "f3302d7d440c0f6e569095a6504d6467936938ede13a2688626142a70a92941d",
     "mandatory_if_applicable": true,
@@ -5464,36 +5531,36 @@
     "source_chunks": [
       {
         "id": "P2-19-X-C001",
-        "start": 996,
-        "end": 996,
+        "start": 998,
+        "end": 998,
         "sha256": "2bc840bed556610a256aec70de9983ac82c591b079d368b8042f9f8cd0ebc19e",
         "test_type_mentions": []
       },
       {
         "id": "P2-19-X-C002",
-        "start": 997,
-        "end": 997,
+        "start": 999,
+        "end": 999,
         "sha256": "e501dc8758554a3ec164d90266f2fec3802dd60ba2031221b28c59fc16170489",
         "test_type_mentions": []
       },
       {
         "id": "P2-19-X-C003",
-        "start": 998,
-        "end": 998,
+        "start": 1000,
+        "end": 1000,
         "sha256": "60935383d24bb8a51c6233ec68e2ee2283856aa42549bdd3ed9453e25ceb4028",
         "test_type_mentions": []
       },
       {
         "id": "P2-19-X-C004",
-        "start": 999,
-        "end": 999,
+        "start": 1001,
+        "end": 1001,
         "sha256": "54ea6bed54addbea0f9e31d0248f5290d9ffd8c0d835b4b91a6046906ad3d72a",
         "test_type_mentions": []
       },
       {
         "id": "P2-19-X-C005",
-        "start": 1000,
-        "end": 1000,
+        "start": 1002,
+        "end": 1002,
         "sha256": "e80ac47a74ca4004b06e202aee0c541399216e624bb4876baa56bef528aedbd6",
         "test_type_mentions": []
       }
@@ -5502,8 +5569,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 20 - Deployment, CI/CD, and environment management",
-    "start": 1002,
-    "end": 1008,
+    "start": 1004,
+    "end": 1010,
     "id": "P2-20-X",
     "sha256": "ebe678d5a3a107ea09f780ecd09b0f7c1e55e5cc9ac137eef594e0801a80e0d2",
     "mandatory_if_applicable": true,
@@ -5511,36 +5578,36 @@
     "source_chunks": [
       {
         "id": "P2-20-X-C001",
-        "start": 1003,
-        "end": 1003,
+        "start": 1005,
+        "end": 1005,
         "sha256": "644d58c56d21128a4fdb2c325e7e654e5c12497824baefc27bf93f355f9b9df2",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-X-C002",
-        "start": 1004,
-        "end": 1004,
+        "start": 1006,
+        "end": 1006,
         "sha256": "7f4e4d2c7d7ef15c26937faf7db1d942383ccdbf99e4c92b6be7a77d0984319f",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-X-C003",
-        "start": 1005,
-        "end": 1005,
+        "start": 1007,
+        "end": 1007,
         "sha256": "bbaa667de34d72dfe662f3d83aa9170ca89f570f571eb0556859694f1882d896",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-X-C004",
-        "start": 1006,
-        "end": 1006,
+        "start": 1008,
+        "end": 1008,
         "sha256": "89f9e87c5372157b504ba60057e2d6ed1fa92ee221081a96a0d81c689d159e00",
         "test_type_mentions": []
       },
       {
         "id": "P2-20-X-C005",
-        "start": 1007,
-        "end": 1007,
+        "start": 1009,
+        "end": 1009,
         "sha256": "3ddfc28e2c69f9159ef3f42916f45d2dac8aac64a6a10dc84253d58a3f7ed880",
         "test_type_mentions": []
       }
@@ -5549,8 +5616,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 21 - Domain, DNS, SSL, and public availability",
-    "start": 1009,
-    "end": 1015,
+    "start": 1011,
+    "end": 1017,
     "id": "P2-21-X",
     "sha256": "fb54f9182ffe452eb7356605dbefd35480ab0bf3d122ddf05e4bca00456c463a",
     "mandatory_if_applicable": true,
@@ -5558,36 +5625,36 @@
     "source_chunks": [
       {
         "id": "P2-21-X-C001",
-        "start": 1010,
-        "end": 1010,
+        "start": 1012,
+        "end": 1012,
         "sha256": "b4ed90417dc2947fb270109ba90c91c3b7fa0c73a6394e87db1ed5fc7bc841e5",
         "test_type_mentions": []
       },
       {
         "id": "P2-21-X-C002",
-        "start": 1011,
-        "end": 1011,
+        "start": 1013,
+        "end": 1013,
         "sha256": "0a63be4dc1f7753be1d98328819a512046669234715d4f84afbf9eb28e1dc6a8",
         "test_type_mentions": []
       },
       {
         "id": "P2-21-X-C003",
-        "start": 1012,
-        "end": 1012,
+        "start": 1014,
+        "end": 1014,
         "sha256": "965a16dc83ce73a49571e473f11bde3840b79c8e9985e2d3e811b67859d803bc",
         "test_type_mentions": []
       },
       {
         "id": "P2-21-X-C004",
-        "start": 1013,
-        "end": 1013,
+        "start": 1015,
+        "end": 1015,
         "sha256": "b162b8ab6e3f7a03946d455d043863e8e7f876df98fea0dd4acf9c347520cdda",
         "test_type_mentions": []
       },
       {
         "id": "P2-21-X-C005",
-        "start": 1014,
-        "end": 1014,
+        "start": 1016,
+        "end": 1016,
         "sha256": "eabccdde660d60010f11652c98c6a93b8f5e617185f89264154e642fb61ee75b",
         "test_type_mentions": []
       }
@@ -5596,45 +5663,45 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 22 - SEO, discoverability, and public presentation",
-    "start": 1016,
-    "end": 1022,
+    "start": 1018,
+    "end": 1024,
     "id": "P2-22-X",
-    "sha256": "7fafb79c51e086c911e7e39029768673db3a98896600c2952f2a4e9cac5dff6c",
+    "sha256": "a8c0714aad5db6f67d81c760e036120a9cbfab9f758bc7bd5e4badfa108a9e53",
     "mandatory_if_applicable": true,
     "source_required": true,
     "source_chunks": [
       {
         "id": "P2-22-X-C001",
-        "start": 1017,
-        "end": 1017,
+        "start": 1019,
+        "end": 1019,
         "sha256": "e20a6be520d486c1dc8ab4a710c7d122b03dae4e3607adb5afc00a7beace0a01",
         "test_type_mentions": []
       },
       {
         "id": "P2-22-X-C002",
-        "start": 1018,
-        "end": 1018,
+        "start": 1020,
+        "end": 1020,
         "sha256": "7934aa95ca072783d2de4a158554d47d869c1209e951cfe0622ba50158f262e8",
         "test_type_mentions": []
       },
       {
         "id": "P2-22-X-C003",
-        "start": 1019,
-        "end": 1019,
+        "start": 1021,
+        "end": 1021,
         "sha256": "ab84373bc6fc183a5c4ff5da403134c3112c0efc74bbe0b5d313fb5ede38ab15",
         "test_type_mentions": []
       },
       {
         "id": "P2-22-X-C004",
-        "start": 1020,
-        "end": 1020,
-        "sha256": "94137e1be5624a62de6b8c8761d6575ec8e6007f09afb35fa10f30d50d915310",
+        "start": 1022,
+        "end": 1022,
+        "sha256": "ac1d258c7f3c69a0527471d22412e3f966222ce4f3ba96d161bfbd2ba56323d4",
         "test_type_mentions": []
       },
       {
         "id": "P2-22-X-C005",
-        "start": 1021,
-        "end": 1021,
+        "start": 1023,
+        "end": 1023,
         "sha256": "2c20c664d9bb35c92faa40ad082bd0ad9beca8c0347fa5c6c11e0e823b2cf985",
         "test_type_mentions": []
       }
@@ -5643,8 +5710,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 23 - Privacy, legal, compliance, and commercial readiness",
-    "start": 1023,
-    "end": 1029,
+    "start": 1025,
+    "end": 1031,
     "id": "P2-23-X",
     "sha256": "22fb933ae6cdf2e8ff3fa82b93c77979a07364df69a80479b7c516d780a1bec1",
     "mandatory_if_applicable": true,
@@ -5652,36 +5719,36 @@
     "source_chunks": [
       {
         "id": "P2-23-X-C001",
-        "start": 1024,
-        "end": 1024,
+        "start": 1026,
+        "end": 1026,
         "sha256": "ad544d94a0c905fafa8f9e2ea0d0aff82220b3a0f8cc5bcd10c13f0b2edbf66f",
         "test_type_mentions": []
       },
       {
         "id": "P2-23-X-C002",
-        "start": 1025,
-        "end": 1025,
+        "start": 1027,
+        "end": 1027,
         "sha256": "22484afa46a74a235e506e0b627cd9f47f463e68626a7fa80dafea6f1afd813c",
         "test_type_mentions": []
       },
       {
         "id": "P2-23-X-C003",
-        "start": 1026,
-        "end": 1026,
+        "start": 1028,
+        "end": 1028,
         "sha256": "a606a68ded1f391caf1d8b3bc84a7fe3b0d749edd9a3a2b5f0c1337c346a4b36",
         "test_type_mentions": []
       },
       {
         "id": "P2-23-X-C004",
-        "start": 1027,
-        "end": 1027,
+        "start": 1029,
+        "end": 1029,
         "sha256": "eaf81034ac2e49be7804d7344212e558ee03e5c70a5143f18b11b90db449ea6e",
         "test_type_mentions": []
       },
       {
         "id": "P2-23-X-C005",
-        "start": 1028,
-        "end": 1028,
+        "start": 1030,
+        "end": 1030,
         "sha256": "6a2fa5e2f524e105941dec6f36ff8b3508fc1fcc24d39e14e9b20915b4f79447",
         "test_type_mentions": []
       }
@@ -5690,8 +5757,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 24 - Payment, billing, subscription, and financial workflows",
-    "start": 1030,
-    "end": 1036,
+    "start": 1032,
+    "end": 1038,
     "id": "P2-24-X",
     "sha256": "7723fa245c6957119d06bda65a935a252e29c81688885781ce53f096205439ff",
     "mandatory_if_applicable": true,
@@ -5699,36 +5766,36 @@
     "source_chunks": [
       {
         "id": "P2-24-X-C001",
-        "start": 1031,
-        "end": 1031,
+        "start": 1033,
+        "end": 1033,
         "sha256": "c9eeada15337be267910cee24d27fcfb083bded280c4f05e04fa3622712bca83",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-X-C002",
-        "start": 1032,
-        "end": 1032,
+        "start": 1034,
+        "end": 1034,
         "sha256": "fd2b2a0b6a540ccab5700b67ddb0d9828e7f549862801f872ddd1f7c24ffe4f3",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-X-C003",
-        "start": 1033,
-        "end": 1033,
+        "start": 1035,
+        "end": 1035,
         "sha256": "8eafe9a6760d05894337f9855089797866801a36047a6ea8f15ed0d9741d9f3c",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-X-C004",
-        "start": 1034,
-        "end": 1034,
+        "start": 1036,
+        "end": 1036,
         "sha256": "0800fa89f6566335fda2458af2ab6d750de0d32e13bb1a639efad1bd64909a17",
         "test_type_mentions": []
       },
       {
         "id": "P2-24-X-C005",
-        "start": 1035,
-        "end": 1035,
+        "start": 1037,
+        "end": 1037,
         "sha256": "cafc34147fad6507745abca197916b318f09520007972d9e3416b5537d45245a",
         "test_type_mentions": []
       }
@@ -5737,8 +5804,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 25 - AI features and intelligent automation",
-    "start": 1037,
-    "end": 1043,
+    "start": 1039,
+    "end": 1045,
     "id": "P2-25-X",
     "sha256": "82a2a06fc27ae7a47e325e64b11ea3b75a9798f908b6499a45ebafc9cdde02b3",
     "mandatory_if_applicable": true,
@@ -5746,36 +5813,36 @@
     "source_chunks": [
       {
         "id": "P2-25-X-C001",
-        "start": 1038,
-        "end": 1038,
+        "start": 1040,
+        "end": 1040,
         "sha256": "ca550cb0660db0ff6f712d3b833a2c78fd8627b9c6765b8ec26dd94e31bb6f8d",
         "test_type_mentions": []
       },
       {
         "id": "P2-25-X-C002",
-        "start": 1039,
-        "end": 1039,
+        "start": 1041,
+        "end": 1041,
         "sha256": "7d27fd505d966f6cfe79d0e6eb169ea157688ff330a6459eaf1f1d198720bec2",
         "test_type_mentions": []
       },
       {
         "id": "P2-25-X-C003",
-        "start": 1040,
-        "end": 1040,
+        "start": 1042,
+        "end": 1042,
         "sha256": "f2da2b28f8a1278ba589af05252ce6887884c9a4fdf893641a223074cca2d7cf",
         "test_type_mentions": []
       },
       {
         "id": "P2-25-X-C004",
-        "start": 1041,
-        "end": 1041,
+        "start": 1043,
+        "end": 1043,
         "sha256": "91fe1f4fe02cf3af0294ba157c365ff944f782037daf4bb9d048c79ccb9f5a32",
         "test_type_mentions": []
       },
       {
         "id": "P2-25-X-C005",
-        "start": 1042,
-        "end": 1042,
+        "start": 1044,
+        "end": 1044,
         "sha256": "03ccf298c021cb0fe166a4210ae62b5b4df4ce51ada6e46bdfbe337b1d63b703",
         "test_type_mentions": []
       }
@@ -5784,8 +5851,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 26 - Testing and quality assurance",
-    "start": 1044,
-    "end": 1050,
+    "start": 1046,
+    "end": 1052,
     "id": "P2-26-X",
     "sha256": "da899ae7ec38a46aca5da74f697ccc585842c722d36b21f76ccf6bcd8ab026f6",
     "mandatory_if_applicable": true,
@@ -5793,36 +5860,36 @@
     "source_chunks": [
       {
         "id": "P2-26-X-C001",
-        "start": 1045,
-        "end": 1045,
+        "start": 1047,
+        "end": 1047,
         "sha256": "03ba5d672893d810c21016ec7c53bcab0c8f81183ef04e29ed23908bcd2ed983",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-X-C002",
-        "start": 1046,
-        "end": 1046,
+        "start": 1048,
+        "end": 1048,
         "sha256": "9c15e26b02a181628dd8dd719c87c7e80705462e3e86ce3cb03c604f46720030",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-X-C003",
-        "start": 1047,
-        "end": 1047,
+        "start": 1049,
+        "end": 1049,
         "sha256": "8b1463dd1017c395e1187e6bf301cf6be9cb80720667623591fab8f51897d215",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-X-C004",
-        "start": 1048,
-        "end": 1048,
+        "start": 1050,
+        "end": 1050,
         "sha256": "20fe7e529a7a5c26a6c862d980adc3042ae1f56d3092c9f198a424b92ea9d247",
         "test_type_mentions": []
       },
       {
         "id": "P2-26-X-C005",
-        "start": 1049,
-        "end": 1049,
+        "start": 1051,
+        "end": 1051,
         "sha256": "cb6433111accc51185d5bf29d1864cff215afb10ffbd93c90dd5340b76f6267d",
         "test_type_mentions": []
       }
@@ -5831,8 +5898,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 27 - Documentation and long-term maintainability",
-    "start": 1051,
-    "end": 1057,
+    "start": 1053,
+    "end": 1059,
     "id": "P2-27-X",
     "sha256": "8ab6ab7fc878d36da811988fdec20b0712bec993aaa2b3ed9e4c03a0d9a8bf81",
     "mandatory_if_applicable": true,
@@ -5840,36 +5907,36 @@
     "source_chunks": [
       {
         "id": "P2-27-X-C001",
-        "start": 1052,
-        "end": 1052,
+        "start": 1054,
+        "end": 1054,
         "sha256": "3f502499bfd5df091799fb4ab9789ac1d0e89fc2ac7d3aa73cbac9536c3d9220",
         "test_type_mentions": []
       },
       {
         "id": "P2-27-X-C002",
-        "start": 1053,
-        "end": 1053,
+        "start": 1055,
+        "end": 1055,
         "sha256": "3b153a17aec93854dbe8404f9257511a3e929671fb7a7e7c45235086c9cc3a45",
         "test_type_mentions": []
       },
       {
         "id": "P2-27-X-C003",
-        "start": 1054,
-        "end": 1054,
+        "start": 1056,
+        "end": 1056,
         "sha256": "4d535a45874ff684b812ba550e75fe9a96178ef58927299993e7a9f1ec1e029c",
         "test_type_mentions": []
       },
       {
         "id": "P2-27-X-C004",
-        "start": 1055,
-        "end": 1055,
+        "start": 1057,
+        "end": 1057,
         "sha256": "3d7dd1d14150111f9ca2e66f9f9b4f49eea435c024f56057bf98f23c34ab05b1",
         "test_type_mentions": []
       },
       {
         "id": "P2-27-X-C005",
-        "start": 1056,
-        "end": 1056,
+        "start": 1058,
+        "end": 1058,
         "sha256": "69b6a9dc24a2ebbe6e570b5fe571ccb5be4ba2642fc00a96f0f16f13a623c9d5",
         "test_type_mentions": []
       }
@@ -5878,8 +5945,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 28 - Cost, efficiency, and resource waste",
-    "start": 1058,
-    "end": 1064,
+    "start": 1060,
+    "end": 1066,
     "id": "P2-28-X",
     "sha256": "4661325050269aa6ee35c0fcd826aa5e128a22a14a6c026ac28ca3f3d62fdaab",
     "mandatory_if_applicable": true,
@@ -5887,36 +5954,36 @@
     "source_chunks": [
       {
         "id": "P2-28-X-C001",
-        "start": 1059,
-        "end": 1059,
+        "start": 1061,
+        "end": 1061,
         "sha256": "1676b2e45850276a563b75cc433177a528fdc2692e0f2545092b660cfbd613ff",
         "test_type_mentions": []
       },
       {
         "id": "P2-28-X-C002",
-        "start": 1060,
-        "end": 1060,
+        "start": 1062,
+        "end": 1062,
         "sha256": "aed45fb138ca19fe7faab7ea7efdc2abead08c73d0ee9aabe02424a5d0828f74",
         "test_type_mentions": []
       },
       {
         "id": "P2-28-X-C003",
-        "start": 1061,
-        "end": 1061,
+        "start": 1063,
+        "end": 1063,
         "sha256": "51f52d72c1665863c6d48aec65644229518b5f0e866c0254b53c4a79b28bbcfb",
         "test_type_mentions": []
       },
       {
         "id": "P2-28-X-C004",
-        "start": 1062,
-        "end": 1062,
+        "start": 1064,
+        "end": 1064,
         "sha256": "f87dd9fcc91b32e1a1a5476f6f49b188c4907cb74445dc3ae2fa8b81761b3f5f",
         "test_type_mentions": []
       },
       {
         "id": "P2-28-X-C005",
-        "start": 1063,
-        "end": 1063,
+        "start": 1065,
+        "end": 1065,
         "sha256": "e9eb5a5039a777e2a5f0a55e41ee74111014d4a6d0e48829b86112719b2d4da6",
         "test_type_mentions": []
       }
@@ -5925,8 +5992,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 29 - Product completeness and missing features",
-    "start": 1065,
-    "end": 1071,
+    "start": 1067,
+    "end": 1073,
     "id": "P2-29-X",
     "sha256": "346c51b0102d5fdcd6539c6bdad042581030c68216d0203207c6d54edc945538",
     "mandatory_if_applicable": true,
@@ -5934,36 +6001,36 @@
     "source_chunks": [
       {
         "id": "P2-29-X-C001",
-        "start": 1066,
-        "end": 1066,
+        "start": 1068,
+        "end": 1068,
         "sha256": "397f9ef29536aa1b25164a332f01d755e87a2362685e2086ce2532e1beddc1ba",
         "test_type_mentions": []
       },
       {
         "id": "P2-29-X-C002",
-        "start": 1067,
-        "end": 1067,
+        "start": 1069,
+        "end": 1069,
         "sha256": "22bb09fd0b61ecb20e12f55ff2e0937a6f7cfbae6c76f75bdba5c252deb83f4e",
         "test_type_mentions": []
       },
       {
         "id": "P2-29-X-C003",
-        "start": 1068,
-        "end": 1068,
+        "start": 1070,
+        "end": 1070,
         "sha256": "638276a8acc2ef96eefd93f85f2627f1bfbbdf3289238fe6eea1f758a400f659",
         "test_type_mentions": []
       },
       {
         "id": "P2-29-X-C004",
-        "start": 1069,
-        "end": 1069,
+        "start": 1071,
+        "end": 1071,
         "sha256": "80b7432fb6ae69a590437d53edd26b47c363bc9d0ae90730fea173782a672506",
         "test_type_mentions": []
       },
       {
         "id": "P2-29-X-C005",
-        "start": 1070,
-        "end": 1070,
+        "start": 1072,
+        "end": 1072,
         "sha256": "732cf706734e06d0de35b999a9c3a16c7b40dcf96316a4791965a6e1fb4411ac",
         "test_type_mentions": []
       }
@@ -5972,8 +6039,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 30 - Competitor and industry benchmarking",
-    "start": 1072,
-    "end": 1080,
+    "start": 1074,
+    "end": 1082,
     "id": "P2-30-X",
     "sha256": "3f16583ae592901b7eb99205594d4da238bc404b9f5c04413ac391513f344dcd",
     "mandatory_if_applicable": true,
@@ -5981,43 +6048,43 @@
     "source_chunks": [
       {
         "id": "P2-30-X-C001",
-        "start": 1074,
-        "end": 1074,
+        "start": 1076,
+        "end": 1076,
         "sha256": "c99f9e722446f9d2564fd24c783b13d925572e7f985bde51c40bade66110b00a",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-X-C002",
-        "start": 1075,
-        "end": 1075,
+        "start": 1077,
+        "end": 1077,
         "sha256": "77da3872c9c2474650899344c306ed200deb0416bebccc052a6cb9be79f2db44",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-X-C003",
-        "start": 1076,
-        "end": 1076,
+        "start": 1078,
+        "end": 1078,
         "sha256": "38ef218dedb4138be8be6e4a05131880172b194f2c234d3c2314b9d52be2597c",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-X-C004",
-        "start": 1077,
-        "end": 1077,
+        "start": 1079,
+        "end": 1079,
         "sha256": "146c514bdf8d6e4d8c36f9c2038548626148973cde2c06234d4497ab29d2d632",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-X-C005",
-        "start": 1078,
-        "end": 1078,
+        "start": 1080,
+        "end": 1080,
         "sha256": "bedf51c5ea2a81b158494782911598909dd44c3022a9f71a82c52c31f7d5c0c3",
         "test_type_mentions": []
       },
       {
         "id": "P2-30-X-C006",
-        "start": 1079,
-        "end": 1079,
+        "start": 1081,
+        "end": 1081,
         "sha256": "b71f14d849aec8f3f40f1885af92f259305f59ae95e742558e524e77c8668426",
         "test_type_mentions": []
       }
@@ -6026,8 +6093,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 31 - Customer support and operational readiness",
-    "start": 1081,
-    "end": 1087,
+    "start": 1083,
+    "end": 1089,
     "id": "P2-31-X",
     "sha256": "afb84f70fad434d5e028e7ec1da0784435163dce94ac48b0147c1f92b2f4c1c4",
     "mandatory_if_applicable": true,
@@ -6035,36 +6102,36 @@
     "source_chunks": [
       {
         "id": "P2-31-X-C001",
-        "start": 1082,
-        "end": 1082,
+        "start": 1084,
+        "end": 1084,
         "sha256": "b457f2c3e5cda16679d283269255a9bfcb8f2219c6e528d569da3bce93af3a6f",
         "test_type_mentions": []
       },
       {
         "id": "P2-31-X-C002",
-        "start": 1083,
-        "end": 1083,
+        "start": 1085,
+        "end": 1085,
         "sha256": "b613a4c4420b9e8e205471a28c223c0c8b39140887df3897278ea85142b3f39c",
         "test_type_mentions": []
       },
       {
         "id": "P2-31-X-C003",
-        "start": 1084,
-        "end": 1084,
+        "start": 1086,
+        "end": 1086,
         "sha256": "4972696293bf472ef674e841f1a72a60d1198cdbda97d5e409aea46a556d44ba",
         "test_type_mentions": []
       },
       {
         "id": "P2-31-X-C004",
-        "start": 1085,
-        "end": 1085,
+        "start": 1087,
+        "end": 1087,
         "sha256": "83b91598f61c32a7c0abac16a1e79bbee835982b0918a78c154028365940a544",
         "test_type_mentions": []
       },
       {
         "id": "P2-31-X-C005",
-        "start": 1086,
-        "end": 1086,
+        "start": 1088,
+        "end": 1088,
         "sha256": "7b862921ebc1df78dc04dddda9ac7cf3b6fd940ca4e3109b9449cfb50144a8c7",
         "test_type_mentions": []
       }
@@ -6073,8 +6140,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 32 - Final launch and public announcement readiness",
-    "start": 1088,
-    "end": 1094,
+    "start": 1090,
+    "end": 1096,
     "id": "P2-32-X",
     "sha256": "a2569df6df4baf4f4eeea5a5bcc3155cfb58c743149ac3fb564804f50cf64409",
     "mandatory_if_applicable": true,
@@ -6082,36 +6149,36 @@
     "source_chunks": [
       {
         "id": "P2-32-X-C001",
-        "start": 1089,
-        "end": 1089,
+        "start": 1091,
+        "end": 1091,
         "sha256": "260a0239e0dd9463fc908967a951dbeac64ca17f4fcf6075d22aef84cc24fbec",
         "test_type_mentions": []
       },
       {
         "id": "P2-32-X-C002",
-        "start": 1090,
-        "end": 1090,
+        "start": 1092,
+        "end": 1092,
         "sha256": "0a185392fa6a651a3ee6e92aabb996a2805850ed79ff66bb379190d18843d281",
         "test_type_mentions": []
       },
       {
         "id": "P2-32-X-C003",
-        "start": 1091,
-        "end": 1091,
+        "start": 1093,
+        "end": 1093,
         "sha256": "508a7a404516c9a0ca688c55366a4d806dda71b9ca00956d068e40d85b5bb47d",
         "test_type_mentions": []
       },
       {
         "id": "P2-32-X-C004",
-        "start": 1092,
-        "end": 1092,
+        "start": 1094,
+        "end": 1094,
         "sha256": "8d5126b4a92812ec6a2a6696c5b1c0a9963e72c8c31f5866a2232c3494710f7e",
         "test_type_mentions": []
       },
       {
         "id": "P2-32-X-C005",
-        "start": 1093,
-        "end": 1093,
+        "start": 1095,
+        "end": 1095,
         "sha256": "1ed31cc9e98074bdd6e1e0d0090ba926c689b6a46d646b680947af7aa578fb8a",
         "test_type_mentions": []
       }
@@ -6120,8 +6187,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 33 - Audit execution methodology",
-    "start": 1095,
-    "end": 1101,
+    "start": 1097,
+    "end": 1103,
     "id": "P2-33-X",
     "sha256": "3701592b69ab46c9efea56b304ac722fea1a19284b869a25a1ad8bd85f979e88",
     "mandatory_if_applicable": true,
@@ -6129,36 +6196,36 @@
     "source_chunks": [
       {
         "id": "P2-33-X-C001",
-        "start": 1096,
-        "end": 1096,
+        "start": 1098,
+        "end": 1098,
         "sha256": "610aa627f5be4c059cd8722d6f50cacc87a4a33b5a6f8fbb284876dff8a5e0b6",
         "test_type_mentions": []
       },
       {
         "id": "P2-33-X-C002",
-        "start": 1097,
-        "end": 1097,
+        "start": 1099,
+        "end": 1099,
         "sha256": "4ff4f3033fbd793ef35f05ad9c042238f34712bcaa6a4460f6eaf63dda8c54a9",
         "test_type_mentions": []
       },
       {
         "id": "P2-33-X-C003",
-        "start": 1098,
-        "end": 1098,
+        "start": 1100,
+        "end": 1100,
         "sha256": "c58e329effb05623d72a3b02ee44c23c786ca9d890b14202028f44dd4e04e357",
         "test_type_mentions": []
       },
       {
         "id": "P2-33-X-C004",
-        "start": 1099,
-        "end": 1099,
+        "start": 1101,
+        "end": 1101,
         "sha256": "43f4d8167107542ea08cc6bf6f64f967c2d57863ae5bf4e3d22d7a25709df137",
         "test_type_mentions": []
       },
       {
         "id": "P2-33-X-C005",
-        "start": 1100,
-        "end": 1100,
+        "start": 1102,
+        "end": 1102,
         "sha256": "3cb27c8c2609443151df087c7a48198d25c2296458781cba8ded8581934a46b3",
         "test_type_mentions": []
       }
@@ -6167,8 +6234,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 34 - Audit coverage and progress tracking",
-    "start": 1102,
-    "end": 1108,
+    "start": 1104,
+    "end": 1110,
     "id": "P2-34-X",
     "sha256": "e08bc3c1ae222d078892b2a9a6c42d40b93430ea8562f93821a731414910918b",
     "mandatory_if_applicable": true,
@@ -6176,36 +6243,36 @@
     "source_chunks": [
       {
         "id": "P2-34-X-C001",
-        "start": 1103,
-        "end": 1103,
+        "start": 1105,
+        "end": 1105,
         "sha256": "64c12f73be972f1ab2dda698aa836a0ed1bae8a48acb192b912a666d93bb99f7",
         "test_type_mentions": []
       },
       {
         "id": "P2-34-X-C002",
-        "start": 1104,
-        "end": 1104,
+        "start": 1106,
+        "end": 1106,
         "sha256": "f5d3314a8fb8e76ec4d08d48fc769b9a24a57ab7c2a16fdc2d92d37fb92ed536",
         "test_type_mentions": []
       },
       {
         "id": "P2-34-X-C003",
-        "start": 1105,
-        "end": 1105,
+        "start": 1107,
+        "end": 1107,
         "sha256": "516b053dfaa18ae9ca216a857563dce7ad020c2674ecfcde5353f5010f7fe985",
         "test_type_mentions": []
       },
       {
         "id": "P2-34-X-C004",
-        "start": 1106,
-        "end": 1106,
+        "start": 1108,
+        "end": 1108,
         "sha256": "8ab25b1c6ae9addd260fee16df23001059178e0df0e44c55d3640f2f919fae97",
         "test_type_mentions": []
       },
       {
         "id": "P2-34-X-C005",
-        "start": 1107,
-        "end": 1107,
+        "start": 1109,
+        "end": 1109,
         "sha256": "802193eb0d04bc4f7840c55166fd8f2a682e745cda55cd61e996bab413e162f0",
         "test_type_mentions": []
       }
@@ -6214,8 +6281,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 35 - Evidence requirements",
-    "start": 1109,
-    "end": 1115,
+    "start": 1111,
+    "end": 1117,
     "id": "P2-35-X",
     "sha256": "4e8e5589aed99299e3da0e929ec4b346654f2d557eceeb522ae212975f630c6f",
     "mandatory_if_applicable": true,
@@ -6223,36 +6290,54 @@
     "source_chunks": [
       {
         "id": "P2-35-X-C001",
-        "start": 1110,
-        "end": 1110,
+        "start": 1112,
+        "end": 1112,
         "sha256": "5b5c89bf8844f1e610f51fc4a3cc8b0e84285d58b4762d7968a961de9d3a056f",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T02",
+          "T03",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18",
+          "T19",
+          "T20"
+        ]
       },
       {
         "id": "P2-35-X-C002",
-        "start": 1111,
-        "end": 1111,
+        "start": 1113,
+        "end": 1113,
         "sha256": "b28f89d30c499e32eeb5337c68704562b5ab9845e75c990e16df6e1940f67d2b",
         "test_type_mentions": []
       },
       {
         "id": "P2-35-X-C003",
-        "start": 1112,
-        "end": 1112,
+        "start": 1114,
+        "end": 1114,
         "sha256": "f101c9d373a71114de1b8efa6a9cecd65a2ab5e28fd966179970949f47e1c47e",
         "test_type_mentions": []
       },
       {
         "id": "P2-35-X-C004",
-        "start": 1113,
-        "end": 1113,
+        "start": 1115,
+        "end": 1115,
         "sha256": "db51129992021d896be07f426fbfadb8670a6643063d94a92e7ca8b461e96fe0",
         "test_type_mentions": []
       },
       {
         "id": "P2-35-X-C005",
-        "start": 1114,
-        "end": 1114,
+        "start": 1116,
+        "end": 1116,
         "sha256": "f54f551ec6aa1627c0b9da47cb4293fd20b6cd069c5d6b2f2175e286f01fc99e",
         "test_type_mentions": []
       }
@@ -6261,8 +6346,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 36 - Severity and priority classification",
-    "start": 1116,
-    "end": 1122,
+    "start": 1118,
+    "end": 1124,
     "id": "P2-36-X",
     "sha256": "32b9aeb8d0f243ad9b25de00a5bd294ea92bad28e114f2fe0c391817c7582044",
     "mandatory_if_applicable": true,
@@ -6270,36 +6355,36 @@
     "source_chunks": [
       {
         "id": "P2-36-X-C001",
-        "start": 1117,
-        "end": 1117,
+        "start": 1119,
+        "end": 1119,
         "sha256": "1068ad53b1cab5d0f1a521200d4c99ff4e4005c1a1dd29a6920e9bb8887a4aa7",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-X-C002",
-        "start": 1118,
-        "end": 1118,
+        "start": 1120,
+        "end": 1120,
         "sha256": "017f49ab5b49734c0881b9ae47a9f6790e82de5231faa3f7efe972a2fe1138b3",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-X-C003",
-        "start": 1119,
-        "end": 1119,
+        "start": 1121,
+        "end": 1121,
         "sha256": "eaf2835ee1f8567cc3f9723699d55ef2d5dd90f394f19dab20124df4f473d3ee",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-X-C004",
-        "start": 1120,
-        "end": 1120,
+        "start": 1122,
+        "end": 1122,
         "sha256": "e6058abae800d0e945264e765c2fa848950783529c85fa4b9ce2003f5dea0e65",
         "test_type_mentions": []
       },
       {
         "id": "P2-36-X-C005",
-        "start": 1121,
-        "end": 1121,
+        "start": 1123,
+        "end": 1123,
         "sha256": "b36cff63929df14978d767e3df690bbdee1ce660d445c6cbb3e76ddaef59e950",
         "test_type_mentions": []
       }
@@ -6308,8 +6393,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 37 - Mandatory final report format",
-    "start": 1123,
-    "end": 1129,
+    "start": 1125,
+    "end": 1131,
     "id": "P2-37-X",
     "sha256": "0df43d540e8648feec0e2746f2ee29a862f4075456c97916bfe3d012ce6563be",
     "mandatory_if_applicable": true,
@@ -6317,36 +6402,36 @@
     "source_chunks": [
       {
         "id": "P2-37-X-C001",
-        "start": 1124,
-        "end": 1124,
+        "start": 1126,
+        "end": 1126,
         "sha256": "eae91f6218f88d01002f03a0b24bfe07253424ecdeb9d7a4afa347c815cbcde3",
         "test_type_mentions": []
       },
       {
         "id": "P2-37-X-C002",
-        "start": 1125,
-        "end": 1125,
+        "start": 1127,
+        "end": 1127,
         "sha256": "f54c982cfbb908e5f26347c62c06bc35b37a193d7143f67515ea1e108d5a1527",
         "test_type_mentions": []
       },
       {
         "id": "P2-37-X-C003",
-        "start": 1126,
-        "end": 1126,
+        "start": 1128,
+        "end": 1128,
         "sha256": "51266ca6295f2f879be47a66d7c7372631fc8f971cbfa04ee98ecfd6adb2559c",
         "test_type_mentions": []
       },
       {
         "id": "P2-37-X-C004",
-        "start": 1127,
-        "end": 1127,
+        "start": 1129,
+        "end": 1129,
         "sha256": "d41ec0366b5d64c0f5ba4fbd468f5c933591acd4b1503a940d45156aae5a31cf",
         "test_type_mentions": []
       },
       {
         "id": "P2-37-X-C005",
-        "start": 1128,
-        "end": 1128,
+        "start": 1130,
+        "end": 1130,
         "sha256": "76d2c3b5c4e30b985e4a492be6126a779630cb9ceb7f1445439304472ca08a49",
         "test_type_mentions": []
       }
@@ -6355,8 +6440,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 38 - Consolidated implementation roadmap",
-    "start": 1130,
-    "end": 1136,
+    "start": 1132,
+    "end": 1138,
     "id": "P2-38-X",
     "sha256": "de9bb0ed71b0ab8b7fcfa12bded4b081a9103176b25d9263f4abf8a7e2395b8d",
     "mandatory_if_applicable": true,
@@ -6364,36 +6449,36 @@
     "source_chunks": [
       {
         "id": "P2-38-X-C001",
-        "start": 1131,
-        "end": 1131,
+        "start": 1133,
+        "end": 1133,
         "sha256": "97061ace41e9aa4bf4da252c97582fa455d014f155ac82c082ef495bcd7eba2b",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-X-C002",
-        "start": 1132,
-        "end": 1132,
+        "start": 1134,
+        "end": 1134,
         "sha256": "53949a4c928dc054ab0dbc960571897e5773bf7222c306b696a8ef45a29df7d2",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-X-C003",
-        "start": 1133,
-        "end": 1133,
+        "start": 1135,
+        "end": 1135,
         "sha256": "5ab1b9a488c77081e23a215d9ab274b654eff0642ad3730325443ab426b34403",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-X-C004",
-        "start": 1134,
-        "end": 1134,
+        "start": 1136,
+        "end": 1136,
         "sha256": "6e0d1a5487f6c7fecdeab32876a0763f167c196704035108f313c60dbc7a9e3f",
         "test_type_mentions": []
       },
       {
         "id": "P2-38-X-C005",
-        "start": 1135,
-        "end": 1135,
+        "start": 1137,
+        "end": 1137,
         "sha256": "77019a678d94e789153ad3594f0d9eb7bb0e6cf98bcf220b4788d068611c66f2",
         "test_type_mentions": []
       }
@@ -6402,8 +6487,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 39 - Mandatory final verification gates",
-    "start": 1137,
-    "end": 1143,
+    "start": 1139,
+    "end": 1145,
     "id": "P2-39-X",
     "sha256": "a157273d0f6ed8d7d1af345ac3a70a6368f10b4cf7d3aee47175c993fa3a3720",
     "mandatory_if_applicable": true,
@@ -6411,36 +6496,36 @@
     "source_chunks": [
       {
         "id": "P2-39-X-C001",
-        "start": 1138,
-        "end": 1138,
+        "start": 1140,
+        "end": 1140,
         "sha256": "5baced62c496963654a3d220edc46b24e3a01cd648442047a6fdce623d38ca0f",
         "test_type_mentions": []
       },
       {
         "id": "P2-39-X-C002",
-        "start": 1139,
-        "end": 1139,
+        "start": 1141,
+        "end": 1141,
         "sha256": "b1f7429dc550965f6f127ecd1d53d49ecb4618d126874ab5ae18697bb16aa113",
         "test_type_mentions": []
       },
       {
         "id": "P2-39-X-C003",
-        "start": 1140,
-        "end": 1140,
+        "start": 1142,
+        "end": 1142,
         "sha256": "02a18f7b82a960c0f64992278ed5ab8271ed17960115819bac898260aa2fcaac",
         "test_type_mentions": []
       },
       {
         "id": "P2-39-X-C004",
-        "start": 1141,
-        "end": 1141,
+        "start": 1143,
+        "end": 1143,
         "sha256": "902e56794cc1c83e18c153e162746b64efb9b7005138b09e154b264b60f3d03d",
         "test_type_mentions": []
       },
       {
         "id": "P2-39-X-C005",
-        "start": 1142,
-        "end": 1142,
+        "start": 1144,
+        "end": 1144,
         "sha256": "25c03e799781b16388b6d6659b358084c03202465e32432535f417f1fafe7e41",
         "test_type_mentions": []
       }
@@ -6449,8 +6534,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 40 - Instructions for subsequent implementation",
-    "start": 1144,
-    "end": 1150,
+    "start": 1146,
+    "end": 1152,
     "id": "P2-40-X",
     "sha256": "dbc4045e50b798919103dfa73e6409e55022b3b65fbc2eb90e4e53a3641a6325",
     "mandatory_if_applicable": true,
@@ -6458,36 +6543,36 @@
     "source_chunks": [
       {
         "id": "P2-40-X-C001",
-        "start": 1145,
-        "end": 1145,
+        "start": 1147,
+        "end": 1147,
         "sha256": "38b30763eb11e0ca2c217b3b359403617cab295a3c73958e58659ed8dfff6407",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-X-C002",
-        "start": 1146,
-        "end": 1146,
+        "start": 1148,
+        "end": 1148,
         "sha256": "cea50be1ef2d907bc13b6a20f884ff78f0bc1dee3e829f2edb1a4e871e4f5bbd",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-X-C003",
-        "start": 1147,
-        "end": 1147,
+        "start": 1149,
+        "end": 1149,
         "sha256": "1f8a5a42cf919f7a0954df07d8e51123709136b8b02fbd13cea1dd565aa0c57d",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-X-C004",
-        "start": 1148,
-        "end": 1148,
+        "start": 1150,
+        "end": 1150,
         "sha256": "5d50c53f67da479988c875b01129b84dbb2dd7d37e56dcb780a99ef351e329db",
         "test_type_mentions": []
       },
       {
         "id": "P2-40-X-C005",
-        "start": 1149,
-        "end": 1149,
+        "start": 1151,
+        "end": 1151,
         "sha256": "c7d10ad2df6429ab3b36db273c9627315ff3bace5cf7c93bd09e47d51564f68f",
         "test_type_mentions": []
       }
@@ -6496,8 +6581,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 41 - Reference standards and research requirements",
-    "start": 1151,
-    "end": 1157,
+    "start": 1153,
+    "end": 1159,
     "id": "P2-41-X",
     "sha256": "4929f03e0c965c1de62c73d51a37bfecdbfedf8663f5cec1bd746352a91fc037",
     "mandatory_if_applicable": true,
@@ -6505,36 +6590,36 @@
     "source_chunks": [
       {
         "id": "P2-41-X-C001",
-        "start": 1152,
-        "end": 1152,
+        "start": 1154,
+        "end": 1154,
         "sha256": "3fe972e7ed2f30bfd795ff27e23a4faad8e2fc748097aba30fde18f7699bdfb2",
         "test_type_mentions": []
       },
       {
         "id": "P2-41-X-C002",
-        "start": 1153,
-        "end": 1153,
+        "start": 1155,
+        "end": 1155,
         "sha256": "51734b28c294639ccbdc94fc6e2826681e47a4fe876957c8dcbbfe711d1ed44a",
         "test_type_mentions": []
       },
       {
         "id": "P2-41-X-C003",
-        "start": 1154,
-        "end": 1154,
+        "start": 1156,
+        "end": 1156,
         "sha256": "92c2c63020bb6365f4d736fcb12118bbb04dc1689d89d7e0edd11293f93dafd7",
         "test_type_mentions": []
       },
       {
         "id": "P2-41-X-C004",
-        "start": 1155,
-        "end": 1155,
+        "start": 1157,
+        "end": 1157,
         "sha256": "152ffaf7d66285164b9a2c70c1e8871af4758b3c530b122b8410cc169cc6c8d7",
         "test_type_mentions": []
       },
       {
         "id": "P2-41-X-C005",
-        "start": 1156,
-        "end": 1156,
+        "start": 1158,
+        "end": 1158,
         "sha256": "33c18273e60d4ccf480c3d6400d4bd3ab4d2ee2ad6c5947f064275f849b0a722",
         "test_type_mentions": []
       }
@@ -6543,8 +6628,8 @@
   {
     "file": "references/sections-01-42.md",
     "heading": "Expansion Part 2 Section 42 - Final instructions",
-    "start": 1158,
-    "end": 1164,
+    "start": 1160,
+    "end": 1166,
     "id": "P2-42-X",
     "sha256": "d1dc818c76d2d1bde8ac6c07c3268304ac3cfa646e65b9361bc73dc3d24c13a4",
     "mandatory_if_applicable": true,
@@ -6552,36 +6637,36 @@
     "source_chunks": [
       {
         "id": "P2-42-X-C001",
-        "start": 1159,
-        "end": 1159,
+        "start": 1161,
+        "end": 1161,
         "sha256": "dc73151b4e0600327d8e13630b1d9b7c88837f6adc17d3aebe0ff802c22502b1",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-X-C002",
-        "start": 1160,
-        "end": 1160,
+        "start": 1162,
+        "end": 1162,
         "sha256": "f7475ee1e42f4ea91f3d01186d7007700001acad72bd17199b77707229ec561e",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-X-C003",
-        "start": 1161,
-        "end": 1161,
+        "start": 1163,
+        "end": 1163,
         "sha256": "858ef585fb46fa98acd24ddaa87d839d6412969d889e847d607249d72b10cbeb",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-X-C004",
-        "start": 1162,
-        "end": 1162,
+        "start": 1164,
+        "end": 1164,
         "sha256": "2aeb364011e8ab9f5071323db972b58b85d6f68e9bd0b8444ef40a6da67dc961",
         "test_type_mentions": []
       },
       {
         "id": "P2-42-X-C005",
-        "start": 1163,
-        "end": 1163,
+        "start": 1165,
+        "end": 1165,
         "sha256": "e4295682bf6ce337c9fbdc83d094854bac44135f1c5321c1df0c1fe4e5e01f89",
         "test_type_mentions": []
       }
@@ -7069,7 +7154,25 @@
         "start": 224,
         "end": 242,
         "sha256": "b5edfe837a457eef16c6769d9c454e390ae6c8ace4d766e5f3b896f3363a8b4c",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T02",
+          "T03",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18",
+          "T19",
+          "T20"
+        ]
       },
       {
         "id": "S51-B-C006",
@@ -7941,7 +8044,10 @@
         "start": 611,
         "end": 629,
         "sha256": "84a54820937a906520986be0f896954780f7f827f10eba689f672b7f57545c5f",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T20"
+        ]
       }
     ]
   },
@@ -7974,7 +8080,10 @@
         "start": 647,
         "end": 651,
         "sha256": "5239c46e17f115994024b9e20050eee2d387c1bb642ac6a16fe23fc56a035ce4",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T19"
+        ]
       },
       {
         "id": "S43-X-C004",
@@ -8021,7 +8130,13 @@
         "start": 681,
         "end": 685,
         "sha256": "e6cc0e6a679eab369daaa7f9165a73e89c7b42b79bbccc646827b35330215af3",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T03",
+          "T07",
+          "T12",
+          "T17"
+        ]
       },
       {
         "id": "S44-X-C004",
@@ -8068,7 +8183,16 @@
         "start": 715,
         "end": 719,
         "sha256": "0e21925d9c2883748630c368955e1c6046f683242117cd45d8726bd635b4c48f",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T02",
+          "T03",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T12",
+          "T16"
+        ]
       },
       {
         "id": "S45-X-C004",
@@ -8115,7 +8239,14 @@
         "start": 745,
         "end": 750,
         "sha256": "89d1bbec92b6d6b1608842df711d7d00313b99e8015f360c08c566ae5c4ea3a7",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T03",
+          "T07",
+          "T08",
+          "T12",
+          "T13",
+          "T20"
+        ]
       },
       {
         "id": "S46-X-C004",
@@ -8162,7 +8293,17 @@
         "start": 777,
         "end": 781,
         "sha256": "48b33b8393c635879235c4822a73b0689a79afe044ff3ceed38824627e7a225d",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T02",
+          "T03",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T12",
+          "T13",
+          "T15"
+        ]
       },
       {
         "id": "S47-X-C004",
@@ -8209,7 +8350,13 @@
         "start": 808,
         "end": 812,
         "sha256": "ef4020210f3deaccfb8c38d48ee3c7e3eff37d90e400f10ae89cf944e9cb59f8",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T11",
+          "T13",
+          "T14",
+          "T17",
+          "T20"
+        ]
       },
       {
         "id": "S48-X-C004",
@@ -8256,7 +8403,9 @@
         "start": 837,
         "end": 840,
         "sha256": "bdeff28e459b17fe35f063602007c10e088037bd2b15b7e24b58d0d25d5614df",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01"
+        ]
       },
       {
         "id": "S49-X-C004",
@@ -8303,7 +8452,12 @@
         "start": 863,
         "end": 867,
         "sha256": "961b43f8c4ea6f87184420dacb72d7e2d2c651f5d46564cfd92f4a4c924b6a80",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T02",
+          "T17",
+          "T18"
+        ]
       },
       {
         "id": "S50-X-C004",
@@ -8350,7 +8504,25 @@
         "start": 891,
         "end": 901,
         "sha256": "14046bbe8927a4354ab451e0e684b398b4406d46cc2d6e1feaf9f67d930a2923",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T02",
+          "T03",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13",
+          "T14",
+          "T15",
+          "T16",
+          "T17",
+          "T18",
+          "T19",
+          "T20"
+        ]
       },
       {
         "id": "S51-X-C004",
@@ -8397,7 +8569,15 @@
         "start": 930,
         "end": 933,
         "sha256": "eed0adc8b5877e9ec76381e1fff97a911be22c284d10bc7317bde187fb9f9a7c",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T02",
+          "T03",
+          "T07",
+          "T09",
+          "T10",
+          "T12",
+          "T13"
+        ]
       },
       {
         "id": "S52-X-C004",
@@ -8444,7 +8624,9 @@
         "start": 956,
         "end": 959,
         "sha256": "633d2420639dbf7c80bbb6f0c9e7a07298f7dd73fa0f8b8c894c25d0431e9112",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T18"
+        ]
       },
       {
         "id": "S53-X-C004",
@@ -8491,7 +8673,13 @@
         "start": 991,
         "end": 994,
         "sha256": "d3823158e26038cd8671a9ef9f699cf3227ce7ef2849616b9673903278bcfb13",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T02",
+          "T11",
+          "T18",
+          "T19",
+          "T20"
+        ]
       },
       {
         "id": "S54-X-C004",
@@ -8538,7 +8726,11 @@
         "start": 1018,
         "end": 1021,
         "sha256": "a78ff411413dba6d2585dcb91c47b9d807627332d19b0cf8acf371e9649e07dc",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T18",
+          "T19",
+          "T20"
+        ]
       },
       {
         "id": "S55-X-C004",
@@ -8585,7 +8777,9 @@
         "start": 1045,
         "end": 1047,
         "sha256": "60204fc3299030d8a90c6be440c7cb69a3bac57fa3b75871b1fb60671072f53a",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01"
+        ]
       },
       {
         "id": "S56-X-C004",
@@ -8632,7 +8826,13 @@
         "start": 1069,
         "end": 1072,
         "sha256": "57d1ef4da0b9e0067a5fd67a4fc8da0917617cd328bb36d3974b3983996ad4db",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T02",
+          "T08",
+          "T13",
+          "T14",
+          "T16"
+        ]
       },
       {
         "id": "S57-X-C004",
@@ -8679,7 +8879,14 @@
         "start": 1092,
         "end": 1095,
         "sha256": "3ba5d2f979b93990e52d9887720d53fb004266447a0c39e3fadc65fe18a673dd",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T03",
+          "T07",
+          "T08",
+          "T12",
+          "T16"
+        ]
       },
       {
         "id": "S58-X-C004",
@@ -8726,7 +8933,10 @@
         "start": 1115,
         "end": 1117,
         "sha256": "5c8ddabccce82156a458d0324fe30a77435ed86c81d7a85e821fb938b283dfec",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T13"
+        ]
       },
       {
         "id": "S59-X-C004",
@@ -8773,7 +8983,13 @@
         "start": 1140,
         "end": 1143,
         "sha256": "d2ab20e5aaeaf8a4f5ff30b819211b7de22a60c17f2792708f9df27b013122ac",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T03",
+          "T07",
+          "T12",
+          "T20"
+        ]
       },
       {
         "id": "S60-X-C004",
@@ -8820,7 +9036,9 @@
         "start": 1166,
         "end": 1168,
         "sha256": "1d837e14a79f41440007bd7c50bbd34bd726e29da14df197d2a3cba53713139d",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01"
+        ]
       },
       {
         "id": "S61-X-C004",
@@ -8867,7 +9085,12 @@
         "start": 1193,
         "end": 1196,
         "sha256": "539a73d0f40a08e78eb36cce5263e7b602b2342876b0a2c74a36e01d2fb5c46b",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T03",
+          "T07",
+          "T12"
+        ]
       },
       {
         "id": "S62-X-C004",
@@ -8914,7 +9137,9 @@
         "start": 1220,
         "end": 1223,
         "sha256": "a8e7a0809c5a3011a058c0af7bcc525f4feaa66b3344b0908af0a8d5553d57c1",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T19"
+        ]
       },
       {
         "id": "S63-X-C004",
@@ -8961,7 +9186,10 @@
         "start": 1247,
         "end": 1251,
         "sha256": "6b008cdea3ee079c33ec69e83ed8764e83f5a64ff1d8ae445e795edaabeae4f2",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T19",
+          "T20"
+        ]
       },
       {
         "id": "S64-X-C004",
@@ -9008,7 +9236,10 @@
         "start": 1281,
         "end": 1288,
         "sha256": "801069e04021098faba41697f651b177c826671b80b7046d87586430a173b1f3",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T17"
+        ]
       },
       {
         "id": "S65-X-C004",
@@ -9055,7 +9286,10 @@
         "start": 1320,
         "end": 1323,
         "sha256": "5bff12201c9855029b457ff2ec4438022042b1ae3f96caef93890a43231074e3",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T18",
+          "T19"
+        ]
       },
       {
         "id": "S66-X-C004",
@@ -9102,7 +9336,15 @@
         "start": 1346,
         "end": 1349,
         "sha256": "83bfd4f5d41ac4899b4416d8cc28b34bed2a2556b3979f291f7b4a27faa8750f",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01",
+          "T02",
+          "T09",
+          "T10",
+          "T13",
+          "T14",
+          "T17"
+        ]
       },
       {
         "id": "S67-X-C004",
@@ -9149,7 +9391,14 @@
         "start": 1372,
         "end": 1376,
         "sha256": "8b559155332fcde5864b85e12a4815fde89e590dd2fb9b30d48441b2a36eca6d",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T02",
+          "T09",
+          "T10",
+          "T11",
+          "T14",
+          "T17"
+        ]
       },
       {
         "id": "S68-X-C004",
@@ -9196,7 +9445,9 @@
         "start": 1398,
         "end": 1400,
         "sha256": "822108a58ea9ddfefed1685d61d542ee073b30039d4a89a8b136b5c19a695b74",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01"
+        ]
       },
       {
         "id": "S69-X-C004",
@@ -9243,7 +9494,9 @@
         "start": 1424,
         "end": 1428,
         "sha256": "62dd37a8f8768baf468c632afd1986ab3678be6ab0066a0cb3b02cfd1124e02e",
-        "test_type_mentions": []
+        "test_type_mentions": [
+          "T01"
+        ]
       },
       {
         "id": "S70-X-C004",
