@@ -1,6 +1,6 @@
 # Reviewed runtime-only installation
 
-The public GitHub repository is the development source, including automated fixtures, maintenance scripts, demo generation and CI. It is not the minimal executable installation. A bare repository link starts onboarding; it never authorizes downloading or running these developer utilities.
+The skill is GPL-3.0-only; retain LICENSE and NOTICE.md in the runtime distribution. Earlier MIT grants and third-party licenses remain intact. The public GitHub repository is the development source, including automated fixtures, maintenance scripts, demo generation and CI. It is not the minimal executable installation. A bare repository link starts onboarding; it never authorizes downloading or running these developer utilities.
 
 For native installation, verify a full immutable reviewed source commit and build or copy only the explicit runtime file set in runtime-files.json. This preserves all 164 indexed original sections, all governing rules, schemas, templates and optional runtime helpers; it excludes tests, CI, demo/browser launch, development scripts and repository metadata. The approved runtime helpers contain no child-process or network APIs. They are not whole-host security boundaries. The optional Ajv-dependent helpers require separately approved locked dependencies; ordinary text-based skill use requires no package installation or Node.
 

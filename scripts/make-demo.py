@@ -35,7 +35,7 @@ def shot(im,path,box):
  img=Image.open(path).convert('RGB');img.thumbnail((box[2],box[3]));im.paste(img,(box[0],box[1]));return img.size
 # Social media preview matching the repository's existing visual identity.
 im,d=frame();text(d,(78,91),'OPEN SOURCE  /  AI AGENT SKILL',25,ACC,True);text(d,(78,184),'Entire Audit Skill',79,TXT,True)
-text(d,(82,294),'Evidence-based project review and launch readiness',36);text(d,(82,384),'Security  ·  UI/UX  ·  Functionality  ·  Data  ·  Operations',29,MUT);text(d,(82,479),'AUDIT ONLY BY DEFAULT  ·  MIT LICENSE',25,ACC,True)
+text(d,(82,294),'Evidence-based project review and launch readiness',36);text(d,(82,384),'Security  ·  UI/UX  ·  Functionality  ·  Data  ·  Operations',29,MUT);text(d,(82,479),'AUDIT ONLY BY DEFAULT  ·  GPL-3.0 LICENSE',25,ACC,True)
 im.save(dest/'social-preview.png',optimize=True)
 frames=[]
 im,d=frame();text(d,(75,82),'01  /  Start an entire audit',40,TXT,True)

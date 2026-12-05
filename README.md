@@ -2,7 +2,7 @@
 
 # Entire Audit Skill
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 [![Audit Only by Default](https://img.shields.io/badge/Default-AUDIT_ONLY-green.svg)](#modes-and-optional-settings)
 [![Sections](https://img.shields.io/badge/Coverage-164_indexed_sections-purple.svg)](#repository-structure)
 [![Release candidate](https://img.shields.io/badge/release-v1.0.0--rc.4-orange.svg)](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.4)
@@ -143,4 +143,6 @@ Run `npm ci --ignore-scripts --no-audit --no-fund`, `npm run validate` and `npm 
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Copyright (c) 2026 Mouaiad Hejazi — original creator of Entire Audit Skill. Official source: [moayead2009/Entire-Audit-Skill](https://github.com/moayead2009/Entire-Audit-Skill).
+
+The current source is licensed under the GNU General Public License, version 3 only (GPL-3.0-only). You may use, modify, and redistribute the skill, including commercially, subject to the GPL. Distributed modified versions must comply with GPL terms, preserve applicable notices and identify changes. Using the skill to audit a separate project does not by itself relicense that project or its data. Previous MIT grants remain valid for the earlier material. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).

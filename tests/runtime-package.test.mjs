@@ -15,6 +15,7 @@ test('runtime package retains all original sections, exact bytes and safe helper
   try{
     const output=join(temp,'entire-audit'), manifest=buildRuntime(output);
     const paths=manifest.files.map(x=>x.path);
+    assert(paths.includes('LICENSE') && paths.includes('NOTICE.md'));
     assert(paths.includes('SKILL.md')&&paths.includes('references/sections-01-42.md')&&paths.includes('references/sections-43-70.md'));
     assert.equal(JSON.parse(fs.readFileSync(join(output,'references/manifest.json'),'utf8')).length,164);
     assert.equal(paths.filter(p=>p.startsWith('references/domains/')).length,82);

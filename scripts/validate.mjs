@@ -17,7 +17,11 @@ function validateMetadata() {
   assert(frontmatter, 'missing frontmatter');
   assert.match(frontmatter[1], /^name: entire-audit$/m);
   assert.match(frontmatter[1], /^description: .{1,1024}$/m);
-  assert.match(frontmatter[1], /^license: MIT$/m);
+  assert.match(frontmatter[1], /^license: GPL-3[.]0-only$/m);
+  assert.equal(json("package.json").license,"GPL-3.0-only");
+  assert.equal(json("runtime-package.json").license,"GPL-3.0-only");
+  assert.equal(json("package-lock.json").packages[""].license,"GPL-3.0-only");
+  assert(read("NOTICE.md").includes("Copyright (c) 2026 Mouaiad Hejazi"));
   assert.match(frontmatter[1], /^compatibility: .{1,500}$/m);
   const version = frontmatter[1].match(/^  version: "([^"]+)"$/m)?.[1];
   assert(version);

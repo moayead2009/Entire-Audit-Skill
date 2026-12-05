@@ -1,9 +1,10 @@
 ---
 name: entire-audit
 description: Evidence-based full project audit for security, UI and UX, code, admin, data, operations, payments, email, AI, launch readiness and authorized remediation. Use when asked to audit, review, assess readiness or fix and re-audit a project.
-license: MIT
+license: GPL-3.0-only
 compatibility: Requires authorized project access; runtime verification needs suitable isolated tools. Node is optional for local validation.
 metadata:
+  author: "Mouaiad Hejazi"
   version: "1.0.0-rc.4"
 ---
 

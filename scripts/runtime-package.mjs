@@ -10,7 +10,7 @@ const inside=(parent,child)=>{
   const rel=path.relative(parent,child);
   return rel===''||(!path.isAbsolute(rel)&&rel!=='..'&&!rel.startsWith('..'+path.sep));
 };
-const allowedTop=new Set(['SKILL.md','skill.yaml','LICENSE','runtime-package.json','package-lock.json','docs/RUNTIME-INSTALL.md']);
+const allowedTop=new Set(['SKILL.md','skill.yaml','LICENSE','NOTICE.md','runtime-package.json','package-lock.json','docs/RUNTIME-INSTALL.md']);
 const allowedHelpers=new Set(['scripts/redact.mjs','scripts/records.mjs','scripts/ledger-schema.mjs',
   'scripts/report-skeleton.mjs','scripts/report-contract.mjs','scripts/session-protocol.mjs',
   'scripts/scoped-evidence.mjs','scripts/onboarding.mjs']);
