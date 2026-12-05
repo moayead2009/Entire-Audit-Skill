@@ -74,3 +74,29 @@ export function resolveRemoteEnvironment(input){
 export function remoteBindingMatches(decision,binding){
  return decision?.status==='CURRENT_IDENTITY_VERIFIED'&&!!binding&&binding.environment===decision.environment&&binding.resource===decision.resource&&decision.eligible.includes(binding.candidate);
 }
+
+// Distinct exact authorized connection tuples, not guesses about login users.
+// All IDs refer to trusted private metadata records, never raw secrets.
+export function reconcileAuthentication(input){
+ if(!input||!id(input.project)||!id(input.round)||!id(input.environment)||!Array.isArray(input.candidates)||!Array.isArray(input.attempts))fail();
+ const profiles=new Map(),results=new Map(),tuples=new Set();
+ for(const p of input.candidates){
+   if(!p||!id(p.id)||profiles.has(p.id)||p.project!==input.project||p.round!==input.round||p.environment!==input.environment||
+      !id(p.resource)||!id(p.principalRef)||!id(p.identityRef)||!id(p.trustRef)||!id(p.clientRef)||!id(p.authorizationRef)||!id(p.associationRef))fail();
+   const tuple=JSON.stringify([p.resource,p.principalRef,p.identityRef,p.trustRef,p.clientRef]);
+   if(tuples.has(tuple))fail();tuples.add(tuple);profiles.set(p.id,p);
+ }
+ const statuses=new Set(['AUTHENTICATED','REJECTED','TRUST_FAILED','NETWORK_FAILED','POLICY_DENIED','UNAVAILABLE']);
+ for(const a of input.attempts){
+   if(!a||!profiles.has(a.candidate)||results.has(a.candidate)||a.project!==input.project||a.round!==input.round||!statuses.has(a.outcome)||!id(a.evidenceRef))fail();
+   const p=profiles.get(a.candidate);
+   if(a.resource!==p.resource||a.principalRef!==p.principalRef||a.identityRef!==p.identityRef||a.trustRef!==p.trustRef||a.clientRef!==p.clientRef)fail();
+   if(a.outcome==='AUTHENTICATED'&&a.strictTrust!==true)fail();
+   results.set(a.candidate,a);
+ }
+ const unattempted=[...profiles.keys()].filter(x=>!results.has(x));
+ const authenticated=[...results.values()].filter(x=>x.outcome==='AUTHENTICATED').map(x=>x.candidate);
+ return {project:input.project,round:input.round,environment:input.environment,unattempted,authenticated,
+   status:authenticated.length?'AUTHENTICATION_AVAILABLE':unattempted.length?'ALTERNATIVES_PENDING':'NO_VERIFIED_AUTHENTICATION',
+   dispositions:[...profiles.keys()].map(candidate=>({candidate,outcome:results.get(candidate)?.outcome??'NOT_PROBED'}))};
+}

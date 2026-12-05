@@ -107,6 +107,7 @@
   "schemas/inventory.schema.json",
   "schemas/suggestion.schema.json",
   "scripts/discover-remote.mjs",
+  "scripts/inventory-reconcile.mjs",
   "scripts/ledger-schema.mjs",
   "scripts/onboarding.mjs",
   "scripts/prepare-static.mjs",

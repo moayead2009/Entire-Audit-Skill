@@ -1,7 +1,7 @@
 // Pure reference model for startup order, not an agent runtime or a permission grant.
 // Inputs must come from verified authorized discovery and explicit owner replies.
 import {resolveSource,sourceBindingMatches,sourceSetupBindingMatches} from './source-selection.mjs';
-import {resolveRemoteEnvironment,remoteBindingMatches} from './remote-selection.mjs';
+import {resolveRemoteEnvironment,remoteBindingMatches,reconcileAuthentication} from './remote-selection.mjs';
 const id = x => typeof x==='string' && /^[A-Za-z0-9][A-Za-z0-9_-]{0,99}$/.test(x);
 const initial = () => ({phase:'PROJECT',project:null,method:null,portable:false});
 const fail=()=>{throw Error('Invalid onboarding transition');};
@@ -61,7 +61,12 @@ export function presentMethods(state,project,discovery) {
   if(discovery.remoteDiscoveries!==undefined&&!Array.isArray(discovery.remoteDiscoveries))fail();
   for(const item of discovery.remoteDiscoveries??[]){
     if(item?.project!==project||item.round!==discovery.round||!id(item.environment)||Object.hasOwn(remoteDecisions,item.environment)||['__proto__','constructor','prototype'].includes(item.environment))fail();
-    remoteDecisions[item.environment]=resolveRemoteEnvironment(item);
+    const auth=item.authentication;
+    if(!auth||auth.project!==project||auth.round!==discovery.round||auth.environment!==item.environment)fail();
+    const authentication=reconcileAuthentication(auth);
+    const decision=resolveRemoteEnvironment(item);
+    if(decision.eligible.some(candidate=>!authentication.authenticated.includes(candidate)||auth.candidates.find(p=>p.id===candidate)?.resource!==decision.resource))fail();
+    remoteDecisions[item.environment]={...decision,authentication};
   }
   const remoteCoverage=new Set(['server','vps','remote-server','production-db','live-db','remote-runtime']);
   const runtimeCoverage=new Set(['application-runtime','synthetic-runtime','runtime-tests','rendered-local-ui','synthetic-database']);
@@ -198,7 +203,7 @@ export function reviewRecoveryAlternatives(state,rows) {
   return {...state,recoveryReview:{round:state.methodRound,rows:rows.map(row=>({...row}))}};
 }
 export function mayReportTerminalBlocked(state) {
-  return state?.phase==='METHOD_BLOCKED'&&state.recoveryReview?.round===state.methodRound&&
+  return state?.phase==='METHOD_BLOCKED'&&Object.values(state.remoteDecisions??{}).every(d=>d.authentication.unattempted.length===0)&&state.recoveryReview?.round===state.methodRound&&
     state.recoveryReview.rows.length===state.unavailableCapabilities.length&&
     state.recoveryReview.rows.every(row=>['EXHAUSTED','DECLINED','NOT_APPLICABLE'].includes(row.disposition));
 }

@@ -281,7 +281,7 @@ test('remote execution requires independently verified current environment, not 
  const r=probe('ssh','store','round-1','VERIFIED',['server']);
  const remote=(overrides={})=>({id:'normal',project:'store',round:'round-1',environment:'staging',resource:'current-server',outcome:'VERIFIED',evidenceRef:'EV-SSH',role:'CURRENT',strictTrust:true,authenticated:true,projectMatch:true,authorityMatch:true,authorityEvidenceRef:'EV-deploy',...overrides});
  const row={...r,remoteBound:true,remoteEnvironment:'staging',environment:'staging',resource:'current-server',remoteBinding:{candidate:'normal',environment:'staging',resource:'current-server'}};
- const d=(probes,extra={})=>({...discovery(probes),remoteDiscoveries:[{project:'store',round:'round-1',environment:'staging',candidateIds:['normal'],probes:[remote(extra)]}]});
+ const d=(probes,extra={})=>{const p={id:'normal',project:'store',round:'round-1',environment:'staging',resource:'current-server',principalRef:'principal',identityRef:'identity',trustRef:'trust',clientRef:'client',authorizationRef:'EV-auth',associationRef:'EV-assoc'};return {...discovery(probes),remoteDiscoveries:[{project:'store',round:'round-1',environment:'staging',candidateIds:['normal'],probes:[remote(extra)],authentication:{project:'store',round:'round-1',environment:'staging',candidates:[p],attempts:[{...p,candidate:'normal',outcome:'AUTHENTICATED',strictTrust:true,evidenceRef:'EV-login'}]}}]};};
  assert.throws(()=>presentMethods(selected(),'store',discovery([r])));
  assert.throws(()=>presentMethods(selected(),'store',d([row],{role:'HISTORICAL'})));
  assert.throws(()=>presentMethods(selected(),'store',d([row],{authorityMatch:false})));

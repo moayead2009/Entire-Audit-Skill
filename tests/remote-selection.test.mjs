@@ -29,3 +29,17 @@ test('conflicting current resource identities, incomplete probes and wrong round
  assert.throws(()=>resolveRemoteEnvironment(input([probe('a',{round:'old'})])));
  assert.throws(()=>resolveRemoteEnvironment(input([probe('a',{authorityEvidenceRef:undefined})])));
 });
+
+import {reconcileAuthentication} from '../scripts/remote-selection.mjs';
+test('failed privileged login does not exhaust distinct previously authorized service identity',()=>{
+ const p={id:'login-a',project:'project',round:'round-1',environment:'staging',resource:'server',principalRef:'principal-a',identityRef:'identity-a',trustRef:'trust-a',clientRef:'client-a',authorizationRef:'EV-auth',associationRef:'EV-association'};
+ const q={...p,id:'login-b',principalRef:'principal-b'};
+ const attempt=(x,outcome)=>({...x,candidate:x.id,outcome,evidenceRef:'EV-result',strictTrust:true});
+ const i={project:p.project,round:p.round,environment:p.environment,candidates:[p,q],attempts:[attempt(p,'REJECTED')]};
+ assert.equal(reconcileAuthentication(i).status,'ALTERNATIVES_PENDING');
+ assert.deepEqual(reconcileAuthentication(i).unattempted,['login-b']);
+ assert.equal(reconcileAuthentication({...i,attempts:[...i.attempts,attempt(q,'AUTHENTICATED')]}).status,'AUTHENTICATION_AVAILABLE');
+ assert.throws(()=>reconcileAuthentication({...i,attempts:[{...attempt(p,'REJECTED'),principalRef:'principal-b'}]}));
+ assert.throws(()=>reconcileAuthentication({...i,candidates:[p,{...p,id:'duplicate'}]}));
+ assert.throws(()=>reconcileAuthentication({...i,attempts:[{...attempt(p,'AUTHENTICATED'),strictTrust:false}]}));
+});

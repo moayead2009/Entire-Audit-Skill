@@ -130,6 +130,7 @@ Use only existing authorized, technically scoped tools and safe pre-ingestion ou
 | scripts/scoped-evidence.mjs | Optional restricted read-only metric interface for trusted runners; not a host sandbox |
 | [Local static access recovery](docs/STATIC-SETUP.md), scripts/prepare-static.mjs | Executable metadata-only root discovery, screened private snapshot, pinned-baseline read-only inspection; independent from application runtime availability |
 | scripts/source-selection.mjs | Evidence-backed source freshness selection; rejects stale checkout bindings and separates metadata from verified access |
+| scripts/inventory-reconcile.mjs | Reconcile immutable tracked-tree metadata against screened, withheld, missing and excluded-subtree entries without exposing paths |
 | scripts/discover-remote.mjs, scripts/remote-selection.mjs | Project-associated trust metadata reconciliation; rejects historical/rescue servers and separates current identity from enforced access |
 | runtime-files.json, scripts/runtime-package.mjs | Explicit reviewed runtime package; excludes developer tests, demo subprocesses and CI |
 | assets/startup-flow.svg, assets/progress-dashboard.svg | Illustrative startup and live-progress visuals |

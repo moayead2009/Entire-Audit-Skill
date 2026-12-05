@@ -155,6 +155,10 @@ function validateContracts(version) {
   assert(skill.includes('scripts/remote-selection.mjs'));
   assert(JSON.parse(read('runtime-files.json')).includes('scripts/remote-selection.mjs'));
   assert(JSON.parse(read('runtime-files.json')).includes('scripts/discover-remote.mjs'));
+  assert(JSON.parse(read('runtime-files.json')).includes('scripts/inventory-reconcile.mjs'));
+  assert(skill.includes('A rejected login is evidence about one exact'));
+  assert(protocol.includes('reconcileAuthentication'));
+  assert(protocol.includes('within an excluded subtree, missing, or invalid type'));
   assert(skill.includes('scripts/source-selection.mjs'));
   assert(JSON.parse(read('runtime-files.json')).includes('scripts/source-selection.mjs'));
   assert(skill.includes('scripts/prepare-static.mjs') || skill.includes('executable static preparation helper'));
