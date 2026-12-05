@@ -26,25 +26,33 @@
   {
     "id": "CONTROL-OPERATING-RULES-04",
     "file": "references/OPERATING-RULES.md",
-    "heading": "Checkpoints, inventory, execution limits",
+    "heading": "Continuous full-file audit",
     "start": 26,
-    "end": 32,
-    "sha256": "88674936e63b314508a8ecfa692bf270f0e66b1319568c0ea91722fd9ff48c88"
+    "end": 29,
+    "sha256": "7859d2a6a136bc0dce7f4e6e58e824b8ca46d21f03151c33d136a23531b6ea17"
   },
   {
     "id": "CONTROL-OPERATING-RULES-05",
     "file": "references/OPERATING-RULES.md",
-    "heading": "Canonical gates (single authoritative contract)",
-    "start": 33,
-    "end": 40,
-    "sha256": "8baa6dc3033b08bb686593eef1a86594a6c8d2cf1b2d922b93ffcc36168e4b1e"
+    "heading": "Checkpoints, inventory, execution limits",
+    "start": 30,
+    "end": 36,
+    "sha256": "88674936e63b314508a8ecfa692bf270f0e66b1319568c0ea91722fd9ff48c88"
   },
   {
     "id": "CONTROL-OPERATING-RULES-06",
     "file": "references/OPERATING-RULES.md",
+    "heading": "Canonical gates (single authoritative contract)",
+    "start": 37,
+    "end": 44,
+    "sha256": "8baa6dc3033b08bb686593eef1a86594a6c8d2cf1b2d922b93ffcc36168e4b1e"
+  },
+  {
+    "id": "CONTROL-OPERATING-RULES-07",
+    "file": "references/OPERATING-RULES.md",
     "heading": "Report and approval",
-    "start": 41,
-    "end": 43,
+    "start": 45,
+    "end": 47,
     "sha256": "2ae418357e1550dbb8a1e37599915319a8421f77dbdc82567f05ac2be89d8bec"
   },
   {
@@ -188,55 +196,55 @@
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Progressive loading and feasibility",
     "start": 34,
-    "end": 37,
-    "sha256": "c0952038050dfe522b48b393ddb23b369db4cb3635676c15d1a7d5eb76138806"
+    "end": 39,
+    "sha256": "193d990755f61bd0177a87ea3686bf7a2917706290b8ae5b41c37672fcd027c8"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-06",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Stable IDs and checkpoint protocol",
-    "start": 38,
-    "end": 41,
+    "start": 40,
+    "end": 43,
     "sha256": "2073c89ed3916999035fca742808a8b80f26b8faecab7687b8cd45ebcf448791"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-07",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "P0 alert and containment",
-    "start": 42,
-    "end": 44,
+    "start": 44,
+    "end": 46,
     "sha256": "bf686c30c81fcaa75a24ab7e7a43623f040f08e418654df961ca0e6c22328279"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-08",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Regression record",
-    "start": 45,
-    "end": 47,
+    "start": 47,
+    "end": 49,
     "sha256": "3370720e5ce429b3f8f8fcd4b69a168ee1aa074254c9836e4e6a9f4673d0abb8"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-09",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Pre-ingestion redaction and untrusted live views",
-    "start": 48,
-    "end": 53,
+    "start": 50,
+    "end": 55,
     "sha256": "8409efe847ada8eb1aea0f268c378e42585000dc0144d8b5eb2331632f5031c6"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-10",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Local projection helper",
-    "start": 54,
-    "end": 56,
+    "start": 56,
+    "end": 58,
     "sha256": "e648a3f20f3ae0c9db5df38e87dc89095f325c9fc1c027231e923e65b00e9e68"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-11",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Worked safety and feasibility records",
-    "start": 57,
-    "end": 63,
+    "start": 59,
+    "end": 65,
     "sha256": "fb8b27fe426db69056a65a8e44371c377533c625713cd0aecb39a8d2e82389d6"
   },
   {

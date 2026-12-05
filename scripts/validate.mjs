@@ -130,6 +130,11 @@ function validateContracts(version) {
   }
   for (const file of ['EXAMPLE.md', 'docs/EXAMPLE-API.md']) validateExample(read(file), file, version);
   assert(read('README.md').includes('Release candidate ' + version));
+  assert(read('SKILL.md').includes('Mandatory complete audit execution'));
+  assert(read('SKILL.md').includes('Review every in-scope file individually'));
+  assert(read('SKILL.md').includes('Proceed directly from one completed batch to the next'));
+  assert(rules.includes('Continuous full-file audit'));
+
 }
 
 const version = validateMetadata();

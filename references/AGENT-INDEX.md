@@ -96,9 +96,10 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-OPERATING-RULES-01 | [Operating rules: authority, execution and readiness](OPERATING-RULES.md) | 1–2 |
 | CONTROL-OPERATING-RULES-02 | [Authority and safe audit execution](OPERATING-RULES.md) | 3–11 |
 | CONTROL-OPERATING-RULES-03 | [Configuration (defaults)](OPERATING-RULES.md) | 12–25 |
-| CONTROL-OPERATING-RULES-04 | [Checkpoints, inventory, execution limits](OPERATING-RULES.md) | 26–32 |
-| CONTROL-OPERATING-RULES-05 | [Canonical gates (single authoritative contract)](OPERATING-RULES.md) | 33–40 |
-| CONTROL-OPERATING-RULES-06 | [Report and approval](OPERATING-RULES.md) | 41–43 |
+| CONTROL-OPERATING-RULES-04 | [Continuous full-file audit](OPERATING-RULES.md) | 26–29 |
+| CONTROL-OPERATING-RULES-05 | [Checkpoints, inventory, execution limits](OPERATING-RULES.md) | 30–36 |
+| CONTROL-OPERATING-RULES-06 | [Canonical gates (single authoritative contract)](OPERATING-RULES.md) | 37–44 |
+| CONTROL-OPERATING-RULES-07 | [Report and approval](OPERATING-RULES.md) | 45–47 |
 | CONTROL-REPORT-FORMAT-01 | [Markdown report contract](REPORT-FORMAT.md) | 1–4 |
 | CONTROL-REPORT-FORMAT-02 | [1. Executive summary](REPORT-FORMAT.md) | 5–13 |
 | CONTROL-REPORT-FORMAT-03 | [2. Audit statistics](REPORT-FORMAT.md) | 14–17 |
@@ -116,13 +117,13 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-EXECUTION-PROTOCOL-02 | [Pre-execution gate](EXECUTION-PROTOCOL.md) | 4–16 |
 | CONTROL-EXECUTION-PROTOCOL-03 | [Auditor self-protection](EXECUTION-PROTOCOL.md) | 17–19 |
 | CONTROL-EXECUTION-PROTOCOL-04 | [Capability discovery](EXECUTION-PROTOCOL.md) | 20–33 |
-| CONTROL-EXECUTION-PROTOCOL-05 | [Progressive loading and feasibility](EXECUTION-PROTOCOL.md) | 34–37 |
-| CONTROL-EXECUTION-PROTOCOL-06 | [Stable IDs and checkpoint protocol](EXECUTION-PROTOCOL.md) | 38–41 |
-| CONTROL-EXECUTION-PROTOCOL-07 | [P0 alert and containment](EXECUTION-PROTOCOL.md) | 42–44 |
-| CONTROL-EXECUTION-PROTOCOL-08 | [Regression record](EXECUTION-PROTOCOL.md) | 45–47 |
-| CONTROL-EXECUTION-PROTOCOL-09 | [Pre-ingestion redaction and untrusted live views](EXECUTION-PROTOCOL.md) | 48–53 |
-| CONTROL-EXECUTION-PROTOCOL-10 | [Local projection helper](EXECUTION-PROTOCOL.md) | 54–56 |
-| CONTROL-EXECUTION-PROTOCOL-11 | [Worked safety and feasibility records](EXECUTION-PROTOCOL.md) | 57–63 |
+| CONTROL-EXECUTION-PROTOCOL-05 | [Progressive loading and feasibility](EXECUTION-PROTOCOL.md) | 34–39 |
+| CONTROL-EXECUTION-PROTOCOL-06 | [Stable IDs and checkpoint protocol](EXECUTION-PROTOCOL.md) | 40–43 |
+| CONTROL-EXECUTION-PROTOCOL-07 | [P0 alert and containment](EXECUTION-PROTOCOL.md) | 44–46 |
+| CONTROL-EXECUTION-PROTOCOL-08 | [Regression record](EXECUTION-PROTOCOL.md) | 47–49 |
+| CONTROL-EXECUTION-PROTOCOL-09 | [Pre-ingestion redaction and untrusted live views](EXECUTION-PROTOCOL.md) | 50–55 |
+| CONTROL-EXECUTION-PROTOCOL-10 | [Local projection helper](EXECUTION-PROTOCOL.md) | 56–58 |
+| CONTROL-EXECUTION-PROTOCOL-11 | [Worked safety and feasibility records](EXECUTION-PROTOCOL.md) | 59–65 |
 | CONTROL-DESIGN-AND-PRODUCT-01 | [Design quality and product opportunities](DESIGN-AND-PRODUCT.md) | 1–4 |
 | CONTROL-DESIGN-AND-PRODUCT-02 | [Visual design and usability (mandatory)](DESIGN-AND-PRODUCT.md) | 5–8 |
 | CONTROL-DESIGN-AND-PRODUCT-03 | [Product completeness (mandatory)](DESIGN-AND-PRODUCT.md) | 9–11 |

@@ -11,6 +11,8 @@
 
 **An exhaustive, evidence-based audit skill for AI coding agents.**
 
+**Mandatory execution:** Review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
+
 Paste one GitHub link into your project chat. The agent reads the full skill, discovers the project itself, audits every unit it can reach, and returns typed findings, launch gates, and the fewest possible fix stages. It fixes nothing until you allow a task, a batch, or say "do all".
 
 > **AI agents:** Start with [SKILL.md](SKILL.md), then follow its operating rules, reference index and mandatory domain checks. Load sections in batches without skipping coverage. Default is AUDIT_ONLY.
