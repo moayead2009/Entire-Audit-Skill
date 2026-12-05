@@ -5,7 +5,7 @@ Illustrative small, explicitly limited scope, no real execution.
 | Field | Value |
 |---|---|
 | Project / scope / environment | Fictional read-only catalog API; isolated loopback |
-| Baseline / skill revision / time / mode | fake-api-v1 / 1.0.0-rc.2 / 2026-12-04T00:00:00Z UTC / AUDIT_ONLY |
+| Baseline / skill revision / time / mode | fake-api-v1 / 1.0.0-rc.3 / 2026-12-04T00:00:00Z UTC / AUDIT_ONLY |
 | Blocked / unchecked / owner decisions | 0 / 0 / 0 |
 | Residual uncertainty / independence | Same-agent only; no production parity |
 | Private records / IDs | Fictional private workspace; INV-API, LED-API, EV-001, EV-002 |
@@ -18,7 +18,7 @@ Illustrative small, explicitly limited scope, no real execution.
 Unique findings: 1 (P2 ISSUE); P0/P1/P3/P4=0; suggestions=0; unchecked=0.
 
 ## 3. Launch readiness
-| Gate | Exact verdict | Reason |
+| Gate | Exact verdict | Evidence / reason / conditions |
 |---|---|---|
 | A | INCOMPLETE | Illustrative limited scope, not complete project coverage |
 | B | N/A (AUDIT_ONLY) | No remediation |
@@ -37,9 +37,9 @@ None.
 None.
 
 ## 7. Medium P2
-| ID / type | Category / location | Finding / impact | Launch blocker | Status | Evidence | Fix |
+| ID / type | Category / location | Finding / impact | Launch blocker | Status | Evidence | Proposed fix |
 |---|---|---|---|---|---|---|
-| ISSUE-001 | API / catalog | Invalid page parameter returns 500; client failure | Conditional | Open | EV-002 | Validate input; return documented 400 |
+| ISSUE-001 / ISSUE | API / catalog | Invalid page parameter returns 500; client failure | Conditional | Open | EV-002 | Validate input; return documented 400 |
 
 ## 8. Low P3
 None.

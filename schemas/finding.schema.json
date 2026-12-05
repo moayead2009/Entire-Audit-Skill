@@ -96,6 +96,19 @@
     "root_cause": {
       "type": "string",
       "minLength": 1
+    },
+    "closure_baseline": {
+      "type": "string",
+      "minLength": 1
+    },
+    "closure_test_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 1
     }
   },
   "required": [
@@ -122,14 +135,17 @@
           "type": {
             "const": "ISSUE"
           }
-        }
+        },
+        "type": "object"
       },
       "then": {
         "properties": {
           "id": {
-            "pattern": "^ISSUE-[0-9]+$"
+            "pattern": "^ISSUE-[0-9]+$",
+            "type": "string"
           }
-        }
+        },
+        "type": "object"
       }
     },
     {
@@ -138,14 +154,17 @@
           "type": {
             "const": "FEATURE"
           }
-        }
+        },
+        "type": "object"
       },
       "then": {
         "properties": {
           "id": {
-            "pattern": "^FEATURE-[0-9]+$"
+            "pattern": "^FEATURE-[0-9]+$",
+            "type": "string"
           }
-        }
+        },
+        "type": "object"
       }
     },
     {
@@ -154,14 +173,17 @@
           "type": {
             "const": "IMP"
           }
-        }
+        },
+        "type": "object"
       },
       "then": {
         "properties": {
           "id": {
-            "pattern": "^IMP-[0-9]+$"
+            "pattern": "^IMP-[0-9]+$",
+            "type": "string"
           }
-        }
+        },
+        "type": "object"
       }
     },
     {
@@ -170,14 +192,17 @@
           "type": {
             "const": "CLEANUP"
           }
-        }
+        },
+        "type": "object"
       },
       "then": {
         "properties": {
           "id": {
-            "pattern": "^CLEANUP-[0-9]+$"
+            "pattern": "^CLEANUP-[0-9]+$",
+            "type": "string"
           }
-        }
+        },
+        "type": "object"
       }
     },
     {
@@ -186,14 +211,48 @@
           "severity": {
             "const": "P4"
           }
-        }
+        },
+        "type": "object"
       },
       "then": {
         "properties": {
           "launch_blocker": {
             "const": "No"
           }
-        }
+        },
+        "type": "object"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "Verified-Closed"
+          }
+        },
+        "type": "object"
+      },
+      "then": {
+        "required": [
+          "closure_baseline",
+          "closure_test_ids"
+        ],
+        "properties": {
+          "closure_baseline": {
+            "type": "string",
+            "minLength": 1
+          },
+          "closure_test_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          }
+        },
+        "type": "object"
       }
     }
   ]

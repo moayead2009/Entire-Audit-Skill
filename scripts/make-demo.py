@@ -5,8 +5,18 @@ import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 root=Path(__file__).resolve().parents[1]
-source=Path(sys.argv[1])
-dest=root/'assets'
+import argparse
+parser=argparse.ArgumentParser()
+parser.add_argument('captures',type=Path)
+parser.add_argument('--output-dir',type=Path,required=True)
+args=parser.parse_args()
+source=args.captures.resolve()
+dest=args.output_dir.resolve()
+if dest==root/'assets' or root/'assets' in dest.parents:
+ parser.error('Use a separate output directory; published assets require manual review.')
+dest.mkdir(parents=True,exist_ok=True)
+if any((dest/name).exists() for name in ['demo.gif','social-preview.png']):
+ parser.error('Refusing to overwrite existing output.')
 font_paths=['/System/Library/Fonts/Supplemental/Arial.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf','C:/Windows/Fonts/arial.ttf']
 bold_paths=['/System/Library/Fonts/Supplemental/Arial Bold.ttf','/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf','C:/Windows/Fonts/arialbd.ttf']
 def f(size,bold=False):

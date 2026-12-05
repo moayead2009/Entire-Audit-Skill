@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Audit Only by Default](https://img.shields.io/badge/Default-AUDIT_ONLY-green.svg)](#modes-and-optional-settings)
 [![Sections](https://img.shields.io/badge/Coverage-164_indexed_sections-purple.svg)](#repository-structure)
-[![Release candidate](https://img.shields.io/badge/release-v1.0.0--rc.2-orange.svg)](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.2)
+[![Release candidate](https://img.shields.io/badge/release-v1.0.0--rc.3-orange.svg)](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.3)
 [![Installation targets](https://img.shields.io/badge/install%20layouts-3%20checked%20(native%20runs%20pending)-blue.svg)](docs/COMPATIBILITY.md)
 [![skills.sh](https://skills.sh/b/moayead2009/entire-audit-skill)](https://skills.sh/moayead2009/entire-audit-skill/entire-audit)
 
@@ -99,16 +99,24 @@ Use existing authorized tools. No additional connectors, permission grants or ex
 | references/REPORT-FORMAT.md | Markdown report contract |
 | templates/, schemas/ | Private record structure and validation schemas |
 | scripts/, tests/ | Static validation and evaluation fixtures |
-| docs/ | Installation, compatibility, troubleshooting and privacy |
+| docs/ | Installation, compatibility, verification, troubleshooting, security and privacy |
+| references/domains/ | 82 generated paired-topic modules; exact source alternative |
+| references/AGENT-INDEX.md | Compact topic and mandatory control index |
+| references/control-checklist.json | Governing and annex coverage registry |
+| scripts/redact.mjs, scripts/records.mjs | Optional local projection, fingerprints and reconciliation |
+| package.json, package-lock.json | Locked optional validator dependencies |
+| requirements-demo.txt | Optional demonstration generation dependency |
+
+The [execution protocol](references/EXECUTION-PROTOCOL.md) defines safety, capability probes, bounded reference batches, stable IDs and checkpoint fingerprints. [Domain annexes](references/DOMAIN-ANNEXES.md) add applicable standards and non-web checks. The [checklist](references/checklist.json) indexes all mandatory-if-applicable source sections; it does not replace reading the source. Entire audits can be lengthy: estimate work from the actual inventory and checkpoint rather than reducing required coverage.
+
+For chat-only agents, start with the [compact agent index](references/AGENT-INDEX.md) and read paired topic modules in bounded batches; avoid loading the detailed generated checklist as prompt text. Prefer a reviewed pinned checkout or native skill install. A URL alone may be insufficient on hosts with fetch limits.
 
 ## Status and validation
 
-Release candidate 1.0.0-rc.2. Codex, Cursor and Claude Code installation layouts were verified through the skills CLI; native agent execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). [![Static validation](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml)
+Release candidate 1.0.0-rc.3. Codex, Cursor and Claude Code installation layouts were verified through the skills CLI; native agent execution is not yet independently verified; see [compatibility matrix](docs/COMPATIBILITY.md). [![Static validation](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml/badge.svg)](https://github.com/moayead2009/Entire-Audit-Skill/actions/workflows/validate.yml)
 
-Run `npm ci --ignore-scripts --no-audit --no-fund`, `npm run validate` and `npm test` from the repository root; the validator checks metadata, exact index ranges and hashes, schemas, sample records, links/anchors and report structure. See [verification results](docs/VERIFICATION.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate.
+Run `npm ci --ignore-scripts --no-audit --no-fund`, `npm run validate` and `npm test` from the repository root; the validator checks metadata, exact index ranges and hashes, schemas, sample records, links/anchors and report structure. See [verification results](docs/VERIFICATION.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md). Stable release requires the documented verification gate. The external skills.sh Snyk HIGH warning has not yet been independently cleared. See [security assessment](docs/SKILL-SECURITY.md).
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
-The [execution protocol](references/EXECUTION-PROTOCOL.md) defines safety, capability probes, bounded reference batches, stable IDs and checkpoint fingerprints. [Domain annexes](references/DOMAIN-ANNEXES.md) add applicable standards and non-web checks. The [checklist](references/checklist.json) indexes all mandatory-if-applicable source sections; it does not replace reading the source. Entire audits can be lengthy: estimate work from the actual inventory and checkpoint rather than reducing required coverage.

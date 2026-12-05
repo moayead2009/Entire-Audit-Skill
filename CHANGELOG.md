@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0-rc.3 — second independent review corrections
+- Restored CI after paste-link metadata requirements; fixed test-type extraction and added an independent regression check.
+- Added 82 generated paired-topic modules and compact agent index plus governing control coverage. Original source ranges and requirements retained; semantic consolidation not certified.
+- Tightened report/authority contracts, checkpoint v3 runtime schema, evidence relationships, fingerprint normalization and clean/residual-risk gate distinctions.
+- Added safe local projection, report skeleton, explicit 2026 AI risk mappings, additional boundary checks, CI syntax and history scanning, and isolated demo output.
+- Native execution and third-party HIGH security reassessment remain pending. No stable release claim.
+
 ## 1.0.0-rc.2 — independent review corrections
 - Canonical gate and report contracts; preserved all 164 original indexed sections in order.
 - Operational safety gate, auditor prompt-injection defense, capability probes, bounded loading and checkpoint fingerprints; added domain annexes and privacy procedures.

@@ -4,18 +4,11 @@
 [OPERATING-RULES.md](OPERATING-RULES.md) is authoritative for gates, authority and configuration; [REPORT-FORMAT.md](REPORT-FORMAT.md) is authoritative for output; [EXECUTION-PROTOCOL.md](EXECUTION-PROTOCOL.md) specifies execution. All applicable domain tests and evidence obligations below remain mandatory. Resolve residual conflicts by those contracts and record the conflict; never weaken safety or coverage.
 
 
-These sections are mandatory. They strengthen the inventory, coverage ledger,
-atomic tests, evidence, findings, stages, and gates. They do not replace the
-owner output format: Markdown summary with five information groups, HIGH / MEDIUM / LOW typed items,
-POST-LAUNCH BACKLOG for P4, fewest combined stages with tasks, then Stage 1
-Task 1 as Broken item / Risk / Fix. Wait for owner allowance before fixing or
-moving to the next task or stage, unless the owner explicitly gave a batch
-size or said "do all". If there are no P0-P3 items, write "STAGES: none" and
-"Stage 1, Task 1: none"; do not invent a task.
+These sections supplement the inventory, ledger, evidence, findings, stages and gates. Use the sole conversation format REPORT-FORMAT.md and the authority rules in OPERATING-RULES.md. Never invent tasks.
 
 Canonical taxonomy: severity P0-P4; Launch Blocker Yes / Conditional / No;
 atomic status Pass / Fail / Blocked / Not Run / N/A; item types ISSUE-*,
-FEATURE-*, IMP-*, CLEANUP-*. HIGH = P0/P1, MEDIUM = P2, LOW = P3. P4 belongs
+FEATURE-*, IMP-*, CLEANUP-*. Report severities separately as P0, P1, P2 and P3. P4 belongs
 only in POST-LAUNCH BACKLOG, never in launch stages.
 
 ## 43. Finding, stage, and change lifecycle control
@@ -30,7 +23,7 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
 - A stage is complete only when every P0-P3 item assigned to it is
   Verified-Closed. Moving an item to a later stage does not reduce open work
   and must be shown in counts and history.
-- Every P0-P3 item appears exactly once in stages. Every P4 item appears
+- Every P0-P3 item appears once in roadmap history or active stages. Every P4 item appears
   exactly once in POST-LAUNCH BACKLOG. No item disappears between records,
   chat, stages, fixes, and re-audit.
 - A fix that creates a new defect creates a new linked item. The original item
@@ -118,7 +111,7 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
   consent where relevant, data export/deletion, and launch communications.
 - Scores and recommendations are supporting analysis only. They must not
   replace, contradict, or soften Gate A/B/C verdicts and must not appear in
-  the concise chat report.
+  the REPORT-FORMAT.md report.
 - Evidence: rendered claims, checkout/test payment records, entitlement tests,
   analytics event capture, consent tests, legal-page checks, and support-flow
   tests.
@@ -181,10 +174,7 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
 
 # Part 4 - Conflict, Authority, and Gate Rules
 
-- Owner format and allowance rule govern chat output and execution order:
-  Markdown summary with five information groups, HIGH / MEDIUM / LOW, POST-LAUNCH BACKLOG, fewest stages,
-  Stage 1 Task 1 Broken item / Risk / Fix, then wait. Batch size or "do all"
-  authorizes only that batch continuously within safety limits.
+- REPORT-FORMAT.md governs chat output; OPERATING-RULES.md governs scoped allowance and separate approval for high-impact changes.
 - AUDIT_ONLY makes no implementation changes. If the owner allows a task after
   an AUDIT_ONLY report, only that authorized task or batch converts to
   AUDIT_FIX_REAUDIT execution; update mode, baseline, records, and Gate B from
@@ -431,7 +421,7 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
 - Records must not contain secret values, production/customer data, private
   messages, full payment data, or unnecessary personal data. Use synthetic or
   sanitized evidence and reference secret names/locations only.
-- The concise chat report still shows the exact records location and record IDs
+- The REPORT-FORMAT.md report still shows the exact records location and record IDs
   in the Markdown summary with five information groups. Detailed records are not dumped into chat unless the
   owner asks.
 
@@ -615,10 +605,8 @@ only to an owner-authorized task, batch with a stated batch size, or explicit
 do-all instruction, and only within that allowance. Severity stays P0-P4, with
 P4 only in POST-LAUNCH BACKLOG. Item types stay ISSUE-*, FEATURE-*, IMP-*, and
 CLEANUP-*. Launch Blocker stays Yes, Conditional, or No. Atomic status stays
-Pass, Fail, Blocked, Not Run, or N/A. HIGH is P0/P1, MEDIUM is P2, LOW is P3.
-Chat output still uses the Markdown summary with five information groups, HIGH / MEDIUM / LOW, backlog, fewest
-combined stages, then Stage 1 Task 1 as Broken item / Risk / Fix, then wait
-for allowance unless batch size or do-all was explicitly given. Gate A is
+Pass, Fail, Blocked, Not Run, or N/A. Report severities separately as P0, P1, P2 and P3.
+Chat output uses REPORT-FORMAT.md; wait for scoped allowance as defined in OPERATING-RULES.md. Gate A is
 PASS / INCOMPLETE / INSUFFICIENT EVIDENCE. Gate B is PASS / IN PROGRESS /
 BLOCKED / N/A (AUDIT_ONLY). Gate C is READY / CONDITIONALLY READY / NOT READY /
 INSUFFICIENT EVIDENCE. No score, merged commit, deploy, HTTP 200, or broad
@@ -773,7 +761,7 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
   upgrade plus proration plus entitlement, consent withdrawal plus retained
   analytics, claim on marketing page plus lower limit in product. Scores and
   recommendations never replace or soften Gate A, B, or C and never appear in
-  the concise chat report.
+  the REPORT-FORMAT.md report.
 - Evidence required: rendered claim beside product behaviour (T02/T09/T10 and
   T15 for crawl or index artefacts), event capture with consent state,
   checkout and provider records in test mode (T13), entitlement request and
@@ -1417,10 +1405,7 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
   uncertainty small in count but critical in surface, accepted risk with no
   expiry or review trigger; combination - independence limitation plus parity
   gap plus blocked critical test, each softening assurance together. Residual
-  uncertainty appears in persistent records and is summarized in the structured Markdown summary, and gate verdicts reflect it under section 65. Part 4 authority
-  still governs output: Markdown summary with five information groups, HIGH / MEDIUM / LOW, POST-LAUNCH
-  BACKLOG, fewest stages, Stage 1 Task 1 Broken item / Risk / Fix, then wait
-  for allowance unless batch size or do-all was explicitly authorized.
+  uncertainty appears in persistent records and is summarized in the structured Markdown summary, and gate verdicts reflect it under section 65. REPORT-FORMAT.md governs output and OPERATING-RULES.md governs allowance.
 - Evidence required: residual-uncertainty register (T01) linked to atomic
   tests, findings, parity, independence, and gate analysis, plus an assurance
   statement naming scope, baseline, environments, inventory, atomic tests,

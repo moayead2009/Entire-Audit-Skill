@@ -119,64 +119,64 @@ Preamble: lines 1–22
 
 ## sections-43-70.md
 
-Preamble: lines 1–20
+Preamble: lines 1–13
 
 | Section | Lines |
 |---|---|
-| 43. Finding, stage, and change lifecycle control | 21–45 |
-| 44. Every file, account, service, and external surface | 46–66 |
-| 45. Admin configurability and operations control | 67–86 |
-| 46. AI features, automation, RAG, and agent systems | 87–106 |
-| 47. Analytics, product completeness, and commercial readiness | 107–125 |
-| 48. Fraud, abuse, capacity, failure, and endurance testing | 126–146 |
-| 49. Standards, research, and readiness scoring | 147–163 |
-| 50. Documentation and maintainability proof | 164–207 |
-| 51. Atomic test coverage and evidence binding | 208–246 |
-| 52. Combination testing and criticality | 247–268 |
-| 53. Source-code execution coverage | 269–286 |
-| 54. Advanced testing methodologies | 287–313 |
-| 55. Automated test quality and suppression audit | 314–331 |
-| 56. Requirements traceability | 332–344 |
-| 57. Cross-component and end-to-end workflow testing | 345–358 |
-| 58. Complete state-transition testing | 359–372 |
-| 59. Independent expected results and oracle control | 373–386 |
-| 60. Formal threat modelling and standards mapping | 387–402 |
-| 61. Project-specific test expansion | 403–417 |
-| 62. Isolated persistent machine-readable records | 418–437 |
-| 63. Dependency-based regression and change impact | 438–454 |
-| 64. Genuinely independent verification and blind packet | 455–480 |
-| 65. Objective completion gates - exact enums and rules | 481–525 |
-| 66. Continuous regression protection | 526–544 |
-| 67. Production environment parity | 545–559 |
-| 68. Measurable acceptance criteria | 560–573 |
-| 69. Coverage verification and N/A audit | 574–591 |
-| 70. Residual uncertainty and honest assurance | 592–630 |
-| Expansion Section 43 - Finding, stage, and change lifecycle control | 631–664 |
-| Expansion Section 44 - Every file, account, service, and external surface | 665–698 |
-| Expansion Section 45 - Admin configurability and operations control | 699–730 |
-| Expansion Section 46 - AI features, automation, RAG, and agent systems | 731–761 |
-| Expansion Section 47 - Analytics, product completeness, and commercial readiness | 762–793 |
-| Expansion Section 48 - Fraud, abuse, capacity, failure, and endurance testing | 794–823 |
-| Expansion Section 49 - Standards, research, and readiness scoring | 824–849 |
-| Expansion Section 50 - Documentation and maintainability proof | 850–876 |
-| Expansion Section 51 - Atomic test coverage and evidence binding | 877–911 |
-| Expansion Section 52 - Combination testing and criticality | 912–942 |
-| Expansion Section 53 - Source-code execution coverage | 943–968 |
-| Expansion Section 54 - Advanced testing methodologies | 969–1003 |
-| Expansion Section 55 - Automated test quality and suppression audit | 1004–1031 |
-| Expansion Section 56 - Requirements traceability | 1032–1055 |
-| Expansion Section 57 - Cross-component and end-to-end workflow testing | 1056–1079 |
-| Expansion Section 58 - Complete state-transition testing | 1080–1103 |
-| Expansion Section 59 - Independent expected results and oracle control | 1104–1125 |
-| Expansion Section 60 - Formal threat modelling and standards mapping | 1126–1152 |
-| Expansion Section 61 - Project-specific test expansion | 1153–1176 |
-| Expansion Section 62 - Isolated persistent machine-readable records | 1177–1205 |
-| Expansion Section 63 - Dependency-based regression and change impact | 1206–1230 |
-| Expansion Section 64 - Genuinely independent verification and blind packet | 1231–1261 |
-| Expansion Section 65 - Objective completion gates - exact enums and rules | 1262–1308 |
-| Expansion Section 66 - Continuous regression protection | 1309–1331 |
-| Expansion Section 67 - Production environment parity | 1332–1357 |
-| Expansion Section 68 - Measurable acceptance criteria | 1358–1383 |
-| Expansion Section 69 - Coverage verification and N/A audit | 1384–1408 |
-| Expansion Section 70 - Residual uncertainty and honest assurance | 1409–1436 |
+| 43. Finding, stage, and change lifecycle control | 14–38 |
+| 44. Every file, account, service, and external surface | 39–59 |
+| 45. Admin configurability and operations control | 60–79 |
+| 46. AI features, automation, RAG, and agent systems | 80–99 |
+| 47. Analytics, product completeness, and commercial readiness | 100–118 |
+| 48. Fraud, abuse, capacity, failure, and endurance testing | 119–139 |
+| 49. Standards, research, and readiness scoring | 140–156 |
+| 50. Documentation and maintainability proof | 157–197 |
+| 51. Atomic test coverage and evidence binding | 198–236 |
+| 52. Combination testing and criticality | 237–258 |
+| 53. Source-code execution coverage | 259–276 |
+| 54. Advanced testing methodologies | 277–303 |
+| 55. Automated test quality and suppression audit | 304–321 |
+| 56. Requirements traceability | 322–334 |
+| 57. Cross-component and end-to-end workflow testing | 335–348 |
+| 58. Complete state-transition testing | 349–362 |
+| 59. Independent expected results and oracle control | 363–376 |
+| 60. Formal threat modelling and standards mapping | 377–392 |
+| 61. Project-specific test expansion | 393–407 |
+| 62. Isolated persistent machine-readable records | 408–427 |
+| 63. Dependency-based regression and change impact | 428–444 |
+| 64. Genuinely independent verification and blind packet | 445–470 |
+| 65. Objective completion gates - exact enums and rules | 471–515 |
+| 66. Continuous regression protection | 516–534 |
+| 67. Production environment parity | 535–549 |
+| 68. Measurable acceptance criteria | 550–563 |
+| 69. Coverage verification and N/A audit | 564–581 |
+| 70. Residual uncertainty and honest assurance | 582–618 |
+| Expansion Section 43 - Finding, stage, and change lifecycle control | 619–652 |
+| Expansion Section 44 - Every file, account, service, and external surface | 653–686 |
+| Expansion Section 45 - Admin configurability and operations control | 687–718 |
+| Expansion Section 46 - AI features, automation, RAG, and agent systems | 719–749 |
+| Expansion Section 47 - Analytics, product completeness, and commercial readiness | 750–781 |
+| Expansion Section 48 - Fraud, abuse, capacity, failure, and endurance testing | 782–811 |
+| Expansion Section 49 - Standards, research, and readiness scoring | 812–837 |
+| Expansion Section 50 - Documentation and maintainability proof | 838–864 |
+| Expansion Section 51 - Atomic test coverage and evidence binding | 865–899 |
+| Expansion Section 52 - Combination testing and criticality | 900–930 |
+| Expansion Section 53 - Source-code execution coverage | 931–956 |
+| Expansion Section 54 - Advanced testing methodologies | 957–991 |
+| Expansion Section 55 - Automated test quality and suppression audit | 992–1019 |
+| Expansion Section 56 - Requirements traceability | 1020–1043 |
+| Expansion Section 57 - Cross-component and end-to-end workflow testing | 1044–1067 |
+| Expansion Section 58 - Complete state-transition testing | 1068–1091 |
+| Expansion Section 59 - Independent expected results and oracle control | 1092–1113 |
+| Expansion Section 60 - Formal threat modelling and standards mapping | 1114–1140 |
+| Expansion Section 61 - Project-specific test expansion | 1141–1164 |
+| Expansion Section 62 - Isolated persistent machine-readable records | 1165–1193 |
+| Expansion Section 63 - Dependency-based regression and change impact | 1194–1218 |
+| Expansion Section 64 - Genuinely independent verification and blind packet | 1219–1249 |
+| Expansion Section 65 - Objective completion gates - exact enums and rules | 1250–1296 |
+| Expansion Section 66 - Continuous regression protection | 1297–1319 |
+| Expansion Section 67 - Production environment parity | 1320–1345 |
+| Expansion Section 68 - Measurable acceptance criteria | 1346–1371 |
+| Expansion Section 69 - Coverage verification and N/A audit | 1372–1396 |
+| Expansion Section 70 - Residual uncertainty and honest assurance | 1397–1421 |
 

@@ -48,3 +48,9 @@ test('do-all cannot replace exact high-impact service authorization',()=>{
  assert.equal(permitted(x),false);
  assert.equal(permitted({...x,exactHighImpactApproval:true,rollback:true,verifiedTarget:true}),true);
 });
+
+test('accepted blocked tests cannot masquerade as clean passes',()=>{
+ assert.equal(gates({...clean,blocked:1,acceptedRisk:true}).c,'NOT READY');
+ assert.equal(gates({...clean,blocked:1,acceptedRisk:true,residualPasses:2,cleanPasses:0}).c,'CONDITIONALLY READY');
+ assert.equal(gates({...clean,blocked:1,acceptedRisk:false}).c,'NOT READY');
+});

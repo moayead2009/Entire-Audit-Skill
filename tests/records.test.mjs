@@ -17,3 +17,22 @@ test('large ledger reconciles without guessing counts',()=>{
  const r=reconcile(x);assert.deepEqual(r.errors,[]);assert.equal(r.required,1000);assert.equal(r.executed,200);assert.equal(r.coverage,20)
 });
 test('zero denominator is N/A; unchecked separate',()=>{const x=fixture();x.tests=[];x.evidence=[];x.findings=[];x.stages=[];x.suggestions=[];x.unchecked=['REQ-X'];const r=reconcile(x);assert.equal(r.coverage,null);assert.equal(r.unchecked,1)});
+import {recordFingerprint,findingKey} from '../scripts/records.mjs';
+import {reportSkeleton} from '../scripts/report-skeleton.mjs';
+test('set-valued scopes normalized but ordered lists preserved',()=>{
+ assert.equal(recordFingerprint('scope',{targets:['B','A','A']}),recordFingerprint('scope',{targets:['A','B']}));
+ assert.notEqual(recordFingerprint('configuration',{steps:['A','B']}),recordFingerprint('configuration',{steps:['B','A']}));
+ assert.equal(findingKey({kind:'ISSUE',unitIds:['B','A'],requirementIds:['R'],rootCauseCode:'ownership'}),findingKey({kind:'ISSUE',unitIds:['A','B'],requirementIds:['R'],rootCauseCode:'ownership'}));
+});
+test('one failure can link to distinct findings; held items go to history',()=>{
+ const x=fixture();x.findings.push({...x.findings[0],id:'ISSUE-002',root_cause:'distinct defect',status:'Owner Decision'});
+ x.history=[{ids:['ISSUE-002']}];assert.deepEqual(reconcile(x).errors,[]);
+ x.findings[1].status='Verified-Closed';assert(reconcile(x).errors.some(e=>e.includes('unverified closure')));
+});
+test('explicit same-baseline evidence sharing and finding parity',()=>{
+ const x=fixture();x.tests.push({...x.tests[0],id:'T-002',status:'Pass'});x.evidence[0].shared_test_ids=['T-002'];assert.deepEqual(reconcile(x).errors,[]);
+ x.tests[1].baseline='different';assert(reconcile(x).errors.some(e=>e.includes('binding')));
+});
+test('report skeleton contains 18 numbered sections',()=>{
+ const x=fixture();const s=reportSkeleton(x,reconcile(x));assert.equal([...s.matchAll(/^## \d+\./gm)].length,18);assert(s.includes('NOT a completed audit'));
+});

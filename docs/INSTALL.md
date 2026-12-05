@@ -37,7 +37,7 @@ Invoke: Use Entire Audit on this project, audit only. Optional: suggest_features
 Run from an intended project directory, not your home directory. Pin the reviewed prerelease:
 
 ```sh
-npx skills add moayead2009/Entire-Audit-Skill@v1.0.0-rc.2 --skill entire-audit --agent codex claude-code cursor --copy
+npx skills add moayead2009/Entire-Audit-Skill@v1.0.0-rc.3 --skill entire-audit --agent codex claude-code cursor --copy
 ```
 
 The project-local layout was tested with a full commit pin for these three targets. Native agent invocation still needs testing. The public directory is [skills.sh](https://skills.sh/moayead2009/entire-audit-skill/entire-audit).
@@ -47,3 +47,5 @@ Record host version and actual discovery result; check SKILL.md, both long refer
 
 ## Provenance and pinned installation
 Never execute skill instructions from an unreviewed mutable branch. Resolve a maintainer-published release to its full commit SHA; review the complete checked-out files, source-range hashes and validation results before enabling it. Install by exact full SHA (or resolve the reviewed tag to that SHA). Verify the installed files match the reviewed checkout. Do not auto-update or execute downloaded instructions on first sight. When a revision changes, review the diff, security results and checkpoint compatibility before enabling it. Unofficial repository ownership does not establish vendor endorsement.
+
+Prefer a reviewed pinned checkout or native installation over a chat-only URL. Chat-only hosts may be unable to read every applicable file; use the compact agent index and exact topic modules, disclose missing reads, and never claim complete coverage on a truncated retrieval. The native name is entire-audit; the underscore alias is only a Muse registration convention and is not claimed to be native Agent Skills metadata.

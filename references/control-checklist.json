@@ -1,0 +1,346 @@
+[
+  {
+    "id": "CONTROL-OPERATING-RULES-01",
+    "file": "references/OPERATING-RULES.md",
+    "heading": "Operating rules: authority, execution and readiness",
+    "start": 1,
+    "end": 2,
+    "sha256": "c42f3e8154ae090d1f8e4c74aef7305e2f79cd6b0bd8810827d3f61e107957fa"
+  },
+  {
+    "id": "CONTROL-OPERATING-RULES-02",
+    "file": "references/OPERATING-RULES.md",
+    "heading": "Authority and safe audit execution",
+    "start": 3,
+    "end": 11,
+    "sha256": "6e2d8bd640adc7dc75fb8f5fb504481de32a9733248c1e422bca807eaea5734b"
+  },
+  {
+    "id": "CONTROL-OPERATING-RULES-03",
+    "file": "references/OPERATING-RULES.md",
+    "heading": "Configuration (defaults)",
+    "start": 12,
+    "end": 25,
+    "sha256": "e7f6edbe136c78dc10891de89255bc71439153db1ae910aa73858061de0b79d4"
+  },
+  {
+    "id": "CONTROL-OPERATING-RULES-04",
+    "file": "references/OPERATING-RULES.md",
+    "heading": "Checkpoints, inventory, execution limits",
+    "start": 26,
+    "end": 32,
+    "sha256": "88674936e63b314508a8ecfa692bf270f0e66b1319568c0ea91722fd9ff48c88"
+  },
+  {
+    "id": "CONTROL-OPERATING-RULES-05",
+    "file": "references/OPERATING-RULES.md",
+    "heading": "Canonical gates (single authoritative contract)",
+    "start": 33,
+    "end": 40,
+    "sha256": "5653ffa6ead7108e91801a31058c59c454ecb030510f59707e75f2f9a481196b"
+  },
+  {
+    "id": "CONTROL-OPERATING-RULES-06",
+    "file": "references/OPERATING-RULES.md",
+    "heading": "Report and approval",
+    "start": 41,
+    "end": 43,
+    "sha256": "2ae418357e1550dbb8a1e37599915319a8421f77dbdc82567f05ac2be89d8bec"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-01",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "Markdown report contract",
+    "start": 1,
+    "end": 4,
+    "sha256": "27140a7f30fd180032d85e1d81e5392032a63a86a27ead443fa02e1dc3a52340"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-02",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "1. Executive summary",
+    "start": 5,
+    "end": 13,
+    "sha256": "0bcbeccfa21cc240497b99548f35fdcb3fdc57edb1c70b77fb127f5740d005ee"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-03",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "2. Audit statistics",
+    "start": 14,
+    "end": 17,
+    "sha256": "38d4904cb6beb329db647783d8a4272a817ecd03f77981730b1f46dd0a6da72f"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-04",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "3. Launch readiness",
+    "start": 18,
+    "end": 21,
+    "sha256": "9ec302f6d78c334d1c6ec56f58f4a7dc03f1e964d9286cef18dd446e9a2fade2"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-05",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "4. Audit category breakdown",
+    "start": 22,
+    "end": 25,
+    "sha256": "15dd6cc63a895455f3aa6ecc22004e63b945976e3efe0c991765cbc7918f868e"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-06",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "5–8. Findings by severity",
+    "start": 26,
+    "end": 30,
+    "sha256": "4e0483553d3ff6e958e2af49c5744dfc72ad0f47bf20f74730369a3c2c7eccf9"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-07",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "9–12. Focus views",
+    "start": 31,
+    "end": 35,
+    "sha256": "71e58dfeae425fc7bab859562c4c83d259c3579c227d615843808fa6d178b5f0"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-08",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "13. Optional feature suggestions",
+    "start": 36,
+    "end": 39,
+    "sha256": "f5e76bf3869ab03ccdad7120198931286248576397558be11e118ab8c9c972d2"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-09",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "14. Blocked / unverified / owner decisions",
+    "start": 40,
+    "end": 43,
+    "sha256": "7fb649e48e1829ee3695161d348022a78dea5db9f651a3e9ef3bc50cce4d21f2"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-10",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "15. Post-launch backlog",
+    "start": 44,
+    "end": 47,
+    "sha256": "213a837424024ce349012bf40251d0498fd6fe4876b3dcaf9baf488f74d086e0"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-11",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "16. Implementation roadmap",
+    "start": 48,
+    "end": 51,
+    "sha256": "c164c209b22d2e664f90231ee63586ba2dda5ece6b9163fe9232d1bbd1f69a8c"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-12",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "17. Next task",
+    "start": 52,
+    "end": 55,
+    "sha256": "e067d5ac53552531a7264ee2e4b814d08c49e9f1a7bcacb6d1c353e6a4784e9d"
+  },
+  {
+    "id": "CONTROL-REPORT-FORMAT-13",
+    "file": "references/REPORT-FORMAT.md",
+    "heading": "18. Evidence and limitations",
+    "start": 56,
+    "end": 58,
+    "sha256": "1037557c4d79809b6b4a77ae07abe6890913c30921dd4d318c64948c16ef1fab"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-01",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Execution protocol — mandatory operational controls",
+    "start": 1,
+    "end": 3,
+    "sha256": "3aea957edf643b97b394c784b975fc3cb4955a0c7a1f439707c66b3420a5428b"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-02",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Pre-execution gate",
+    "start": 4,
+    "end": 16,
+    "sha256": "433939b6e227d46d587c6a74dd6fa2829c4888319963f6a0871c2718a6958871"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-03",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Auditor self-protection",
+    "start": 17,
+    "end": 19,
+    "sha256": "8332d43908f6738d7dfb680657a32015edfc6e5e94e2dc893ec73d35da82892b"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-04",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Capability discovery",
+    "start": 20,
+    "end": 33,
+    "sha256": "44731db81f8ec5ed12b916369a046bc79ee3bd4ed0ea263f979167e80c482631"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-05",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Progressive loading and feasibility",
+    "start": 34,
+    "end": 37,
+    "sha256": "c0952038050dfe522b48b393ddb23b369db4cb3635676c15d1a7d5eb76138806"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-06",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Stable IDs and checkpoint protocol",
+    "start": 38,
+    "end": 41,
+    "sha256": "2073c89ed3916999035fca742808a8b80f26b8faecab7687b8cd45ebcf448791"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-07",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "P0 alert and containment",
+    "start": 42,
+    "end": 44,
+    "sha256": "bf686c30c81fcaa75a24ab7e7a43623f040f08e418654df961ca0e6c22328279"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-08",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Regression record",
+    "start": 45,
+    "end": 47,
+    "sha256": "3370720e5ce429b3f8f8fcd4b69a168ee1aa074254c9836e4e6a9f4673d0abb8"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-09",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Pre-ingestion redaction and untrusted live views",
+    "start": 48,
+    "end": 53,
+    "sha256": "8409efe847ada8eb1aea0f268c378e42585000dc0144d8b5eb2331632f5031c6"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-10",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Local projection helper",
+    "start": 54,
+    "end": 56,
+    "sha256": "e648a3f20f3ae0c9db5df38e87dc89095f325c9fc1c027231e923e65b00e9e68"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-11",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Worked safety and feasibility records",
+    "start": 57,
+    "end": 63,
+    "sha256": "fb8b27fe426db69056a65a8e44371c377533c625713cd0aecb39a8d2e82389d6"
+  },
+  {
+    "id": "CONTROL-DESIGN-AND-PRODUCT-01",
+    "file": "references/DESIGN-AND-PRODUCT.md",
+    "heading": "Design quality and product opportunities",
+    "start": 1,
+    "end": 4,
+    "sha256": "6b0ae72d2f7b80fbea17197efeafc58cbc5a7aa85a687f00789241a84d286c0a"
+  },
+  {
+    "id": "CONTROL-DESIGN-AND-PRODUCT-02",
+    "file": "references/DESIGN-AND-PRODUCT.md",
+    "heading": "Visual design and usability (mandatory)",
+    "start": 5,
+    "end": 8,
+    "sha256": "507991db3e82a26443decfaa515836f1b18eddd1794e616a130812c80a3e2dd8"
+  },
+  {
+    "id": "CONTROL-DESIGN-AND-PRODUCT-03",
+    "file": "references/DESIGN-AND-PRODUCT.md",
+    "heading": "Product completeness (mandatory)",
+    "start": 9,
+    "end": 11,
+    "sha256": "37892dc189a41af11c1be46717872c66374ca281c5d43841c6168d62b43fd5df"
+  },
+  {
+    "id": "CONTROL-DESIGN-AND-PRODUCT-04",
+    "file": "references/DESIGN-AND-PRODUCT.md",
+    "heading": "Optional opportunities",
+    "start": 12,
+    "end": 14,
+    "sha256": "b81d7b0257d0dd7131b0d6e1455a4dba12d77eaef36b690812709f147a53c38a"
+  },
+  {
+    "id": "CONTROL-DOMAIN-ANNEXES-01",
+    "file": "references/DOMAIN-ANNEXES.md",
+    "heading": "Additional applicable domain checks",
+    "start": 1,
+    "end": 3,
+    "sha256": "ad12f970eae69055199b474b78da3037eaa58ca0df9584ecd76203d827de9512"
+  },
+  {
+    "id": "CONTROL-DOMAIN-ANNEXES-02",
+    "file": "references/DOMAIN-ANNEXES.md",
+    "heading": "Standards and measurable acceptance",
+    "start": 4,
+    "end": 17,
+    "sha256": "9a40d3cedd07239c2c43853bea9019d88d91f2de5ce7691debfc93466f227b98"
+  },
+  {
+    "id": "CONTROL-DOMAIN-ANNEXES-03",
+    "file": "references/DOMAIN-ANNEXES.md",
+    "heading": "AI and agent systems",
+    "start": 18,
+    "end": 20,
+    "sha256": "c94048fa15667734fb07df3421dbd7ebba960da0a2c41cd5176831de0adc5041"
+  },
+  {
+    "id": "CONTROL-DOMAIN-ANNEXES-04",
+    "file": "references/DOMAIN-ANNEXES.md",
+    "heading": "Compliance and vendor responsibility",
+    "start": 21,
+    "end": 23,
+    "sha256": "c9e53af47b1db5a09a2161c63ee37715a41dc6a422718d6df2f7218d604855a9"
+  },
+  {
+    "id": "CONTROL-DOMAIN-ANNEXES-05",
+    "file": "references/DOMAIN-ANNEXES.md",
+    "heading": "Non-web surfaces",
+    "start": 24,
+    "end": 34,
+    "sha256": "a6ea375ef690ca478f378f26f047454bf0c91e0980d2057ee3d087e439798738"
+  },
+  {
+    "id": "CONTROL-DOMAIN-ANNEXES-06",
+    "file": "references/DOMAIN-ANNEXES.md",
+    "heading": "Tool/evidence choices",
+    "start": 35,
+    "end": 52,
+    "sha256": "50ee7859c91d7ab5768c8d79ed5114d6846be2943b2814b6efb46cd561282899"
+  },
+  {
+    "id": "CONTROL-DOMAIN-ANNEXES-07",
+    "file": "references/DOMAIN-ANNEXES.md",
+    "heading": "Optional competitor methodology",
+    "start": 53,
+    "end": 55,
+    "sha256": "2e7117f3c430725178ee7ebea9154d938440e8577cb2f092414dfcc880db3b33"
+  },
+  {
+    "id": "CONTROL-DOMAIN-ANNEXES-08",
+    "file": "references/DOMAIN-ANNEXES.md",
+    "heading": "Explicit 2026 AI security mapping",
+    "start": 56,
+    "end": 80,
+    "sha256": "d7d819cbd6df2614a60306c0c4f1d2f9d541eda6cc49700ddbbc9228cb35c22f"
+  },
+  {
+    "id": "CONTROL-DOMAIN-ANNEXES-09",
+    "file": "references/DOMAIN-ANNEXES.md",
+    "heading": "Additional boundary checks",
+    "start": 81,
+    "end": 89,
+    "sha256": "cfd38d808f9c8f5392be4c0614a9026ee4922eaf3dab53fd5457a9a21df1592e"
+  }
+]

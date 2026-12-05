@@ -29,7 +29,7 @@
   "scope_fingerprint": "",
   "permission_fingerprint": "",
   "config_fingerprint": "",
-  "schema_version": 2,
+  "schema_version": 3,
   "section_records": [],
   "remaining_tests": [],
   "unchecked_obligations": [],

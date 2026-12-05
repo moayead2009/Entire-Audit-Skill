@@ -3,10 +3,12 @@
   "type": "object",
   "properties": {
     "skill_revision": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "project_baseline": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "scope": {
       "type": "array",
@@ -14,7 +16,8 @@
         "type": "string",
         "minLength": 1
       },
-      "uniqueItems": true
+      "uniqueItems": true,
+      "minItems": 1
     },
     "mode": {
       "enum": [
@@ -75,7 +78,28 @@
         "currency",
         "report"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "max_api_cost": {
+                "type": "number"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "currency": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}$"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ]
     },
     "completed_sections": {
       "type": "array",
@@ -127,7 +151,8 @@
       "additionalProperties": false
     },
     "next_action": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "blockers": {
       "type": "array",
@@ -178,15 +203,15 @@
     },
     "scope_fingerprint": {
       "type": "string",
-      "pattern": "^(?:[a-f0-9]{64})?$"
+      "pattern": "^[a-f0-9]{64}$"
     },
     "permission_fingerprint": {
       "type": "string",
-      "pattern": "^(?:[a-f0-9]{64})?$"
+      "pattern": "^[a-f0-9]{64}$"
     },
     "config_fingerprint": {
       "type": "string",
-      "pattern": "^(?:[a-f0-9]{64})?$"
+      "pattern": "^[a-f0-9]{64}$"
     },
     "extensions": {
       "type": "object",
@@ -194,7 +219,7 @@
     },
     "ledger_fingerprint": {
       "type": "string",
-      "pattern": "^(?:[a-f0-9]{64})?$"
+      "pattern": "^[a-f0-9]{64}$"
     },
     "remaining_tests": {
       "type": "array",
@@ -213,7 +238,7 @@
       "uniqueItems": true
     },
     "schema_version": {
-      "const": 2
+      "const": 3
     },
     "section_records": {
       "type": "array",
@@ -253,7 +278,64 @@
           "status",
           "ranges"
         ],
-        "additionalProperties": false
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "enum": [
+                    "N/A",
+                    "Not Run",
+                    "optional-disabled"
+                  ]
+                }
+              },
+              "type": "object"
+            },
+            "then": {
+              "required": [
+                "reason"
+              ],
+              "properties": {
+                "reason": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "type": "object"
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "enum": [
+                    "loaded",
+                    "applied"
+                  ]
+                }
+              },
+              "type": "object"
+            },
+            "then": {
+              "required": [
+                "source_digest"
+              ],
+              "properties": {
+                "ranges": {
+                  "minItems": 1,
+                  "type": "array"
+                },
+                "source_digest": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "type": "object"
+            }
+          }
+        ]
       }
     }
   },

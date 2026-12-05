@@ -10,7 +10,7 @@ export function gates(x) {
   x.remediationBlocked||items.some(i=>i.status==='Blocked')?'BLOCKED':
   x.remediationVerified&&x.regressionComplete&&x.regressionProtection&&!open&&!x.unverifiedRemediation?'PASS':'IN PROGRESS';
  if(critical)return {a,b,c:'INSUFFICIENT EVIDENCE'};
- const clean=a==='PASS'&&!x.fail&&!open&&!x.newUnresolvedFindings&&!x.unverifiedRemediation&&x.cleanPasses>=2&&x.sameBaseline;
+ const clean=a==='PASS'&&!x.fail&&!open&&!x.newUnresolvedFindings&&!x.unverifiedRemediation&&(x.cleanPasses>=2&&!x.blocked||x.acceptedRisk&&x.blocked>0&&x.residualPasses>=2)&&x.sameBaseline;
  const ready=clean&&(x.mode==='AUDIT_ONLY'||b==='PASS')&&!x.openBlocker&&!x.materialParityGap&&x.operationalControls;
  return {a,b,c:!ready?'NOT READY':!x.independent||x.acceptedRisk?'CONDITIONALLY READY':'READY'};
 }

@@ -6,4 +6,5 @@ audit-records/
 node_modules/
 
 # Defense in depth; private records MUST stay outside repo/webroot.
-node_modules/
+__pycache__/
+*.pyc

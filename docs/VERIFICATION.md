@@ -1,7 +1,10 @@
 # Verification record
 
+## RC.3 candidate
+The exact verified candidate SHA, final Actions run, install check, test inventory and scan results are recorded in [RC.3 release notes](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.3). This avoids the self-referential commit-hash problem. The earlier main failure after adding paste-link preview checks was resolved at [69a55d7](https://github.com/moayead2009/Entire-Audit-Skill/commit/69a55d725b537979443c3b0d271a522212a6d9f8), [successful CI](https://github.com/moayead2009/Entire-Audit-Skill/actions/runs/47462875739). Native agent execution and external Snyk reassessment remain pending. See [external security assessment](SKILL-SECURITY.md).
+
 ## RC.2 candidate
-Parent release revision: 089085786e4cac5fee057e60c623d33fcb56d318 (v1.0.0-rc.1). See the RC.2 release notes and Actions run for the exact verified candidate commit and final scan result; this source document does not embed its own future commit hash.
+Parent release revision: 089085786e4cac5fee057e60c623d33fcb56d318 (v1.0.0-rc.1). Verified RC.2: 7a5db649dfe18d62f362c042babe422dc4d21dfe; [release notes](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.2); [CI success](https://github.com/moayead2009/Entire-Audit-Skill/actions/runs/47414185989). Local rerun confirmed 32/32. Original generation defect: 34 source chunks had test codes but all generated mappings were empty; corrected on main.
 
 | Check | Result |
 |---|---|
@@ -10,7 +13,7 @@ Parent release revision: 089085786e4cac5fee057e60c623d33fcb56d318 (v1.0.0-rc.1).
 | Tests | 32/32 passed locally: deterministic policy/records, 1,000-row reconciliation, local synthetic HTTP, temporary remediation, fake provider/sink, hostile content policy denial and durable checkpoint |
 | Original coverage | Compared all 164 original headings and order against 12e08ed78935b670bdb4f38c94ed1d1d15331026; reviewed changed lines in both original references; no section removed |
 | Independent review | Two textual reviews of RC.1 informed this revision; a fresh independent review of RC.2 and native practical runs are pending |
-| Installation | RC.2 intermediate pinned revision installed project-local layouts for Codex, Cursor and Claude Code, selected required files byte-identical; exact final results in release notes. Not proof of native invocation. See COMPATIBILITY.md |
+| Installation | Final RC.2 SHA installed project-local layouts for Codex, Cursor and Claude Code; selected required files byte-identical; exact results in linked release notes. Not proof of native invocation. See COMPATIBILITY.md |
 | Demo | Historical RC.1 synthetic Chrome/HTTP demonstration, not an autonomous agent run; reproduction instructions in DEMO.md |
 | Repository settings | Discussions enabled; custom social preview confirmed |
 | Dependency audit | Updated Ajv to 8.20.0 after moderate advisory GHSA-2g4f-4pwh-qvx6; npm audit reported zero known vulnerabilities in the locked dependency set |

@@ -1,0 +1,39 @@
+{
+  "skill_revision": "synthetic-skill",
+  "project_baseline": "synthetic-v1",
+  "scope": [
+    "loopback"
+  ],
+  "mode": "AUDIT_ONLY",
+  "configuration": {
+    "suggest_features": false,
+    "competitor_research": false,
+    "max_minutes": null,
+    "max_tokens": null,
+    "max_api_cost": null,
+    "production_write_tests": false,
+    "currency": null,
+    "report": "markdown"
+  },
+  "completed_sections": [],
+  "remaining_sections": [],
+  "counts": {
+    "pass": 0,
+    "fail": 0,
+    "blocked": 0,
+    "not_run": 0,
+    "na": 0
+  },
+  "next_action": "Resume synthetic test",
+  "blockers": [],
+  "authorization_refs": [],
+  "record_ids": [],
+  "scope_fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "permission_fingerprint": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "config_fingerprint": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "schema_version": 3,
+  "section_records": [],
+  "remaining_tests": [],
+  "unchecked_obligations": [],
+  "ledger_fingerprint": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+}

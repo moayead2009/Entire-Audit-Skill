@@ -47,7 +47,7 @@ P4 only; suggestions remain separate.
 
 ## 16. Implementation roadmap
 | Stage | Objective | Task IDs | Dependencies | Status |
-Fewest practical stages, ordered by severity and dependencies, every P0–P3 launch-scope ID exactly once. No invented tasks. STAGES: none when empty.
+Fewest practical stages, ordered by severity and dependencies, every P0–P3 launch-scope ID exactly once across active stages and historical/held stages; Verified-Closed items never selected as next task; Deferred, Accepted Risk and Owner Decision remain visible and cannot authorize fixes. No invented tasks. STAGES: none when empty.
 
 ## 17. Next task
 | Field | Details |

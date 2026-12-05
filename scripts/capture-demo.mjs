@@ -20,7 +20,7 @@ try{
    const child=spawn(chrome,args,{stdio:['ignore','pipe','pipe']});
    const chunks=[],errors=[];child.stdout.on('data',c=>chunks.push(c));child.stderr.on('data',c=>errors.push(c));
    const timer=setTimeout(()=>child.kill(),30000);
-   const [code]=await once(child,'close');clearTimeout(timer);
+   let code;try{[code]=await once(child,'close')}catch{throw Error('Chrome could not be started: '+name)}finally{clearTimeout(timer)}
    await writeFile(join(out,name+'.html'),Buffer.concat(chunks));await writeFile(join(out,name+'.browser.log'),Buffer.concat(errors));
    if(code!==0)throw Error('Chrome failed: '+name+' exit '+code);
    await access(shot);console.log('Rendered '+name+' requested viewport '+size);

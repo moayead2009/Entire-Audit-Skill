@@ -1,6 +1,6 @@
 # Compatibility matrix
 
-Installation layout and actual agent execution are separate. Project-local skills CLI layout installation was verified for three targets during RC.1 and repeated on RC.2 intermediate revision a35dc2d807de1968d2faed3182281d8635b95517; required reference files matched byte-for-byte. See the RC.2 release notes for final pinned-revision verification. These are not native invocation tests.
+Installation layout and actual agent execution are separate. Project-local skills CLI layout installation was verified for three targets during RC.1 and repeated on final RC.2 revision 7a5db649dfe18d62f362c042babe422dc4d21dfe; required reference files matched byte-for-byte. See [RC.2 release notes](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.2) and [RC.3 release notes](https://github.com/moayead2009/Entire-Audit-Skill/releases/tag/v1.0.0-rc.3) for exact pinned-revision evidence. These are not native invocation tests.
 
 | Host | Intended route | Installation layout tested | End-to-end audit tested |
 |---|---|---|---|

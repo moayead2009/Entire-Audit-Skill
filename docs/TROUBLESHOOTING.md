@@ -20,3 +20,8 @@ Record host/version, pinned skill revision, effective mode and optional settings
 - Local validator: use Node 22+, npm ci --ignore-scripts, npm run validate; capture exact errors. Regenerate manifest/checklist/INDEX only after intentional source changes, never to hide loss.
 - Private ledger: node scripts/records.mjs reconcile /private/path/ledger.json; inspect errors and correct records before reporting.
 - Resume: compare fingerprints and revision, do not replay writes; mark stale evidence and remaining Not Run if drift cannot be resolved.
+
+## Worked diagnostics
+- A manifest mismatch after editing a reference is a validation failure. Inspect the changed source and regenerate both indexes with node scripts/index-references.mjs --write and node scripts/coverage-modules.mjs --write; rerun validation; never regenerate to hide removed obligations.
+- Missing safe browser evidence: record the render/DOM capability gap and affected test IDs. Use a sanitized local or synthetic render if authorized. If no equivalent, Blocked, never Pass from CSS.
+- Checkpoint mismatch: record changed scope/config/permissions and affected cases; migrate privately, rerun affected cases and preserve old evidence only as historical.

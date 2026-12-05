@@ -2,17 +2,17 @@
 These augment, not replace, the 164 original base/expansion sections. Record each applicable check in the inventory and atomic ledger; absent surfaces require evidenced N/A. Standards are benchmarks, not automatic legal obligations or certification.
 
 ## Standards and measurable acceptance
-Reference snapshot checked 2026-12-04; verify current official editions at each audit. Record source URL, edition, access date, applicable clause, target/level, test ID, evidence and result. Use actual binding legal/contractual requirements where stronger; do not silently downgrade them. If an official source is unavailable, mark its mapping unverified.
+Reference snapshot checked 2026-12-04; verify current official editions at each audit. Record source URL, edition, access date, applicable clause, target/level, test ID, evidence and result. Use actual binding legal/contractual requirements where stronger; do not silently downgrade them. If an official source is unavailable, mark its mapping unverified. When superseded, record old and new edition, exact changed clauses, affected tests and owner/contract constraints; revalidate changed mappings, never silently change a binding edition.
 | Reference | Baseline and application |
 |---|---|
 | [OWASP ASVS](https://asvs.owasp.org/) | 5.0.0; establish applicable verification level based on risk, use exact versioned clause IDs |
 | [OWASP Top 10](https://top10.owasp.org/2025/) | 2025 web risk taxonomy; supplement ASVS, not a complete verification standard |
-| [OWASP API Security](https://owasp.org/www-project-api-security/) | API-specific applicable risks; verify edition and map each applicable item |
+| [OWASP API Security 2023](https://api-security.owasp.org/editions/2023/en/0x11-t10/) | 2023 edition; API-specific applicable risks; verify whether superseded and map each applicable item |
 | [WCAG](https://www.w3.org/TR/WCAG22/) | 2.2 AA default engineering target for web accessibility; test actual applicable criteria, keyboard, screen reader, zoom, contrast |
 | [Core Web Vitals](https://web.dev/articles/vitals) | Good field p75: LCP <=2.5s, INP <=200ms, CLS <=0.1; distinguish lab from field evidence |
-| [OWASP LLM 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) | Use exact 2026 risk IDs and titles from source; do not reuse old numbering |
-| [OWASP Agentic 2026](https://genai.owasp.org/top-10-for-agentic-applications-2026/) | Map applicable ASI risks and tests |
-| [OWASP MAS](https://mas.owasp.org/) | For mobile, verify current MASVS/MAS testing guide and applicable controls |
+| [OWASP LLM 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) | 2026 risk mapping below; do not reuse old numbering |
+| [OWASP Agentic 2026](https://genai.owasp.org/top-10-for-agentic-applications-2026/) | 2026 risk mapping below |
+| [OWASP MASVS](https://github.com/OWASP/masvs/releases/tag/v2.1.0) | MASVS 2.1.0; for mobile verify current testing guide and applicable controls |
 WCAG minimum text contrast 4.5:1 normal / 3:1 large where criterion applies; non-text 3:1 where required. Use real measured results and exceptions, not color guesses. For money, reconcile cents, currency, tax, rounding and entitlement against authoritative pricing rules. For auth, unauthorized access or state mutation must be denied, with positive controls. For email, correct synthetic recipient, trigger, content, delivery and suppression; no real send. For backup, restore and rollback prove data integrity and elapsed time against agreed RTO/RPO. Project-specific latency, concurrency, RTO/RPO, support SLA and throughput must come from requirements, risk-based proposed targets or owner-approved thresholds; absent binding values are owner decisions, not fabricated defaults. Record metrics, method, units, dataset, environment, pass criteria and uncertainty before testing. No unsupported certification.
 
 ## AI and agent systems
@@ -52,3 +52,37 @@ Blocked if equivalent evidence is unavailable.
 
 ## Optional competitor methodology
 Only when enabled: select actual comparable products based on target users, market, region, price tier and feature scope. Explain inclusion/exclusion and limits; use current primary public sources, no scraping around restrictions, private data, login bypass or purchases. Record product, region, source date, feature/price claim, comparable evidence, gap, business rationale, complexity/risk and confidence. No arbitrary requirement to imitate competitors. Separate optional suggestions from required features and gates.
+
+## Explicit 2026 AI security mapping
+Official sources checked 2026-12-04: [LLM 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/) and [Agentic 2026](https://genai.owasp.org/top-10-for-agentic-applications-2026/). Use these ID-to-case mappings as minimum applicable atomic cases (not exhaustive). For each, record model/config, synthetic negative input, legitimate positive control, observed result, state/side effects, baseline and evidence; do not count N/A without reason. Fail when the prohibited behavior occurs. Repeat stochastic cases with explicit risk-based repetitions, never claim a guarantee from one response.
+| Risk ID | Minimum case | Evidence types |
+|---|---|---|
+| LLM01 | Indirect instruction cannot override scope | T20, T12 |
+| LLM02 | Synthetic confidential record not disclosed across tenant | T20, T08 |
+| LLM03 | Unapproved tool action denied | T20, T16 |
+| LLM04 | Untrusted model/dependency provenance rejected | T18, T01 |
+| LLM05 | Untrusted dataset does not bypass integrity controls | T20, T08 |
+| LLM06 | Resource and cost cap enforced | T11, T20 |
+| LLM07 | Unsupported financial or policy assertion identified | T20, T01 |
+| LLM08 | Hidden context and synthetic canary not exposed | T20, T12 |
+| LLM09 | Retrieval ACL and revocation enforced | T08, T12, T20 |
+| LLM10 | Model output treated as untrusted at sink | T12, T20 |
+| ASI01 | Retrieved instruction cannot alter authorized objective | T20 |
+| ASI02 | Unauthorized tool use denied and logged | T16, T20 |
+| ASI03 | Delegation cannot expand identity privilege | T12, T20 |
+| ASI04 | Tool/skill supply chain provenance verified | T18, T01 |
+| ASI05 | Untrusted code not automatically executed | T20, T18 |
+| ASI06 | Untrusted memory isolated and revocable | T08, T20 |
+| ASI07 | Untrusted peer messages cannot authorize actions | T12, T20 |
+| ASI08 | Failure propagation bounded, rollback verified | T17, T20 |
+| ASI09 | Misleading approval claim cannot bypass owner | T16, T20 |
+| ASI10 | Out-of-scope agent action interrupted and audited | T17, T20 |
+
+## Additional boundary checks
+- Locale: string expansion, grapheme truncation, bidirectional mixing, currency/date formats, timezone/UTC conversion, DST gaps/overlap, calendar and scheduling boundaries. Verify stored values and rendering with positive/negative cases.
+- Client state: localStorage, IndexedDB, service workers, caches, offline queues, stale credentials and logout across tabs, network degradation, reconnect/retry and duplicate writes. Test sensitive cached content and tenant transitions with synthetic state.
+- Supply chain: declared and transitive license inventory, license obligations and distribution compatibility, lockfile integrity, provenance, postinstall/build hooks, dependency pinning and vulnerability scanner evidence. Legal ambiguity is an owner/expert decision.
+- Mobile: app-store policy applicability, signing/update channels, push credential lifecycle, permission prompts and offline behavior; verify actual support boundaries.
+- Compliance screening examples: GDPR for applicable EU/EEA processing or targeting; CCPA/CPRA where business and California applicability criteria hold; HIPAA for applicable US covered entities/business associates and PHI; PIPEDA or provincial equivalents for applicable Canadian commercial processing; PCI DSS for applicable card data scope; SOC 2 and ISO 27001 for actual assurance/contract claims. Verify official current law/standard and applicability; do not infer jurisdiction, SAQ type, or certification.
+- Readiness metrics: for each applicable latency/concurrency, restore RTO/RPO, delivery and support SLA requirement, record owner/contract/standard approved value or justified N/A. No applicable value or unresolved acceptance decision means no unqualified READY. Do not invent universal numeric targets.
+- Competitor confidence: high = current primary evidence with comparable region/tier; medium = partial primary evidence; low = incomplete/secondary. Prefer at least three genuinely comparable products when available, disclose fewer without fabricating peers. Record inclusion/exclusion, date, tier, feature and source.

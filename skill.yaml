@@ -1,3 +1,5 @@
+# Muse-only registration metadata; canonical native Agent Skills name is entire-audit.
+# category and include_in_prompt are host registration hints; verify current host support.
 name: "entire_audit"
 title: "Entire Audit"
 description: "Full evidence-based project audit, structured Markdown report, optional product suggestions, authorized remediation and re-audit."
