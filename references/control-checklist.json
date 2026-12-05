@@ -61,7 +61,7 @@
     "heading": "Mandatory startup selection, optional portability and progress",
     "start": 50,
     "end": 57,
-    "sha256": "165d27e635ea20cf73f4b14fc73e30cbfa466ac210124dbf46deea095ef0d76c"
+    "sha256": "7090d05b867d6a37ee20dcca4c622955283a925bc92aac276cd071f394eca158"
   },
   {
     "id": "CONTROL-OPERATING-RULES-09",
@@ -276,31 +276,31 @@
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Question 2 — Mandatory execution-method selection",
     "start": 84,
-    "end": 107,
-    "sha256": "76c124127e8308b09d7c128d8824c7a0b3b6805c84a8b1b98eeb4b05ab388e7e"
+    "end": 131,
+    "sha256": "34f0435ee73ff485a6fd772a2a504e4e30ff8afb79b4d234deb399a658581dc2"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-14",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Question 3 — Optional cross-system recovery (default OFF)",
-    "start": 108,
-    "end": 115,
+    "start": 132,
+    "end": 139,
     "sha256": "5750cb630ea3f19b9873669193e2bfd9eee8b3ca2cae82e1f75263cd96954695"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-15",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Execution — Mandatory evidence-backed progress",
-    "start": 116,
-    "end": 138,
+    "start": 140,
+    "end": 162,
     "sha256": "37d0fcea900397a76101788ad590d3c7945960c463e6fc1fc10523877fd417ca"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-16",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Verified security preflight and scoped execution",
-    "start": 139,
-    "end": 161,
+    "start": 163,
+    "end": 185,
     "sha256": "a30b83cf5efcb90c9b586931049a5a43f35389dd037a64990fe339886bc190ef"
   },
   {

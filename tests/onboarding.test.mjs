@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {startOnboarding,selectProject,presentMethods,selectMethod,offerRecovery,approveRecovery,changeProject,mayExecute,requestHistorySearch,returnHistoryCandidates,verifyRememberedProject} from '../scripts/onboarding.mjs';
+import {startOnboarding,selectProject,presentMethods,selectMethod,offerRecovery,approveRecovery,changeProject,mayExecute,requestHistorySearch,returnHistoryCandidates,verifyRememberedProject,proposeAccessSetup,approveAccessSetup,declineAccessSetup,nextAccessAction,recordAccessOutcome} from '../scripts/onboarding.mjs';
 const verified=id=>({id,verified:true});
 const projects=[verified('store'),verified('portal'),{id:'unverified',verified:false}];
 // Synthetic evidence records exercise the reference model only.
@@ -158,4 +158,65 @@ test('a new verified alternative can recover a blocked discovery without a gener
   const next=presentMethods(blocked,'store',discovery([probe('different-native-tool','store','round-2')],undefined,'round-2'));
   assert.deepEqual(next.methodChoices,['different-native-tool']);
   assert.equal(mayExecute(next),false);
+});
+
+const recoveryMenu=()=>presentMethods(selected(),'store',discovery([
+  probe('public','store','round-1','VERIFIED'),
+  probe('private','store','round-1','BLOCKED')
+]));
+const setupPlan=()=>({id:'plan-1',project:'store',round:'round-1',actions:[
+  {id:'setup-a',capability:'private',descriptionRef:'desc-a',targetRef:'target-a',reviewRef:'review-a',dependsOn:[]},
+  {id:'setup-b',capability:'private',descriptionRef:'desc-b',targetRef:'target-a',reviewRef:'review-b',dependsOn:['setup-a']}
+]});
+test('access proposal is bound to current project and discovery round; no implicit approval',()=>{
+  const menu=recoveryMenu();
+  assert.throws(()=>proposeAccessSetup(menu,{...setupPlan(),project:'other'}));
+  assert.throws(()=>proposeAccessSetup(menu,{...setupPlan(),round:'old'}));
+  const plan=setupPlan();const pending=proposeAccessSetup(menu,plan);
+  plan.actions[0].targetRef='changed';
+  assert.equal(pending.accessPlan.actions[0].targetRef,'target-a');
+  assert.throws(()=>approveAccessSetup(pending,'plan-1',['setup-a']));
+  assert.throws(()=>approveAccessSetup(pending,'other-plan',['setup-a'],true));
+  assert.throws(()=>selectMethod(pending,'public','round-1'));
+  assert.throws(()=>nextAccessAction(pending));
+  assert.equal(mayExecute(pending),false);
+});
+test('declining preserves verified choices and cancelling stops onboarding',()=>{
+  const pending=proposeAccessSetup(recoveryMenu(),setupPlan());
+  const declined=declineAccessSetup(pending);
+  assert.equal(declined.phase,'METHOD');
+  assert.equal(selectMethod(declined,'public','round-1').phase,'OPTIONAL_RECOVERY');
+  assert.equal(declineAccessSetup(pending,true).phase,'CANCELLED');
+});
+test('only explicitly approved actions execute in dependency order',()=>{
+  const pending=proposeAccessSetup(recoveryMenu(),setupPlan());
+  assert.throws(()=>approveAccessSetup(pending,'plan-1',['setup-b'],true));
+  assert.throws(()=>approveAccessSetup(pending,'plan-1',['setup-a','unknown'],true));
+  const first=nextAccessAction(approveAccessSetup(pending,'plan-1',['setup-b','setup-a'],true));
+  assert.equal(first.activeAccessAction,'setup-a');
+  assert.throws(()=>recordAccessOutcome(first,'setup-b','COMPLETED','evidence'));
+  const second=nextAccessAction(recordAccessOutcome(first,'setup-a','COMPLETED','evidence'));
+  assert.equal(second.activeAccessAction,'setup-b');
+  assert.equal(mayExecute(second),false);
+});
+test('setup success forces new discovery and cannot automatically select a method',()=>{
+  const pending=proposeAccessSetup(recoveryMenu(),setupPlan());
+  const first=nextAccessAction(approveAccessSetup(pending,'plan-1',['setup-a'],true));
+  const result=recordAccessOutcome(first,'setup-a','COMPLETED','evidence');
+  assert.equal(result.phase,'METHOD_DISCOVERY');
+  assert.deepEqual(result.methodChoices,[]);
+  assert.throws(()=>selectMethod(result,'public','round-1'));
+  assert.throws(()=>presentMethods(result,'store',methods));
+  const menu=presentMethods(result,'store',discovery([probe('private','store','round-2')],undefined,'round-2'));
+  assert.equal(menu.phase,'METHOD');
+  assert.equal(mayExecute(menu),false);
+});
+test('setup failure stops later actions and requires a fresh discovery round',()=>{
+  const pending=proposeAccessSetup(recoveryMenu(),setupPlan());
+  const first=nextAccessAction(approveAccessSetup(pending,'plan-1',['setup-a','setup-b'],true));
+  const result=recordAccessOutcome(first,'setup-a','FAILED','evidence');
+  assert.equal(result.phase,'METHOD_DISCOVERY');
+  assert.equal(result.accessResults.length,1);
+  assert.throws(()=>nextAccessAction(result));
+  assert.throws(()=>offerRecovery(result));
 });

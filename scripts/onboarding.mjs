@@ -83,6 +83,56 @@ export function presentMethods(state,project,discovery) {
     methodRound:discovery.round,methodChoices:eligible.map(route=>route.id),verifiedRoutes:eligible,
     unavailableRoutes:unavailable,unavailableCapabilities:[...probes.values()].filter(row=>row.outcome!=='VERIFIED').map(row=>({id:row.id,outcome:row.outcome}))};
 }
+// Pure consent state model. A trusted host must independently verify the
+// described exact actions, owner authority and security before executing them.
+// IDs represent pre-reviewed actions, not commands or credential handles.
+export function proposeAccessSetup(state,plan) {
+  if(!['METHOD','METHOD_BLOCKED'].includes(state?.phase)||!plan||!id(plan.id)||
+    plan.project!==state.project||plan.round!==state.methodRound||
+    !Array.isArray(plan.actions)||!plan.actions.length) fail();
+  const known=new Set(state.unavailableCapabilities.map(row=>row.id));
+  const seen=new Set();
+  for(const action of plan.actions){
+    if(!action||!id(action.id)||seen.has(action.id)||!known.has(action.capability)||
+      !id(action.descriptionRef)||!id(action.targetRef)||!id(action.reviewRef)||
+      !listIds(action.dependsOn)||!action.dependsOn.every(dep=>seen.has(dep))) fail();
+    seen.add(action.id);
+  }
+  // Clone exact reviewed proposal so caller mutation cannot alter it after display.
+  const actions=plan.actions.map(action=>Object.freeze({
+    id:action.id,capability:action.capability,descriptionRef:action.descriptionRef,
+    targetRef:action.targetRef,reviewRef:action.reviewRef,dependsOn:Object.freeze([...action.dependsOn])
+  }));
+  return {...state,phase:'ACCESS_APPROVAL',accessPlan:Object.freeze({
+    id:plan.id,project:plan.project,round:plan.round,actions:Object.freeze(actions)
+  })};
+}
+export function approveAccessSetup(state,planId,actionIds,explicitOwnerApproval=false) {
+  if(state?.phase!=='ACCESS_APPROVAL'||explicitOwnerApproval!==true||
+    state.accessPlan.id!==planId||!listIds(actionIds,true)) fail();
+  const actions=state.accessPlan.actions.filter(action=>actionIds.includes(action.id));
+  if(actions.length!==actionIds.length||actions.some(action=>!action.dependsOn.every(dep=>actionIds.includes(dep)))) fail();
+  return {...state,phase:'ACCESS_SETUP',approvedAccessActions:Object.freeze(actions.map(action=>action.id)),
+    accessResults:[],activeAccessAction:null};
+}
+export function declineAccessSetup(state,cancel=false) {
+  if(state?.phase!=='ACCESS_APPROVAL'||typeof cancel!=='boolean') fail();
+  return {...state,phase:cancel?'CANCELLED':(state.methodChoices.length?'METHOD':'METHOD_BLOCKED'),accessPlan:null};
+}
+export function nextAccessAction(state) {
+  if(state?.phase!=='ACCESS_SETUP'||state.activeAccessAction!==null) fail();
+  const next=state.approvedAccessActions.find(action=>!state.accessResults.some(row=>row.id===action));
+  if(!next) fail();
+  return {...state,activeAccessAction:next};
+}
+export function recordAccessOutcome(state,actionId,outcome,evidenceRef) {
+  if(state?.phase!=='ACCESS_SETUP'||state.activeAccessAction!==actionId||
+    !['COMPLETED','FAILED','BLOCKED','CANCELLED'].includes(outcome)||!id(evidenceRef)) fail();
+  const accessResults=[...state.accessResults,{id:actionId,outcome,evidenceRef}];
+  const finished=outcome!=='COMPLETED'||accessResults.length===state.approvedAccessActions.length;
+  return {...state,phase:finished?'METHOD_DISCOVERY':'ACCESS_SETUP',activeAccessAction:null,accessResults,
+    ...(finished?{method:null,methodChoices:[],verifiedRoutes:[]}: {})};
+}
 export function selectMethod(state,selection,round) {
   if(state?.phase!=='METHOD'||round!==state.methodRound||!state.methodChoices.includes(selection)||
      !state.verifiedRoutes.some(route=>route.id===selection)) fail();

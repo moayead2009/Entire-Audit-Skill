@@ -52,7 +52,7 @@ Entire Audit is built to prevent that:
 | Order | What the AI asks | Behavior |
 |---|---|---|
 | Question 1 — required | Which project would you like to audit? | List projects from authorized registries; offer Another project and a final optional "Search my previous conversations and memory" choice. History search is OFF until explicitly selected. Wait for project selection, even if only one exists. |
-| Question 2 — required | Which execution method should I use? | Automatically probe actual project access and safe alternatives before displaying choices. List only verified usable routes, concrete tools, reachable scope, gaps and recommendation. Unavailable paths are nonselectable; wait for your selection even if only one route exists. |
+| Question 2 — required | Which execution method should I use? | Automatically probe actual project access and safe alternatives before displaying choices. List only verified usable routes, concrete tools, reachable scope, gaps and recommendation. Unavailable paths are nonselectable. For recoverable access gaps, show a specific optional setup plan (changes, permissions, risks, costs, and required user actions); perform only approved steps, show progress, and regenerate verified choices. Wait for your method selection even if only one route exists. |
 | Question 3 — optional | Do you plan to switch computers, operating systems or AI platforms? | Portable recovery is OFF by default. Approve the exact private destination/transfer method only if enabling it. Otherwise continue without a third required reply. |
 
 **Then the full audit begins automatically.** Every applicable file, section and safe test is covered without routine continuation questions. See progress from the actual ledger: current file/lines, checks executed, remaining, blocked, findings, and last verified checkpoint. Use native live UI where supported, otherwise periodic Markdown/text updates.
@@ -60,6 +60,8 @@ Entire Audit is built to prevent that:
 ![Illustrative startup flow showing link-only invocation, project selection, method selection and optional recovery](assets/startup-flow.svg)
 
 Example: paste the link alone; choose a numbered project from your own accessible list (the sample names in the image are fictional); choose one of the methods the agent actually verified; optionally enable portability. The project list is never guessed, and the agent does not audit all projects or the skill itself by default. **Can’t find your project?** Select the final optional history-search choice. Only then may the agent search available owner-authorized project history for names; it returns candidates labeled "Access not yet verified" and waits for your project selection again. Choosing a normal project does not trigger history search. Prior conversations never grant current project access. If history is unavailable, provide a project locator instead. An already explicitly named project does not need to be selected twice. No specific AI, connector or cloud service is required.
+
+**Access blocked?** The agent automatically diagnoses missing access and offers an optional setup plan within Question 2. It explains what will change before you approve anything, performs approved safe setup where supported, and verifies access again. You may decline and use existing verified routes (if any), or cancel. No silent software installation, sign-in, permissions change, credential exposure, trust bypass or production changes.
 
 ## How it works
 
