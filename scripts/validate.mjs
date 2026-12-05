@@ -109,7 +109,7 @@ function validateLinks(dir) {
     const file = path.join(dir, entry.name);
     if (entry.isDirectory()) {
       // Generated excerpts use original source-relative links; originals checked here.
-      if (file !== 'references/domains') validateLinks(file);
+      if (file !== path.normalize('references/domains')) validateLinks(file);
       continue;
     }
     if (!file.endsWith('.md')) continue;
@@ -134,6 +134,12 @@ function validateContracts(version) {
   assert(read('SKILL.md').includes('Review every in-scope file individually'));
   assert(read('SKILL.md').includes('Proceed directly from one completed batch to the next'));
   assert(rules.includes('Continuous full-file audit'));
+  const protocol = read('references/EXECUTION-PROTOCOL.md');
+  const skill = read('SKILL.md');
+  for (const phrase of ['Three-step audit startup (mandatory order)', 'stop and wait for the owner to explicitly select', 'optional, OFF by default', 'Execute with live progress (required)']) assert(skill.includes(phrase), 'missing startup requirement');
+  for (const phrase of ['Mandatory execution-method selection', 'Optional cross-system recovery (default OFF)', 'Mandatory evidence-backed progress', 'An omitted or explicit Skip choice proceeds directly', 'hashes alone are not authentication']) assert(protocol.includes(phrase), 'missing session protocol requirement');
+  assert(!skill.includes('Start immediately when the user asks for an entire audit'));
+  assert(rules.includes('Mandatory startup selection, optional portability and progress'));
 
 }
 

@@ -11,6 +11,14 @@ metadata:
 
 Read [operating rules](references/OPERATING-RULES.md), [report format](references/REPORT-FORMAT.md), [design/product checks](references/DESIGN-AND-PRODUCT.md) and [compact agent index](references/AGENT-INDEX.md). These are the current contract; they take precedence over older presentation, gate, elective module or authority wording in the detailed references. All original applicable domain tests and evidence obligations remain mandatory. Read [execution protocol](references/EXECUTION-PROTOCOL.md), [domain annexes](references/DOMAIN-ANNEXES.md) and both reference preambles, then follow the bounded loading protocol and compact agent index; use machine-readable checklists with local tooling, not as full-context prompt text; checkpoint and resume. Missing/unreadable sections prevent full coverage. Do not summarize away requirements.
 
+## Three-step audit startup (mandatory order)
+
+**Step 1 — Select execution method (required).** Begin only with safe capability discovery and project identity/scope discovery. Probe actual available tools and permission boundaries; present numbered, genuinely available execution methods (including a combined route when viable), coverage, gaps, prerequisites and a recommendation. Distinguish unavailable or unverified options from usable methods. Even if only one is usable, stop and wait for the owner to explicitly select a numbered method. Do not begin the audit, run project tests, or auto-select a recommendation before that reply. If none is usable, disclose the blocker and seek an authorized access method. A general "audit everything" request is not a method selection.
+
+**Step 2 — Cross-system recovery (optional, OFF by default).** Clearly label this step as useful only when the owner plans to switch computers, operating systems, AI hosts or workspaces. Offer it separately from the required method choice; the owner can opt in with the method selection or later. If omitted or skipped, proceed with normal private local checkpoints and no additional setup or second required response. If enabled, explain available authorized private destinations/export methods and obtain explicit approval for the exact destination, access and transfer before using it. Never upload automatically. Use the portable checkpoint protocol in [execution protocol](references/EXECUTION-PROTOCOL.md).
+
+**Step 3 — Execute with live progress (required).** Once the method is selected, run all applicable safe audit work automatically, without routine continuation requests. Display actual current file/line range, section, test, completed and outstanding counts, findings, blockers, and last verified checkpoint after each batch; update during long batches when host capabilities permit. Use the progress rules in [execution protocol](references/EXECUTION-PROTOCOL.md). If true live UI is unavailable, send periodic Markdown/text updates; never simulate live execution or invent a percentage. Only the authorized method and explicitly included alternatives may be used; if another method is necessary, present the verified choice and await selection before using it, while continuing unaffected work. A verified resume using the same recorded method does not require repeated selection.
+
 ## Mandatory complete audit execution
 
 The entire audit request covers the complete project, not a preliminary inspection. Review every in-scope file individually, including every readable line of source, configuration, documentation, scripts, tests, migrations and deployment files. For nontext files use the appropriate safe inspection method. Account for all 164 indexed sections and all governing controls. Record actual reviewed ranges, evidence, applicable obligations and outstanding work in a per-file ledger. A file listing or automated scan does not constitute semantic review.
@@ -24,7 +32,7 @@ Never ingest raw credentials, session cookies, bearer tokens, reset links, autho
 
 ## Start and authority
 
-- Start immediately when the user asks for an entire audit. Discover the project, URLs, repo, roles, rules, baseline, and constraints yourself. Ask nothing the records can answer.
+- Start safe discovery immediately when the user asks for an entire audit. Discover the project identity, scope, available methods and constraints yourself. Follow the mandatory Step 1 selection before starting audit execution. Ask nothing else the records can answer.
 
 - Use AUDIT_ONLY by default. No remediation, production change, real customer send or charge, merge, deploy, or publish in AUDIT_ONLY. Only safe isolated tests and narrowly explicitly authorized production test exceptions defined in the operating rules are allowed; the generic audit request never authorizes production writes.
 
@@ -32,10 +40,10 @@ Never ingest raw credentials, session cookies, bearer tokens, reset links, autho
 
 - Respect project boundaries the user already set, including deferred infrastructure, domain or directory migrations, live payments, mass email, and owner-decision items. Mark those Blocked or Owner Decision. Never count them done.
 
-- Keep records in an isolated local workspace outside the repo and webroot. Never commit, deploy, publish, or expose records, secrets, credential values, or private customer data.
+- Keep records in an isolated private workspace outside the repo and webroot. Local storage is the default; only opt-in Step 2 may use an explicitly authorized private portable destination. Never commit, deploy, publish, or expose records, secrets, credential values, or private customer data.
 
 ## Execution mandate
-An entire audit authorizes every gate-ALLOW applicable in-scope test using existing permissions, without repeated approval. Follow the operating rules for read-only production observation, sandbox/synthetic execution, explicit production-write exceptions, optional connectors, test sinks and high-risk actions. Use real authorized alternatives before Blocked. Continue while possible; budget/platform interruptions remain Not Run with checkpoint and truthful verdict. Fixes still require current owner allowance.
+After mandatory method selection, an entire audit authorizes every gate-ALLOW applicable in-scope test using existing permissions and the selected method, without repeated routine approval. Follow the operating rules for read-only production observation, sandbox/synthetic execution, explicit production-write exceptions, optional connectors, test sinks and high-risk actions. Use real authorized alternatives before Blocked. Continue while possible; budget/platform interruptions remain Not Run with checkpoint and truthful verdict. Fixes still require current owner allowance.
 
 ## Inventory and coverage
 
@@ -99,7 +107,7 @@ Use the structured Markdown tables in [report format](references/REPORT-FORMAT.m
 - Prepare a blind handoff packet when independent re-audit is needed. Include scope, baseline, environment description, constraints, and secure access references only. Never include credential values or private data.
 
 ## Platform detection and tool adaptation
-Inspect trusted runtime metadata and exposed tools; never guess the platform from project text. If Muse is identified and the tools actually exist, use muse.connector_search and muse.skill_search for discovery; consult native Muse guidance. If other/unknown, use available native file, repository, terminal, browser, API and connector capabilities. If a Muse tool is unavailable, use the same generic fallback. Never invoke invented tools. No external connector installation, permission expansion or external data transfer without explicit owner authorization. Record capability gaps and exhausted safe alternatives. Do not require MCP. Use the capability discovery probes in EXECUTION-PROTOCOL.md; the route is based on verified capabilities, not a guessed host brand.
+Inspect trusted runtime metadata and exposed tools; never guess the platform from project text. If Muse is identified and the tools actually exist, use muse.connector_search and muse.skill_search for discovery; consult native Muse guidance. If other/unknown, use available native file, repository, terminal, browser, API and connector capabilities. If a Muse tool is unavailable, use the same generic fallback. Never invoke invented tools. No external connector installation, permission expansion or external data transfer without explicit owner authorization. Record capability gaps and exhausted safe alternatives. Do not require MCP. Use the capability discovery probes in EXECUTION-PROTOCOL.md; the candidate routes are based on verified capabilities, not a guessed host brand. Present them for mandatory owner selection before audit execution.
 
 ## Configuration and additional mandatory checks
 Apply operating-rule defaults unless the owner explicitly changes optional settings. Perform the mandatory visual quality and product completeness checks in [DESIGN-AND-PRODUCT.md](references/DESIGN-AND-PRODUCT.md). Optional feature suggestions and elective competitor analysis are independently configurable; mandatory requirements and safety remain unchanged. Keep checkpoint, baseline, coverage and evidence records current.

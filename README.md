@@ -11,9 +11,9 @@
 
 **An exhaustive, evidence-based audit skill for AI coding agents.**
 
-**Mandatory execution:** Review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
+**Mandatory execution:** After explicit execution-method selection, review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
 
-Paste one GitHub link into your project chat. The agent reads the full skill, discovers the project itself, audits every unit it can reach, and returns typed findings, launch gates, and the fewest possible fix stages. It fixes nothing until you allow a task, a batch, or say "do all".
+Paste one GitHub link into your project chat. The agent reads the full skill, discovers the project itself, presents verified execution methods for your mandatory selection, then audits every applicable unit with evidence-backed progress updates and returns typed findings, launch gates, and the fewest possible fix stages. It fixes nothing until you allow a task, a batch, or say "do all".
 
 > **AI agents:** Start with [SKILL.md](SKILL.md), then follow its operating rules, reference index and mandatory domain checks. Load sections in batches without skipping coverage. Default is AUDIT_ONLY.
 
@@ -44,6 +44,12 @@ Entire Audit is built to prevent that:
 - **Rendered checks:** desktop, mobile, small mobile, and zoom, including layout, overflow, labels, focus, contrast, counts, prices, and copy against code and data.
 - **Honest gates:** blocked, deferred, and owner-decision items are never counted as done.
 - **Fix, then re-audit from zero:** two consecutive full clean passes on the same baseline before anything is called done or launch-ready.
+
+## Three-step startup
+
+1. **Required — select an execution method.** The agent lists verified available methods, scope, gaps and its recommendation, then waits for your selection even if there is only one.
+2. **Optional — cross-system recovery (OFF by default).** Enable only if you expect to switch computers, operating systems, AI platforms or workspaces. Choose and approve a private destination/export method before transfer. Skip or omit this option to continue with regular local checkpoints. No specific cloud service is required.
+3. **Required — full execution and progress.** After method selection the agent continues through every applicable file, section and safe test, with actual counts, current task, remaining work, blockers and checkpoint updates after each batch. Native live UI if available, otherwise plain-text/Markdown. No invented percentage and no routine continuation questions.
 
 ## How it works
 

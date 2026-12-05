@@ -13,7 +13,7 @@
     "heading": "Authority and safe audit execution",
     "start": 3,
     "end": 11,
-    "sha256": "6e2d8bd640adc7dc75fb8f5fb504481de32a9733248c1e422bca807eaea5734b"
+    "sha256": "8a7f9d4ec87deb87cbe83246b2c8d28274c08f01987a526e2ae1ee7fc3b331c2"
   },
   {
     "id": "CONTROL-OPERATING-RULES-03",
@@ -54,6 +54,14 @@
     "start": 45,
     "end": 47,
     "sha256": "2ae418357e1550dbb8a1e37599915319a8421f77dbdc82567f05ac2be89d8bec"
+  },
+  {
+    "id": "CONTROL-OPERATING-RULES-08",
+    "file": "references/OPERATING-RULES.md",
+    "heading": "Mandatory startup selection, optional portability and progress",
+    "start": 48,
+    "end": 54,
+    "sha256": "cf39206a0c746b898f9e75baf0fca6d41e099dd798ec721aa698443f7d29729f"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-01",
@@ -246,6 +254,30 @@
     "start": 59,
     "end": 65,
     "sha256": "fb8b27fe426db69056a65a8e44371c377533c625713cd0aecb39a8d2e82389d6"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-12",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Step 1 — Mandatory execution-method selection",
+    "start": 66,
+    "end": 76,
+    "sha256": "888822b5f764e8fe415d6d6f995ab87de249b7331f2f4c42a9934b35a2939e5d"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-13",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Step 2 — Optional cross-system recovery (default OFF)",
+    "start": 77,
+    "end": 84,
+    "sha256": "3e34f377027c70374cbb303b2bb28dc4dbb27ffc4dfc67df9055296b34ee7137"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-14",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Step 3 — Mandatory evidence-backed progress",
+    "start": 85,
+    "end": 107,
+    "sha256": "7a49fa0a9fa340006724ed98ab969ea4af586f782a10bad9780d353a3c0355a7"
   },
   {
     "id": "CONTROL-DESIGN-AND-PRODUCT-01",
