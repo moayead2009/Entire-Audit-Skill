@@ -18,7 +18,7 @@ Record host/version, pinned skill revision, effective mode and optional settings
 - Muse: verify actual custom skill registration and actual tool discovery; if the search tools are unavailable, use native fallback.
 - Gemini CLI/Hermes/other: use the installed host's official discovery mechanism; do not assume a command or path exists.
 - Local validator: use Node 22+, npm ci --ignore-scripts, npm run validate; capture exact errors. Regenerate manifest/checklist/INDEX only after intentional source changes, never to hide loss.
-- Private ledger: node scripts/records.mjs reconcile /private/path/ledger.json; inspect errors and correct records before reporting.
+- Private ledger: node scripts/records.mjs reconcile < /private/path/ledger.json (POSIX shell; equivalent trusted local stdin stream on other hosts); inspect errors and correct records before reporting.
 - Resume: compare fingerprints and revision, do not replay writes; mark stale evidence and remaining Not Run if drift cannot be resolved.
 
 ## Worked diagnostics

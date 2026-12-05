@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {fixtureFetch,fixtureCli} from './local-safety.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { mkdtemp, readFile, writeFile, rm } from 'node:fs/promises';
@@ -6,7 +7,6 @@ import { once } from 'node:events';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { spawnSync } from 'node:child_process';
 import { createFixture } from './synthetic-app.mjs';
 import { reconcile } from '../scripts/records.mjs';
 import { validateLedger } from '../scripts/ledger-schema.mjs';
@@ -27,7 +27,7 @@ async function withFixture(factory, run) {
 test('actual loopback observations populate a historical/current ledger and verify closure', async () => {
   const ledger = fixture();
   const old = ledger.tests[0], oldEvidence = ledger.evidence[0];
-  const request = (base, path, user) => fetch(base + path, { headers: { 'x-synthetic-user': user } });
+  const request = (base, path, user) => fixtureFetch(base, path, { headers: { 'x-synthetic-user': user } });
   const oldStatus = await withFixture(createFixture, async base => (await request(base, '/api/orders/2', 'alice')).status);
   assert.equal(oldStatus, 200);
   old.actual = 'HTTP ' + oldStatus;
@@ -77,7 +77,7 @@ test('actual loopback observations populate a historical/current ledger and veri
     assert(reconcile(changed).errors.some(error => error.includes('baseline')));
     const output = join(dir, 'ledger.json');
     await writeFile(output, JSON.stringify(ledger), { mode: 0o600 });
-    const cli = spawnSync(process.execPath, ['scripts/records.mjs', 'reconcile', output], { encoding: 'utf8' });
+    const cli = fixtureCli('records', await readFile(output,'utf8'));
     assert.equal(cli.status, 0, cli.stderr);
     assert.equal(JSON.parse(cli.stdout).historical_tests, 1);
   } finally {
@@ -94,7 +94,7 @@ test('malformed records fail closed and never leak arbitrary parser input', asyn
   try {
     const path = join(dir, 'bad.json');
     await writeFile(path, '{"private":"synthetic-private-text"');
-    const result = spawnSync(process.execPath, ['scripts/records.mjs', 'reconcile', path], { encoding: 'utf8' });
+    const result = fixtureCli('records', await readFile(path,'utf8'));
     assert.equal(result.status, 1);
     assert.equal(result.stdout, '');
     assert(!result.stderr.includes('synthetic-private-text'));

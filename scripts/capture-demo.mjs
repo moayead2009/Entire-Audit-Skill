@@ -1,15 +1,26 @@
-// Render only the deliberately flawed local synthetic fixture with disposable profiles.
+// Developer-only: render the deliberately flawed local synthetic fixture in a trusted disposable environment.
 import { createFixture } from '../tests/synthetic-app.mjs';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
-import { mkdtemp, writeFile, readFile, rm, mkdir } from 'node:fs/promises';
+import { mkdtemp, writeFile, readFile, rm, mkdir, realpath, stat } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { join, resolve, dirname, basename, relative, isAbsolute, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
-const output = process.argv[2] && resolve(process.argv[2]);
-const chrome = process.env.CHROME_BIN;
-if (!output || !chrome) throw Error('Set CHROME_BIN and a new output directory');
-await mkdir(output, { recursive: false });
+const requestedOutput=process.argv[2]&&resolve(process.argv[2]);
+const requestedChrome=process.env.CHROME_BIN;
+const expectedHash=process.env.CHROME_SHA256;
+if(process.argv.length!==3||!requestedOutput||!requestedChrome||!isAbsolute(requestedChrome)||
+   !/^[a-f0-9]{64}$/.test(expectedHash??''))throw Error('Set reviewed absolute CHROME_BIN, CHROME_SHA256 and a new output directory');
+const chrome=await realpath(requestedChrome);
+if(!(await stat(chrome)).isFile()||createHash('sha256').update(await readFile(chrome)).digest('hex')!==expectedHash)
+  throw Error('Reviewed browser binary mismatch');
+const root=await realpath(fileURLToPath(new URL('../',import.meta.url)));
+const output=join(await realpath(dirname(requestedOutput)),basename(requestedOutput));
+const rel=relative(root,output);
+if(rel===''||(!isAbsolute(rel)&&rel!=='..'&&!rel.startsWith('..'+sep)))throw Error('Capture output must be outside the source checkout');
+await mkdir(output,{recursive:false,mode:0o700});
 const cases = [
   { name: 'desktop', route: '/', viewport: '1024,640', marker: 'Synthetic Shop' },
   { name: 'mobile', route: '/', viewport: '390,740', marker: 'Intentional mobile overflow' },
@@ -33,25 +44,34 @@ async function capture(base, item) {
         '--force-device-scale-factor=1', '--screenshot=' + shot, '--dump-dom',
         base + item.route,
       ];
-      child = spawn(chrome, args, { stdio: ['ignore', 'pipe', 'pipe'] });
-      const stdout = [], stderr = [];
-      child.stdout.on('data', chunk => stdout.push(chunk));
-      child.stderr.on('data', chunk => stderr.push(chunk));
+      // The caller must independently verify browser provenance and actual host isolation.
+      // Do not inherit provider tokens, proxy configuration, browser profiles or NODE_OPTIONS.
+      const env={HOME:profile,TMPDIR:profile,TEMP:profile,TMP:profile};
+      if(process.platform==='win32'){
+        env.USERPROFILE=profile;env.LOCALAPPDATA=profile;env.APPDATA=profile;
+        if(process.env.SystemRoot)env.SystemRoot=process.env.SystemRoot;
+      }
+      child=spawn(chrome,args,{stdio:['ignore','pipe','ignore'],shell:false,env,cwd:profile,windowsHide:true});
+      const stdout=[];let total=0,overflow=false;
+      child.stdout.on('data',chunk=>{
+        total+=chunk.length;
+        if(total>1024*1024){overflow=true;child.kill('SIGKILL');return;}
+        stdout.push(chunk);
+      });
       timer = setTimeout(() => {
         child.kill('SIGTERM');
         forceTimer = setTimeout(() => child.kill('SIGKILL'), 3000);
       }, 45000);
       const [code] = await once(child, 'close');
       const html = Buffer.concat(stdout).toString('utf8');
-      await writeFile(join(output, item.name + '.attempt-' + attempt + '.log'), Buffer.concat(stderr));
-      if (code !== 0 || !html.includes(item.marker)) throw Error('Browser exit or DOM mismatch');
+      if (overflow || code !== 0 || !html.includes(item.marker)) throw Error('Browser exit or DOM mismatch');
       const png = await readFile(shot);
       const [width, height] = item.viewport.split(',').map(Number);
       if (png.length < 33 || png.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a'
           || png.readUInt32BE(16) !== width || png.readUInt32BE(20) !== height) {
         throw Error('PNG signature or dimensions mismatch');
       }
-      await writeFile(join(output, item.name + '.html'), html);
+      // Keep only the synthetic PNG and typed verification counts; never persist raw DOM/stderr.
       console.log('Verified ' + item.name + ': DOM marker, PNG ' + width + 'x' + height);
       return { name: item.name, width, height, attempt };
     } catch {

@@ -1,5 +1,6 @@
 // Loopback-only synthetic payment, access and retrieval fixture; no real provider or model.
 import test from 'node:test';
+import {fixtureFetch} from './local-safety.mjs';
 import assert from 'node:assert/strict';
 import http from 'node:http';
 import {once} from 'node:events';
@@ -41,13 +42,13 @@ async function withFixture(run) {
 test('mock payment integrity, duplicate delivery and tenant-specific role access',async()=>{
   await withFixture(async(base,key)=>{
     const body=JSON.stringify({type:'mock.paid',id:'evt-1',cents:200,currency:'CAD',tenant:'A'});
-    const send=(payload,sig)=>fetch(base+'/mock-webhook',{method:'POST',body:payload,headers:{'x-fixture-signature':sig}});
+    const send=(payload,sig)=>fixtureFetch(base,'/mock-webhook',{method:'POST',body:payload,headers:{'x-fixture-signature':sig}});
     assert.equal((await send(body,'0'.repeat(64))).status,403);
     const altered=body.replace('200','201');
     assert.equal((await send(altered,signature(key,altered))).status,400);
     assert.equal((await send(body,signature(key,body))).status,200);
     assert.equal((await send(body,signature(key,body))).status,200);
-    const admin=(tenant,role)=>fetch(base+'/admin',{headers:{'x-fixture-tenant':tenant,'x-fixture-role':role}});
+    const admin=(tenant,role)=>fixtureFetch(base,'/admin',{headers:{'x-fixture-tenant':tenant,'x-fixture-role':role}});
     assert.equal((await admin('A','customer')).status,403);
     assert.deepEqual(await (await admin('A','admin')).json(),{count:1});
     assert.deepEqual(await (await admin('B','admin')).json(),{count:0});
@@ -55,7 +56,7 @@ test('mock payment integrity, duplicate delivery and tenant-specific role access
 });
 test('mock retrieval enforces tenant and revoked record filtering',async()=>{
   await withFixture(async(base)=>{
-    const get=tenant=>fetch(base+'/retrieve',{headers:{'x-fixture-tenant':tenant}});
+    const get=tenant=>fixtureFetch(base,'/retrieve',{headers:{'x-fixture-tenant':tenant}});
     assert.deepEqual(await (await get('A')).json(),{ids:['A-1']});
     assert.deepEqual(await (await get('B')).json(),{ids:['B-1']});
     assert.equal((await get('unknown')).status,401);

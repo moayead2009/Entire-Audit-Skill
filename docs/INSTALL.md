@@ -1,6 +1,6 @@
 # Installation
 
-Use the repository URL in a capable agent chat for onboarding only. Resolve the trusted reviewed skill to a full immutable commit SHA and verify its complete contents before operational use. Access to a URL alone is not proof of installation or authorization. Do not use an unrestricted agent: first establish project-scoped read-only access, sanitized source/evidence handling and a confined synthetic runtime for tests. If the host cannot enforce the appropriate restrictions, use an authorized isolated export or mark affected operations Blocked. Native Agent Skills: clone into a directory called entire-audit under the platform's documented skills directory, or clone elsewhere and copy the full directory to the documented location. Consult current native documentation for supported paths.
+Use the repository URL in a capable agent chat for onboarding only. Resolve the trusted reviewed skill to a full immutable commit SHA and verify its complete contents before operational use. Access to a URL alone is not proof of installation or authorization. Do not use an unrestricted agent: first establish project-scoped read-only access, sanitized source/evidence handling and a confined synthetic runtime for tests. If the host cannot enforce the appropriate restrictions, use an authorized isolated export or mark affected operations Blocked. Native Agent Skills: install only the reviewed runtime file set into an entire-audit directory, using [runtime installation](RUNTIME-INSTALL.md). Do not copy the whole development repository into a skill directory. Consult current native documentation for supported paths.
 
 ```sh
 git clone https://github.com/moayead2009/Entire-Audit-Skill.git entire-audit
@@ -14,10 +14,10 @@ npm run validate
 Node 22+ and the locked npm development dependency are needed only for optional repository validation, not for installing or using the skill. The audit itself needs appropriate read-only repo, browser, test environment and other authorized access; missing tools reduce provable scope.
 
 ## Muse
-Ask Muse to install the complete repository as a local custom skill named entire_audit, using its current supported installation mechanism (previous setup used ~/workspace/custom-skills/entire_audit). Include SKILL.md, skill.yaml and every reference, schema and template. Verify discovery through its actual skill search tool, verify all files and exact pinned revision. If external copying is blocked, stop installation and report the restriction; do not reconstruct from headings. Native Agent Skills uses the hyphenated directory name; Muse registration uses the underscore alias in skill.yaml (title, category and include_in_prompt are Muse-specific registration metadata, not Agent Skills frontmatter). If Muse requires the native directory layout, retain the hyphenated name and use the alias only for registration; verify actual host behavior rather than changing the canonical SKILL.md name.
+Ask Muse to install the complete repository as a local custom skill named entire_audit, using its current supported installation mechanism (previous setup used ~/workspace/custom-skills/entire_audit). Use the reviewed runtime package, including SKILL.md, skill.yaml and every reference, schema and template; exclude development tools and tests. Verify discovery through its actual skill search tool, verify all files and exact pinned revision. If external copying is blocked, stop installation and report the restriction; do not reconstruct from headings. Native Agent Skills uses the hyphenated directory name; Muse registration uses the underscore alias in skill.yaml (title, category and include_in_prompt are Muse-specific registration metadata, not Agent Skills frontmatter). If Muse requires the native directory layout, retain the hyphenated name and use the alias only for registration; verify actual host behavior rather than changing the canonical SKILL.md name.
 
 ## Platform-specific guidance
-Start from a reviewed full checkout, not individual file copies. Follow the current host documentation and verify discovery and access to both detailed reference files, their index, and the supporting rules.
+Start from the reviewed full checkout to verify provenance, then install only the runtime package, not isolated ad hoc file copies or the development repository. Follow the current host documentation and verify discovery and access to both detailed reference files, their index, and the supporting rules.
 
 | Platform | Installation route / official guidance |
 |---|---|
@@ -32,9 +32,9 @@ These installation routes are documentation-based, not end-to-end test results. 
 
 Invoke: Use Entire Audit on this project, audit only. Optional: suggest_features=true; competitor_research=true. Do not provide passwords or tokens in chat. Fixes require separate scoped approval.
 
-## Skills CLI (verified project-local installation layout)
+## Historical Skills CLI layout verification (not the recommended current distribution)
 
-Run only in an intended isolated project directory, not your home directory. Resolve the reviewed prerelease to its full SHA before installing. The example below is the previously verified RC.4 release commit, not a recommendation to install an outdated revision:
+The example below records the historical RC.4 installation-layout test only. Do not run it as the current recommended install: a root-repository installation may copy developer tools and tests. Use the current reviewed runtime package instead.
 
 ```sh
 npx skills add moayead2009/Entire-Audit-Skill@8892ca30182d1de747c4fa6cd7695086cb7c79ee --skill entire-audit --agent codex claude-code cursor --copy

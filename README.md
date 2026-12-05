@@ -11,7 +11,7 @@
 
 **An exhaustive, evidence-based audit skill for AI coding agents.**
 
-> **Security status: release candidate, not independently certified.** AUDIT_ONLY is a behavioral instruction, not a technical sandbox. Do not give an unrestricted AI access to private projects, production credentials or writable live services. Use verified project-scoped read-only access or an isolated sanitized copy; execute tests only in a confined synthetic runtime. The instructions require the agent to block operations when enforceable protections are unavailable; host-level enforcement must still be established. Link-only use starts onboarding, not installation or permission expansion. Review and pin the complete immutable skill revision first. External Snyk HIGH reassessment and native enforcement tests remain pending; see [security assessment](docs/SKILL-SECURITY.md) and [compatibility matrix](docs/COMPATIBILITY.md).
+> **Security status: release candidate, not independently certified.** AUDIT_ONLY is a behavioral instruction, not a technical sandbox. Do not give an unrestricted AI access to private projects, production credentials or writable live services. Use verified project-scoped read-only access or an isolated sanitized copy; execute tests only in a confined synthetic runtime. The instructions require the agent to block operations when enforceable protections are unavailable; host-level enforcement must still be established. Link-only use starts onboarding, not installation or permission expansion. Review and pin the complete immutable skill revision first. Native installations should use the [runtime-only package](docs/RUNTIME-INSTALL.md), not the developer checkout. External Snyk HIGH reassessment and native enforcement tests remain pending; see [security assessment](docs/SKILL-SECURITY.md) and [compatibility matrix](docs/COMPATIBILITY.md).
 
 **Mandatory execution:** After explicit project and execution-method selection, review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
 
@@ -126,6 +126,7 @@ Use only existing authorized, technically scoped tools and safe pre-ingestion ou
 | scripts/redact.mjs, scripts/records.mjs | Optional local projection, fingerprints and reconciliation |
 | scripts/onboarding.mjs, scripts/session-protocol.mjs | Deterministic onboarding model, progress and checkpoint integrity helpers |
 | scripts/scoped-evidence.mjs | Optional restricted read-only metric interface for trusted runners; not a host sandbox |
+| runtime-files.json, scripts/runtime-package.mjs | Explicit reviewed runtime package; excludes developer tests, demo subprocesses and CI |
 | assets/startup-flow.svg, assets/progress-dashboard.svg | Illustrative startup and live-progress visuals |
 | package.json, package-lock.json | Locked optional validator dependencies |
 | requirements-demo.txt | Optional demonstration generation dependency |

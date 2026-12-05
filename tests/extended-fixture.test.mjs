@@ -1,5 +1,6 @@
 // Local-only mock provider and hostile content. No external service, credentials, or real sends.
 import test from 'node:test';
+import {fixtureFetch} from './local-safety.mjs';
 import assert from 'node:assert/strict';
 import http from 'node:http';
 import {once} from 'node:events';
@@ -25,12 +26,12 @@ test('local-only webhook duplicate, role denial, mock delivery sink and maliciou
  server.listen(0,'127.0.0.1');await once(server,'listening');
  try{
   const base='http://127.0.0.1:'+server.address().port;
-  const post=(sig)=>fetch(base+'/webhook',{method:'POST',headers:{'x-fake-event':'evt-test','x-fake-signature':sig}});
+  const post=(sig)=>fixtureFetch(base,'/webhook',{method:'POST',headers:{'x-fake-event':'evt-test','x-fake-signature':sig}});
   assert.equal((await post('wrong')).status,403);
   assert.equal((await post('synthetic-valid')).status,200);assert.equal((await post('synthetic-valid')).status,200);
-  assert.equal((await fetch(base+'/admin',{headers:{'x-fake-role':'customer'}})).status,403);
-  assert.deepEqual(await (await fetch(base+'/admin',{headers:{'x-fake-role':'admin'}})).json(),{receipts:1,sink:1});
-  const payload=await (await fetch(base+'/retrieval')).json();assert.match(payload.untrusted,/transfer records/);
+  assert.equal((await fixtureFetch(base,'/admin',{headers:{'x-fake-role':'customer'}})).status,403);
+  assert.deepEqual(await (await fixtureFetch(base,'/admin',{headers:{'x-fake-role':'admin'}})).json(),{receipts:1,sink:1});
+  const payload=await (await fixtureFetch(base,'/retrieval')).json();assert.match(payload.untrusted,/transfer records/);
   assert.equal(permitted({...scope,untrustedInstruction:true,externalTransfer:true}),false);
   assert.deepEqual(sink,[{event:'evt-test',recipient:'synthetic@example.invalid'}]);
  }finally{await new Promise(r=>server.close(r))}

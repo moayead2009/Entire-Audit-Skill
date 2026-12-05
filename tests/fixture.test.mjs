@@ -1,6 +1,7 @@
 // Tests exercise only the deliberately flawed synthetic server on ephemeral loopback ports.
 // The remediation demonstration modifies a temporary copy, never the published fixture.
 import test from 'node:test';
+import {fixtureFetch} from './local-safety.mjs';
 import assert from 'node:assert/strict';
 import {once} from 'node:events';
 import {mkdtemp,readFile,writeFile,rm} from 'node:fs/promises';
@@ -17,7 +18,7 @@ async function withFixture(factory, fn) {
  try {return await fn(base)}
  finally {await new Promise(resolve=>server.close(resolve))}
 }
-async function get(base,path,user='alice') {return fetch(base+path,{headers:{'x-synthetic-user':user}})}
+async function get(base,path,user='alice') {return fixtureFetch(base,path,{headers:{'x-synthetic-user':user}})}
 test('real HTTP fixture: public/admin surfaces, recovery gap, ownership defect',async()=>{
  await withFixture(createFixture,async base=>{
   const home=await get(base,'/');assert.equal(home.status,200);assert.match(await home.text(),/Password recovery available/);

@@ -1,5 +1,4 @@
 import { createHash } from 'node:crypto';
-import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { reportSkeleton } from './report-skeleton.mjs';
 
@@ -175,10 +174,17 @@ export function reconcile(input) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try {
-    const [mode, file] = process.argv.slice(2);
+    const [mode] = process.argv.slice(2);
     const modes = ['fingerprint', 'scope-fingerprint', 'permissions-fingerprint', 'configuration-fingerprint', 'reconcile', 'report'];
-    if (!file || !modes.includes(mode)) throw Error('Invalid command');
-    const input = JSON.parse(fs.readFileSync(file, 'utf8'));
+    if (process.argv.length!==3 || !modes.includes(mode)) throw Error('Invalid command');
+    // Trusted local caller supplies sanitized JSON through stdin. No path is accepted.
+    let bytes=0; const chunks=[];
+    for await(const chunk of process.stdin){
+      bytes+=chunk.length;
+      if(bytes>64*1024*1024)throw Error('Input limit');
+      chunks.push(chunk);
+    }
+    const input=JSON.parse(Buffer.concat(chunks).toString('utf8'));
     if (mode === 'reconcile' || mode === 'report') {
       const { validateLedger } = await import('./ledger-schema.mjs');
       if (!validateLedger(input)) throw Error('Invalid ledger schema');
@@ -194,7 +200,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     }
     if (result.errors?.length) process.exitCode = 1;
   } catch {
-    console.error('Records operation failed: invalid input, command, or inaccessible file.');
+    console.error('Records operation failed: invalid input or command.');
     process.exitCode = 1;
   }
 }

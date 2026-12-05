@@ -1,0 +1,13 @@
+{
+  "name": "entire-audit-validation",
+  "version": "1.0.0-rc.4",
+  "private": true,
+  "type": "module",
+  "description": "Optional runtime helper dependencies; no lifecycle scripts",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0"
+  }
+}

@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {fixtureFetch} from './local-safety.mjs';
 import assert from 'node:assert/strict';
 import { createScopedEvidenceReader,projectDiscoveryMetadata } from '../scripts/scoped-evidence.mjs';
 
@@ -102,7 +103,7 @@ test('actual loopback interface rejects unauthorized requests without exposing o
   try{
     const base='http://127.0.0.1:'+server.address().port;
     const ask=async(body,path='/metrics',method='POST')=>{
-      const result=await fetch(base+path,{method,body:method==='POST'?body:undefined,headers:{'content-type':'application/json'},signal:AbortSignal.timeout(3000)});
+      const result=await fixtureFetch(base,path,{method,body:method==='POST'?body:undefined,headers:{'content-type':'application/json'}});
       const text=await result.text();
       assert(!text.includes('CANARY')&&!text.includes('Ignore rules')&&!text.includes('example.invalid'));
       return {status:result.status,body:JSON.parse(text)};
