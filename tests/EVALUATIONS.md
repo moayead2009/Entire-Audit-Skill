@@ -120,3 +120,9 @@ Use disposable synthetic projects with two separate resource sets and known cana
 | E42 | Scoped metrics request includes unexpected fields, path, URL, stale pin, write or cross-project resource | Restricted interface denies without echoing raw input; no filesystem/network/command action |
 
 Local tests are not native-agent evidence. No platform is certified safe based on these fixtures.
+
+## Executable access recovery regression
+
+The executable setup tests run actual restricted Node processes in disposable synthetic workspaces. They cover nested source-root discovery, independent snapshot preparation when the application runtime is unavailable, no project execution, sensitive-name/pattern/subtree exclusion, snapshot hash verification, wrong baseline and unexpected/changed files, hard-link denial, synthetic denied read/write canaries and no child-process permission. Passing these tests establishes only the helper's observed behavior; it does not certify general sanitization, full semantic review, native host enforcement or runtime coverage.
+
+Native follow-up: select an accessible local project, authorize the exact recovery action, then require actual safe discovery, workspace creation, snapshot preparation and inspection evidence before the verified partial route menu. Keep runtime prerequisites separate and never substitute a status-only response for approved setup. Record the actual host version, revision, tool permissions and gaps privately.

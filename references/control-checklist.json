@@ -277,7 +277,7 @@
     "heading": "Question 2 — Mandatory execution-method selection",
     "start": 84,
     "end": 143,
-    "sha256": "5ba323a5f2fb8ddefc8330f94862d5f979aec94dd4bea35827d4cedeecd86ec5"
+    "sha256": "1443e151eb9cd0924f3485db21f8a2538468ce9aaf9ee39a366bf1ea1b211f81"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-14",
@@ -302,6 +302,14 @@
     "start": 175,
     "end": 197,
     "sha256": "a30b83cf5efcb90c9b586931049a5a43f35389dd037a64990fe339886bc190ef"
+  },
+  {
+    "id": "CONTROL-EXECUTION-PROTOCOL-17",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Executable local static preparation route",
+    "start": 198,
+    "end": 201,
+    "sha256": "c628ca0846b6547c1b6db811cf40895f869fc8afb25be77a7867bcca2ff4d1f2"
   },
   {
     "id": "CONTROL-DESIGN-AND-PRODUCT-01",

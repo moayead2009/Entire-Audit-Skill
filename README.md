@@ -128,6 +128,7 @@ Use only existing authorized, technically scoped tools and safe pre-ingestion ou
 | scripts/redact.mjs, scripts/records.mjs | Optional local projection, fingerprints and reconciliation |
 | scripts/onboarding.mjs, scripts/session-protocol.mjs | Deterministic onboarding model, progress and checkpoint integrity helpers |
 | scripts/scoped-evidence.mjs | Optional restricted read-only metric interface for trusted runners; not a host sandbox |
+| [Local static access recovery](docs/STATIC-SETUP.md), scripts/prepare-static.mjs | Executable metadata-only root discovery, screened private snapshot, pinned-baseline read-only inspection; independent from application runtime availability |
 | runtime-files.json, scripts/runtime-package.mjs | Explicit reviewed runtime package; excludes developer tests, demo subprocesses and CI |
 | assets/startup-flow.svg, assets/progress-dashboard.svg | Illustrative startup and live-progress visuals |
 | package.json, package-lock.json | Locked optional validator dependencies |

@@ -27,3 +27,7 @@ The tests do not prove native model behavior, real provider integration, all pos
 
 ## RC.1 historical results
 Release 089085786e4cac5fee057e60c623d33fcb56d318: 17 tests passed, GitHub Actions run https://github.com/moayead2009/Entire-Audit-Skill/actions/runs/47403556921 succeeded; Gitleaks 8.30.1 detected no matches across the then 22 commits and working tree. Earlier installation layout checks pinned 1b8b5926f1de1e98b2bb0e1b1b1ba24f0be16d72. These are historical results, not evidence that RC.2 passed native execution.
+
+## Executable local setup follow-up
+
+A real owner-approved local project on Windows with Node.js 24.19.0 was used to exercise metadata-only nested-root discovery, a private ACL-restricted workspace, screened snapshot creation and two identical baseline-pinned read-only static inspection runs. The original application was not modified and no live database was accessed. Only aggregate local test observations are retained in public documentation; private project identifiers, paths and evidence are not published. This is practical setup and static helper verification, not full native-agent execution, complete semantic review, a clean security scan or a completed project audit. The fresh-conversation onboarding and full runtime audit still require independent observed tests.

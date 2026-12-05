@@ -10,10 +10,10 @@ const inside=(parent,child)=>{
   const rel=path.relative(parent,child);
   return rel===''||(!path.isAbsolute(rel)&&rel!=='..'&&!rel.startsWith('..'+path.sep));
 };
-const allowedTop=new Set(['SKILL.md','skill.yaml','LICENSE','NOTICE.md','runtime-package.json','package-lock.json','docs/RUNTIME-INSTALL.md']);
+const allowedTop=new Set(['SKILL.md','skill.yaml','LICENSE','NOTICE.md','runtime-package.json','package-lock.json','docs/RUNTIME-INSTALL.md','docs/STATIC-SETUP.md']);
 const allowedHelpers=new Set(['scripts/redact.mjs','scripts/records.mjs','scripts/ledger-schema.mjs',
   'scripts/report-skeleton.mjs','scripts/report-contract.mjs','scripts/session-protocol.mjs',
-  'scripts/scoped-evidence.mjs','scripts/onboarding.mjs']);
+  'scripts/scoped-evidence.mjs','scripts/onboarding.mjs','scripts/prepare-static.mjs']);
 const safePath=p=>typeof p==='string'&&/^[A-Za-z0-9_.-]+(?:\/[A-Za-z0-9_.-]+)*$/.test(p)&&!p.split('/').some(x=>x==='.'||x==='..');
 const allowed=p=>safePath(p)&&(allowedTop.has(p)||allowedHelpers.has(p)||
   /^(?:references|schemas|templates)\/[A-Za-z0-9_.\/-]+\.(?:md|json)$/.test(p));

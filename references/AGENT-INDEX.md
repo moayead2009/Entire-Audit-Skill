@@ -131,6 +131,7 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-EXECUTION-PROTOCOL-14 | [Question 3 — Optional cross-system recovery (default OFF)](EXECUTION-PROTOCOL.md) | 144–151 |
 | CONTROL-EXECUTION-PROTOCOL-15 | [Execution — Mandatory evidence-backed progress](EXECUTION-PROTOCOL.md) | 152–174 |
 | CONTROL-EXECUTION-PROTOCOL-16 | [Verified security preflight and scoped execution](EXECUTION-PROTOCOL.md) | 175–197 |
+| CONTROL-EXECUTION-PROTOCOL-17 | [Executable local static preparation route](EXECUTION-PROTOCOL.md) | 198–201 |
 | CONTROL-DESIGN-AND-PRODUCT-01 | [Design quality and product opportunities](DESIGN-AND-PRODUCT.md) | 1–4 |
 | CONTROL-DESIGN-AND-PRODUCT-02 | [Visual design and usability (mandatory)](DESIGN-AND-PRODUCT.md) | 5–8 |
 | CONTROL-DESIGN-AND-PRODUCT-03 | [Product completeness (mandatory)](DESIGN-AND-PRODUCT.md) | 9–11 |
