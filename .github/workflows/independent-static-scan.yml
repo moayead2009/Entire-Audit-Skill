@@ -1,0 +1,55 @@
+name: Independent static skill scan (Cisco)
+on:
+  push:
+    branches:
+      - security-review/cisco-e68567c
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Checkout immutable public skill revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: e68567c11bac5c2e5e4d65278e84fe02b5cdc78c
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Verify source and install pinned scanner in disposable runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "e68567c11bac5c2e5e4d65278e84fe02b5cdc78c"
+          temp="$RUNNER_TEMP/cisco-skill-scan"
+          mkdir -p "$temp/entire-audit" "$temp/wheels"
+          git archive HEAD | tar -x -C "$temp/entire-audit"
+          python3 -m venv "$temp/venv"
+          "$temp/venv/bin/python" -m pip download --disable-pip-version-check --only-binary=:all: --no-deps --dest "$temp/wheels" cisco-ai-skill-scanner==2.3.3
+          wheel="$temp/wheels/cisco_ai_skill_scanner-2.3.3-cp311.cp312.cp313.cp314-none-manylinux_2_17_x86_64.whl"
+          echo "b4941d549e0dcbebdce5d5913a785aac356f9a1de3004207a19409c3fe1b5db0  $wheel" | sha256sum --check
+          "$temp/venv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: "$wheel"
+          "$temp/venv/bin/python" -m pip show cisco-ai-skill-scanner | grep '^Version:'
+      - name: Scan public tracked files with local analyzers only
+        shell: bash
+        run: |
+          set -euo pipefail
+          temp="$RUNNER_TEMP/cisco-skill-scan"
+          cd "$temp"
+          # No LLM, cloud API, credentials, or execution of skill content.
+          set +e
+          "$temp/venv/bin/skill-scanner" scan "$temp/entire-audit" --policy strict --cel-mode shadow --format json --output "$temp/results.json" --fail-on-severity high
+          code=$?
+          set -e
+          test -s "$temp/results.json"
+          python3 - "$temp/results.json" <<'PY'
+          import json,sys,collections
+          r=json.load(open(sys.argv[1]))
+          f=r.get("findings")
+          if not isinstance(f,list): raise SystemExit("missing finding list")
+          print("SCAN SUMMARY "+json.dumps({"revision":"e68567c11bac5c2e5e4d65278e84fe02b5cdc78c","tool":"Cisco Skill Scanner 2.3.3","max_severity":r.get("max_severity"),"count":len(f),"by_severity":dict(collections.Counter(x.get("severity","unknown") for x in f)),"analyzers":r.get("analyzers_used"),"reported_safe":r.get("is_safe")}))
+          for x in f:
+              print("FINDING "+json.dumps({k:x.get(k) for k in ("id","rule_id","category","severity","title","file_path","line_number","analyzer")},ensure_ascii=True))
+          PY
+          echo "Scanner exit code: $code"
+          exit "$code"
