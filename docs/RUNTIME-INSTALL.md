@@ -13,3 +13,7 @@ Choose a new directory outside the source checkout. The builder accepts only its
 Use your host's documented project-local skill directory and existing restricted permissions. Do not give an unrestricted AI access to a personal computer or production credentials. AUDIT_ONLY is an instruction, not a sandbox. If the host cannot enforce project-scoped read-only access, pre-ingestion filtering, and isolated synthetic execution, use a restricted sanitized export or block the affected checks. Never disable host security to install or use the skill.
 
 The runtime package is not a native-host certification. The external security assessment and end-to-end agent enforcement are separate requirements.
+
+## Verify a built passive runtime package
+
+The trusted packager prints the SHA-256 digest of the complete runtime manifest. Independently retain it together with the reviewed immutable source identity. From a separately authenticated reviewed copy of scripts/verify-runtime.mjs, run the verifier with the canonical runtime directory and that retained manifest digest. The verifier rejects incomplete manifests, extra/missing/modified files and unsafe paths/links. A manifest stored only in the package, or a verifier authenticated only by itself, is not a trust root. Verify before any dependency installation. The experimental native adapter is a separate reviewed source component, not part of the passive runtime package; see [native adapter usage](NATIVE-ADAPTER.md).

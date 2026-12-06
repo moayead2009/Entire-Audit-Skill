@@ -328,6 +328,14 @@
     "sha256": "15ff01a8a93d17895d1a5c3f83b17554867735b762201e820f1c6067b4d60330"
   },
   {
+    "id": "CONTROL-EXECUTION-PROTOCOL-20",
+    "file": "references/EXECUTION-PROTOCOL.md",
+    "heading": "Trusted executable adapter control plane (experimental)",
+    "start": 223,
+    "end": 226,
+    "sha256": "c3a9efa6a4a38c11aa799f0ea99cbf2b2fd5b080d2661a12439c2233dc7c096e"
+  },
+  {
     "id": "CONTROL-DESIGN-AND-PRODUCT-01",
     "file": "references/DESIGN-AND-PRODUCT.md",
     "heading": "Design quality and product opportunities",
@@ -430,5 +438,117 @@
     "start": 81,
     "end": 89,
     "sha256": "cfd38d808f9c8f5392be4c0614a9026ee4922eaf3dab53fd5457a9a21df1592e"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-01",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Entire Audit",
+    "start": 11,
+    "end": 14,
+    "sha256": "e057f4f61bcd0477ab7c3c0eca85b288736a8b8f0e94f0eb90920d9335f6e142"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-02",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Security boundary — fail closed before project access",
+    "start": 15,
+    "end": 24,
+    "sha256": "fdfc9e89acde90bfdf2b025d163d2a2beebd23f6ab54d791473837812759ed5e"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-03",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Three startup questions, then continuous execution (mandatory order)",
+    "start": 25,
+    "end": 36,
+    "sha256": "096c6128d10b44cd874eb60229c2e7fab37b57cb1bd0594e5ab623ef0a6fb0d2"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-04",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Mandatory complete audit execution",
+    "start": 37,
+    "end": 44,
+    "sha256": "8ad419ddbfb69bc59b13426bc6e9ac75e538574a814af409c41db51f00e2b349"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-05",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Non-negotiable evidence safety",
+    "start": 45,
+    "end": 47,
+    "sha256": "8bf1311eaf57afbc34013025178ece079aad2c67e7cc06e632766c5720664f26"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-06",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Start and authority",
+    "start": 48,
+    "end": 59,
+    "sha256": "95339c1c6753eb8bb82c80658043e863482a8956bc2e28357e06d6c8fc0e8fe5"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-07",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Execution mandate",
+    "start": 60,
+    "end": 62,
+    "sha256": "679149a1e9223515e09852738932fc25a4a2e581004d8cac220ccb3459d63c44"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-08",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Inventory and coverage",
+    "start": 63,
+    "end": 78,
+    "sha256": "9ba979f233f4c69558ba9fe91f6b474d51eb3dc0aff0b3bd01177e8b4b846c0b"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-09",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "What to test",
+    "start": 79,
+    "end": 94,
+    "sha256": "3b8ef29c3af43ec012b6585601e2c2448a7d2c3feaa2244aba6acc98c283e93d"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-10",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Findings and gates",
+    "start": 95,
+    "end": 110,
+    "sha256": "0b9f00181db9d9d2af7258356c876b99662dfe8c1c6b8b27db3282589a62fdbb"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-11",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Report format",
+    "start": 111,
+    "end": 113,
+    "sha256": "55022e51876f2a34d94657714f85911787d54dc8ed27922325626f1230f05c61"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-12",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Fix and re-audit",
+    "start": 114,
+    "end": 123,
+    "sha256": "30212d496ed9cc4b714cabe40aed1a307538b37b0298d471840bf523e333cbce"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-13",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Platform detection and tool adaptation",
+    "start": 124,
+    "end": 126,
+    "sha256": "76783ce60bbb306b79f4ee521656b9c2661c05f7d622bec932e8b8acadf4c2e6"
+  },
+  {
+    "id": "CONTROL-STARTUP-CONTRACT-14",
+    "file": "STARTUP-CONTRACT.md",
+    "heading": "Configuration and additional mandatory checks",
+    "start": 127,
+    "end": 129,
+    "sha256": "1cec676612748c29a74bebc7b2c6c5efda46313420be18ae31c2cc0c217371d5"
   }
 ]

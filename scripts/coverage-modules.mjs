@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 
 const hash = text => createHash('sha256').update(text).digest('hex');
 const source = file => fs.readFileSync(file, 'utf8').split('\n');
-const controls = ['OPERATING-RULES','REPORT-FORMAT','EXECUTION-PROTOCOL','DESIGN-AND-PRODUCT','DOMAIN-ANNEXES'];
+const controls = ['OPERATING-RULES','REPORT-FORMAT','EXECUTION-PROTOCOL','DESIGN-AND-PRODUCT','DOMAIN-ANNEXES','STARTUP-CONTRACT'];
 export function buildModules() {
   const checklist = JSON.parse(fs.readFileSync('references/checklist.json', 'utf8'));
   const groups = new Map();
@@ -31,7 +31,7 @@ export function buildModules() {
   }
   const obligations=[];
   for (const name of controls) {
-    const file='references/'+name+'.md';
+    const file=name==='STARTUP-CONTRACT'?'STARTUP-CONTRACT.md':'references/'+name+'.md';
     const lines=source(file);
     const headings=lines.flatMap((line,i)=>/^#{1,2} /.test(line)?[i]:[]);
     headings.forEach((start,i)=>{
@@ -41,7 +41,7 @@ export function buildModules() {
     });
   }
   summary.push('','## Governing and annex obligations','','Track the following source blocks independently. Only explicitly elective portions may be disabled.','', '| ID | Source | Lines |','|---|---|---|');
-  for(const o of obligations)summary.push('| '+o.id+' | ['+o.heading+']('+path.basename(o.file)+') | '+o.start+'–'+o.end+' |');
+  for(const o of obligations)summary.push('| '+o.id+' | ['+o.heading+']('+(o.file==='STARTUP-CONTRACT.md'?'../STARTUP-CONTRACT.md':path.basename(o.file))+') | '+o.start+'–'+o.end+' |');
   outputs.set('references/AGENT-INDEX.md',summary.join('\n')+'\n');
   outputs.set('references/control-checklist.json',JSON.stringify(obligations,null,2)+'\n');
   return outputs;

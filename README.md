@@ -152,3 +152,7 @@ Run `npm ci --ignore-scripts --no-audit --no-fund`, `npm run validate` and `npm 
 Copyright (c) 2026 Mouaiad Hejazi — original creator of Entire Audit Skill. Official source: [moayead2009/Entire-Audit-Skill](https://github.com/moayead2009/Entire-Audit-Skill).
 
 The current source is licensed under the GNU General Public License, version 3 only (GPL-3.0-only). You may use, modify, and redistribute the skill, including commercially, subject to the GPL. Distributed modified versions must comply with GPL terms, preserve applicable notices and identify changes. Using the skill to audit a separate project does not by itself relicense that project or its data. Previous MIT grants remain valid for the earlier material. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
+
+## Experimental executable redesign branch
+
+This branch preserves the exact prior [startup contract](STARTUP-CONTRACT.md) and all original audit sections while adding a short control plane and a separate trusted native executable adapter. See [native adapter usage and limitations](docs/NATIVE-ADAPTER.md). Source preparation is not a complete audit; live native-agent and security release gates remain outstanding.

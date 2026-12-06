@@ -134,6 +134,7 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-EXECUTION-PROTOCOL-17 | [Executable local static preparation route](EXECUTION-PROTOCOL.md) | 198–201 |
 | CONTROL-EXECUTION-PROTOCOL-18 | [Authoritative source-selection gate (mandatory before source setup or method selection)](EXECUTION-PROTOCOL.md) | 202–211 |
 | CONTROL-EXECUTION-PROTOCOL-19 | [Project-associated remote environment and runtime recovery gate (mandatory when applicable)](EXECUTION-PROTOCOL.md) | 212–222 |
+| CONTROL-EXECUTION-PROTOCOL-20 | [Trusted executable adapter control plane (experimental)](EXECUTION-PROTOCOL.md) | 223–226 |
 | CONTROL-DESIGN-AND-PRODUCT-01 | [Design quality and product opportunities](DESIGN-AND-PRODUCT.md) | 1–4 |
 | CONTROL-DESIGN-AND-PRODUCT-02 | [Visual design and usability (mandatory)](DESIGN-AND-PRODUCT.md) | 5–8 |
 | CONTROL-DESIGN-AND-PRODUCT-03 | [Product completeness (mandatory)](DESIGN-AND-PRODUCT.md) | 9–11 |
@@ -147,3 +148,17 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-DOMAIN-ANNEXES-07 | [Optional competitor methodology](DOMAIN-ANNEXES.md) | 53–55 |
 | CONTROL-DOMAIN-ANNEXES-08 | [Explicit 2026 AI security mapping](DOMAIN-ANNEXES.md) | 56–80 |
 | CONTROL-DOMAIN-ANNEXES-09 | [Additional boundary checks](DOMAIN-ANNEXES.md) | 81–89 |
+| CONTROL-STARTUP-CONTRACT-01 | [Entire Audit](../STARTUP-CONTRACT.md) | 11–14 |
+| CONTROL-STARTUP-CONTRACT-02 | [Security boundary — fail closed before project access](../STARTUP-CONTRACT.md) | 15–24 |
+| CONTROL-STARTUP-CONTRACT-03 | [Three startup questions, then continuous execution (mandatory order)](../STARTUP-CONTRACT.md) | 25–36 |
+| CONTROL-STARTUP-CONTRACT-04 | [Mandatory complete audit execution](../STARTUP-CONTRACT.md) | 37–44 |
+| CONTROL-STARTUP-CONTRACT-05 | [Non-negotiable evidence safety](../STARTUP-CONTRACT.md) | 45–47 |
+| CONTROL-STARTUP-CONTRACT-06 | [Start and authority](../STARTUP-CONTRACT.md) | 48–59 |
+| CONTROL-STARTUP-CONTRACT-07 | [Execution mandate](../STARTUP-CONTRACT.md) | 60–62 |
+| CONTROL-STARTUP-CONTRACT-08 | [Inventory and coverage](../STARTUP-CONTRACT.md) | 63–78 |
+| CONTROL-STARTUP-CONTRACT-09 | [What to test](../STARTUP-CONTRACT.md) | 79–94 |
+| CONTROL-STARTUP-CONTRACT-10 | [Findings and gates](../STARTUP-CONTRACT.md) | 95–110 |
+| CONTROL-STARTUP-CONTRACT-11 | [Report format](../STARTUP-CONTRACT.md) | 111–113 |
+| CONTROL-STARTUP-CONTRACT-12 | [Fix and re-audit](../STARTUP-CONTRACT.md) | 114–123 |
+| CONTROL-STARTUP-CONTRACT-13 | [Platform detection and tool adaptation](../STARTUP-CONTRACT.md) | 124–126 |
+| CONTROL-STARTUP-CONTRACT-14 | [Configuration and additional mandatory checks](../STARTUP-CONTRACT.md) | 127–129 |

@@ -11,8 +11,8 @@
     "validate": "node scripts/validate.mjs",
     "test": "node --test tests/*.test.mjs"
   },
-  "devDependencies": {
+  "license": "GPL-3.0-only",
+  "dependencies": {
     "ajv": "8.20.0"
-  },
-  "license": "GPL-3.0-only"
+  }
 }

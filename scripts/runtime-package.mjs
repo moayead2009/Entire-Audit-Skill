@@ -10,10 +10,10 @@ const inside=(parent,child)=>{
   const rel=path.relative(parent,child);
   return rel===''||(!path.isAbsolute(rel)&&rel!=='..'&&!rel.startsWith('..'+path.sep));
 };
-const allowedTop=new Set(['SKILL.md','skill.yaml','LICENSE','NOTICE.md','runtime-package.json','package-lock.json','docs/RUNTIME-INSTALL.md','docs/STATIC-SETUP.md']);
+const allowedTop=new Set(['SKILL.md','STARTUP-CONTRACT.md','docs/NATIVE-ADAPTER.md','skill.yaml','LICENSE','NOTICE.md','runtime-package.json','package-lock.json','runtime-files.json','docs/RUNTIME-INSTALL.md','docs/STATIC-SETUP.md']);
 const allowedHelpers=new Set(['scripts/redact.mjs','scripts/records.mjs','scripts/ledger-schema.mjs',
   'scripts/report-skeleton.mjs','scripts/report-contract.mjs','scripts/session-protocol.mjs',
-  'scripts/scoped-evidence.mjs','scripts/onboarding.mjs','scripts/prepare-static.mjs','scripts/source-selection.mjs','scripts/remote-selection.mjs','scripts/discover-remote.mjs','scripts/inventory-reconcile.mjs']);
+  'scripts/scoped-evidence.mjs','scripts/onboarding.mjs','scripts/prepare-static.mjs','scripts/source-selection.mjs','scripts/remote-selection.mjs','scripts/discover-remote.mjs','scripts/inventory-reconcile.mjs','scripts/verify-runtime.mjs','scripts/structural-projection.mjs']);
 const safePath=p=>typeof p==='string'&&/^[A-Za-z0-9_.-]+(?:\/[A-Za-z0-9_.-]+)*$/.test(p)&&!p.split('/').some(x=>x==='.'||x==='..');
 const allowed=p=>safePath(p)&&(allowedTop.has(p)||allowedHelpers.has(p)||
   /^(?:references|schemas|templates)\/[A-Za-z0-9_.\/-]+\.(?:md|json)$/.test(p));
@@ -45,8 +45,9 @@ export function buildRuntime(destination){
   const lock=JSON.parse(fs.readFileSync(path.join(root,'package-lock.json'),'utf8'));
   if(runtimePackage.name!==sourcePackage.name||runtimePackage.version!==sourcePackage.version||
      runtimePackage.version!==lock.version||Object.hasOwn(runtimePackage,'scripts')||
-     JSON.stringify(runtimePackage.devDependencies)!==JSON.stringify(sourcePackage.devDependencies)||
-     JSON.stringify(runtimePackage.devDependencies)!==JSON.stringify(lock.packages[''].devDependencies))
+     JSON.stringify(runtimePackage.dependencies)!==JSON.stringify(sourcePackage.dependencies)||
+     JSON.stringify(runtimePackage.dependencies)!==JSON.stringify(lock.packages[''].dependencies)||
+     Object.hasOwn(runtimePackage,'devDependencies'))
     throw Error('Runtime dependency manifest mismatch');
   const records=[];
   fs.mkdirSync(output,{mode:0o700});
@@ -69,5 +70,6 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     if(process.argv.length!==3)throw Error('Use one new output directory');
     const result=buildRuntime(process.argv[2]);
     console.log('Runtime package built: '+result.files.length+' reviewed files');
+    console.log('Retain independently: manifest SHA-256 '+digest(fs.readFileSync(path.join(process.argv[2],'RUNTIME-MANIFEST.json'))));
   }catch{console.error('Runtime packaging rejected; verify the reviewed source and use a new private destination.');process.exitCode=1;}
 }

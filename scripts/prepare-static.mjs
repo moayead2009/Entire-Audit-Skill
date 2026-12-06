@@ -12,10 +12,10 @@ import {pathToFileURL} from 'node:url';
 const maxFile=4*1024*1024, maxTotal=128*1024*1024, maxUnits=20000;
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 const within=(base,p)=>{const r=path.relative(base,p);return r===''||(!path.isAbsolute(r)&&r!=='..'&&!r.startsWith('..'+path.sep));};
-const deny=()=>{throw Error('Static preparation rejected');};
+const deny=(code='STATIC_PREPARATION_REJECTED')=>{const e=Error('Static preparation rejected');e.auditCode=code;throw e;};
 const safeRelative=p=>typeof p==='string'&&p.length<=512&&/^[A-Za-z0-9_.@ -]+(?:\/[A-Za-z0-9_.@ -]+)*$/.test(p)&&!p.split('/').some(x=>x==='.'||x==='..');
 const ignoredDirectories=new Set(['.git','.svn','.hg','node_modules','vendor','storage','uploads','backups','cache','.next','dist','build','coverage','.venv','venv','__pycache__','logs','secrets','credentials']);
-const extensions=new Set(['.php','.js','.mjs','.cjs','.ts','.tsx','.jsx','.vue','.svelte','.css','.scss','.html','.htm','.json','.xml','.yaml','.yml','.toml','.ini','.conf','.md','.txt','.sh','.ps1','.py','.rb','.go','.rs','.java','.cs','.sql','.gradle','.properties','.config','.example']);
+const extensions=new Set(['.php','.js','.mjs','.cjs','.ts','.tsx','.jsx','.vue','.svelte','.css','.scss','.html','.htm','.json','.xml','.yaml','.yml','.toml','.ini','.conf','.md','.txt','.sh','.ps1','.py','.rb','.go','.rs','.java','.cs','.sql','.gradle','.properties','.config','.example','.prisma','.tf','.tfvars','.twig','.kt','.kts','.swift','.c','.h','.cpp','.hpp','.cc','.lock','.graphql','.gql','.proto','.toml','.ini']);
 const special=new Set(['artisan','dockerfile','makefile','license','readme','.gitignore','.dockerignore','.editorconfig','.htaccess']);
 const sensitiveName=n=>/^\.env(?:\.|$)/i.test(n)||/(?:^|[._-])(?:passwords?|credentials?|secrets?|tokens?|id_rsa|id_ed25519|private_key|keystore|session|cookies?)(?:[._-]|$)/i.test(n)||/\.(?:pem|key|pfx|p12|kdbx|sqlite3?|db|bak|dump|log|csv|xlsx?|pdf|zip|gz|tar|7z|docx?|jpe?g|png|gif|webp)$/i.test(n);
 const patterns=[
@@ -57,7 +57,7 @@ function boundedRead(file,stat){
  }finally{fs.closeSync(fd);}
 }
 function permittedBoundary(source,workspace,write){
- if(!process.permission||typeof process.permission.has!=='function')deny();
+ if(!process.permission||typeof process.permission.has!=='function')deny('RESTRICTED_RUNTIME_REQUIRED');
  if(process.permission.has('child')||process.permission.has('worker')||process.permission.has('fs.write')||process.permission.has('fs.read'))deny();
  if(process.permission.has('fs.write',source)||process.permission.has('fs.write',path.join(source,'audit-denied-canary')))deny();
  if(write&&!process.permission.has('fs.write',path.join(workspace,'audit-output-canary')))deny();
@@ -135,10 +135,10 @@ function decode(bytes){return new TextDecoder('utf-8',{fatal:true}).decode(bytes
 function fingerprint(rows){return hash(JSON.stringify(rows.map(({id,relative,kind,status,bytes,sha256,lines,reason})=>({id,relative,kind,status,bytes,sha256,lines,reason}))));}
 export function prepareStatic(sourcePath,workspacePath){
  const source=directory(sourcePath),workspace=directory(workspacePath);
- if(within(source,workspace)||within(workspace,source))deny();
+ if(within(source,workspace)||within(workspace,source))deny('OVERLAPPING_ROOTS');
  permittedBoundary(source,workspace,true);
  const target=path.join(workspace,'snapshot');
- if(fs.existsSync(target)||fs.existsSync(path.join(workspace,'inventory.json')))deny();
+ if(fs.existsSync(target)||fs.existsSync(path.join(workspace,'inventory.json')))deny('DESTINATION_ALREADY_EXISTS');
  fs.mkdirSync(target,{mode:0o700});
  const rows=inventory(source);
  const initialInventory=JSON.stringify(rows);
@@ -242,5 +242,5 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
    else if(mode==='prepare'&&process.argv.length===5)console.log(JSON.stringify(prepareStatic(one,two)));
    else if(mode==='inspect'&&process.argv.length===5)console.log(JSON.stringify(inspectStatic(one,two)));
    else deny();
- }catch{console.error(stableError);process.exitCode=1;}
+ }catch(e){console.error(stableError);console.log(JSON.stringify({status:'REJECTED',code:e.auditCode??'STATIC_READ_OR_SCOPE_FAILED'}));process.exitCode=1;}
 }

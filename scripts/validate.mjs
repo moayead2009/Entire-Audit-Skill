@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import Ajv2020 from 'ajv/dist/2020.js';
 import { buildIndex } from './index-references.mjs';
 import { reconcile } from './records.mjs';
@@ -128,18 +129,22 @@ function validateLinks(dir) {
   }
 }
 function validateContracts(version) {
+  assert.equal(createHash('sha256').update(read('STARTUP-CONTRACT.md')).digest('hex'),'41d8d4f3608d1529bdcae68aa24b093966624b7347c46d8a73f54429a88b88d8','preserved startup contract changed');
+  const controlPlane=read('SKILL.md');
+  assert(controlPlane.split(/\s+/).length<1800,'cold-start control plane too long');
+  for(const phrase of ['STARTUP-CONTRACT.md','probe-access/resolve-source','prepare-static','independently retained manifest digest','No sampling','Stop and wait for the owner to explicitly select','optional, OFF by default']) assert(controlPlane.includes(phrase),'missing executable startup contract');
   const rules = read('references/OPERATING-RULES.md');
   for (const text of ['production_write_tests | false', 'suggest_features | false', 'competitor_research | false', 'Gate B N/A', 'two fully executed clean passes', 'SUGGESTION-*', 'INSUFFICIENT EVIDENCE']) {
     assert(rules.includes(text), 'missing rule ' + text);
   }
   for (const file of ['EXAMPLE.md', 'docs/EXAMPLE-API.md']) validateExample(read(file), file, version);
   assert(read('README.md').includes('Release candidate ' + version));
-  assert(read('SKILL.md').includes('Mandatory complete audit execution'));
-  assert(read('SKILL.md').includes('Review every in-scope file individually'));
-  assert(read('SKILL.md').includes('Proceed directly from one completed batch to the next'));
+  assert(read('STARTUP-CONTRACT.md').includes('Mandatory complete audit execution'));
+  assert(read('STARTUP-CONTRACT.md').includes('Review every in-scope file individually'));
+  assert(read('STARTUP-CONTRACT.md').includes('Proceed directly from one completed batch to the next'));
   assert(rules.includes('Continuous full-file audit'));
   const protocol = read('references/EXECUTION-PROTOCOL.md');
-  const skill = read('SKILL.md');
+  const skill = read('STARTUP-CONTRACT.md');
   for (const phrase of ['Three startup questions, then continuous execution (mandatory order)', 'Which project would you like to audit?', 'A bare skill link never counts as an explicit project selection', 'stop and wait for the owner to explicitly select', 'optional, OFF by default', 'Full audit with live progress (required)']) assert(skill.includes(phrase), 'missing startup requirement');
   for (const phrase of ['Question 1 — Mandatory project selection for a bare skill link', 'Question 2 — Mandatory execution-method selection', 'Question 3 — Optional cross-system recovery (default OFF)', 'Mandatory evidence-backed progress', 'without requiring a third reply', 'hashes alone are not authentication']) assert(protocol.includes(phrase), 'missing session protocol requirement');
   assert(!skill.includes('Start immediately when the user asks for an entire audit'));

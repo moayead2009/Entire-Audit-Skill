@@ -7,8 +7,8 @@
   "engines": {
     "node": ">=22"
   },
-  "devDependencies": {
+  "license": "GPL-3.0-only",
+  "dependencies": {
     "ajv": "8.20.0"
-  },
-  "license": "GPL-3.0-only"
+  }
 }
