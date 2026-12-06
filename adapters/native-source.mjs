@@ -132,8 +132,18 @@ function simpleConfig(raw){
    const header=/^\[([A-Za-z][A-Za-z0-9.-]*)(?: "([A-Za-z0-9_.-]+)")?\]$/.exec(t);
    if(header){section=header[1].toLowerCase()+(header[2]?' '+header[2]:'');continue;}
    const field=/^([A-Za-z][A-Za-z0-9-]*)\s*=\s*(.*?)\s*$/.exec(t);
-   if(!section||!field||/[\\\u0000-\u001f]/.test(field[2]))fail('UNSUPPORTED_GIT_CONFIG');
-   const k=section+'.'+field[1].toLowerCase();if(map.has(k))fail('AMBIGUOUS_GIT_CONFIG');map.set(k,field[2]);
+   if(!section||!field||/[\u0000-\u001f]/.test(field[2]))fail('UNSUPPORTED_GIT_CONFIG');
+   const k=section+'.'+field[1].toLowerCase();if(map.has(k))fail('AMBIGUOUS_GIT_CONFIG');
+   let value=field[2];
+   // Git for Windows serializes literal local path separators as doubled
+   // backslashes. Decode only that exact inert origin-URL metadata subset.
+   // No config expansion, shell evaluation, includes, or other escape forms.
+   if(process.platform==='win32'&&k==='remote origin.url'){
+     if(value.startsWith('"')&&value.endsWith('"'))value=value.slice(1,-1);
+     if(/["#;]/.test(value)||/\\(?!\\)/.test(value.replace(/\\\\/g,'')))fail('UNSUPPORTED_GIT_CONFIG');
+     value=value.replace(/\\\\/g,'\\');
+   }else if(value.includes('\\'))fail('UNSUPPORTED_GIT_CONFIG');
+   map.set(k,value);
  }
  return map;
 }
