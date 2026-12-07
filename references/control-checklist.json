@@ -28,47 +28,47 @@
     "file": "references/OPERATING-RULES.md",
     "heading": "Continuous full-file audit",
     "start": 35,
-    "end": 39,
-    "sha256": "97f2934eff27136fa798a41f241d5ebd4bb7c089e23e7f69be79b206aa25bbc8"
+    "end": 40,
+    "sha256": "e6e964ba52af5604f5cde624892f0f1a9343f4021c79bbfb50a42c9f3d770377"
   },
   {
     "id": "CONTROL-OPERATING-RULES-05",
     "file": "references/OPERATING-RULES.md",
     "heading": "Checkpoints, inventory, execution limits",
-    "start": 40,
-    "end": 46,
+    "start": 41,
+    "end": 47,
     "sha256": "efb7663d2138a9428a93484aed5540f2f75f085477e2999b065b47e1b5177879"
   },
   {
     "id": "CONTROL-OPERATING-RULES-06",
     "file": "references/OPERATING-RULES.md",
     "heading": "Canonical gates (single authoritative contract)",
-    "start": 47,
-    "end": 53,
+    "start": 48,
+    "end": 54,
     "sha256": "bb5555ba75dfb90a7753e76e35ba3cddde54000c928f9d59f38453316374d8a7"
   },
   {
     "id": "CONTROL-OPERATING-RULES-07",
     "file": "references/OPERATING-RULES.md",
     "heading": "Report and approval",
-    "start": 54,
-    "end": 56,
+    "start": 55,
+    "end": 57,
     "sha256": "2b51b1b4d31064108feaa5dbd08dbf46b9f928e79c5d6370c0bf0fd98740152d"
   },
   {
     "id": "CONTROL-OPERATING-RULES-08",
     "file": "references/OPERATING-RULES.md",
     "heading": "Mandatory startup selection, optional portability and progress",
-    "start": 57,
-    "end": 64,
+    "start": 58,
+    "end": 65,
     "sha256": "ed74f155f32b3e14b577f4cd1331aa74e69d266206221bda47fd9278c7294233"
   },
   {
     "id": "CONTROL-OPERATING-RULES-09",
     "file": "references/OPERATING-RULES.md",
     "heading": "Enforced security boundaries (mandatory; no instructions-only substitute)",
-    "start": 65,
-    "end": 73,
+    "start": 66,
+    "end": 74,
     "sha256": "6bdc438454dd6f56a693a88b19ef1f06e75df661dcce9190491e53b610bb809e"
   },
   {
@@ -77,7 +77,7 @@
     "heading": "Markdown report contract",
     "start": 1,
     "end": 6,
-    "sha256": "93f7570d256daf017efe65c357b9f769990b12cba55ad88fe59b0055f08c1756"
+    "sha256": "750db12212aa3894924f67a1b38bf9dfc56fa190bf694909c7404f1ea01d615a"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-02",
@@ -292,39 +292,39 @@
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Execution — Mandatory evidence-backed progress",
     "start": 152,
-    "end": 182,
-    "sha256": "95eb2c27856a4b64e69725b2e0e72a7bac76a89251fede041f21e3ab2b222eda"
+    "end": 186,
+    "sha256": "f8576de19eda7f86f8c62bd477f0a22f3949a5bdc90f6c64e3fc0477c5dae2c1"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-16",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Verified security preflight and scoped execution",
-    "start": 183,
-    "end": 205,
+    "start": 187,
+    "end": 209,
     "sha256": "6d5918746702e59e6aeb33ee42fcf539efa9155fe6da2f7ce113167fadf55f0a"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-17",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Executable local static preparation route",
-    "start": 206,
-    "end": 209,
+    "start": 210,
+    "end": 213,
     "sha256": "ab1676796deacf2abcc09885557f960f0c1d64fb2a6d1b810b7a5f9abd9e5fe6"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-18",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Authoritative source-selection gate (mandatory before source setup or method selection)",
-    "start": 210,
-    "end": 219,
+    "start": 214,
+    "end": 223,
     "sha256": "25d64e6b8d761e00b8faa9b078834c58ce6341b12aa9a2028aa6afff9bd600eb"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-19",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Project-associated remote environment and runtime recovery gate (remote only on explicit infrastructure opt-in)",
-    "start": 220,
-    "end": 232,
+    "start": 224,
+    "end": 236,
     "sha256": "cefcd9deda3ebea601d9bfb3d15c017407f98556ae7c096b09172b64cf2db984"
   },
   {

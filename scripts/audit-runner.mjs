@@ -89,7 +89,7 @@ export async function runAudit({plan,receipts=[],adapter,batchSize=1}) {
   for (const receipt of s.rows) {
     if (await adapter.verifyReceipt(s.plan.items.find(x=>x.id===receipt.id),receipt)!==true) fail();
   }
-  let verified=null, progressUnavailable=false;
+  let verified=null, progressUnavailable=false, stage='INITIAL_CHECKPOINT';
   async function persist(candidate) {
     await adapter.saveCheckpoint(candidate.checkpoint);
     const readback=await adapter.loadCheckpoint();
@@ -101,10 +101,13 @@ export async function runAudit({plan,receipts=[],adapter,batchSize=1}) {
   try {
     await persist(s);
     while (s.pending.length) {
-      const batch=s.pending.slice(0,batchSize);
+      stage='AUTHORITY_REVALIDATION';
+      const first=s.pending[0];
+      const batch=s.pending.slice(0,batchSize).filter((x,i,a)=>a.slice(0,i+1).every(y=>(y.kind==='TEST')===(first.kind==='TEST')));
       if (await adapter.verifyPlan(s.plan)!==true) fail();
       const matches=results=>Array.isArray(results)&&results.length===batch.length&&
         results.every((r,i)=>r?.id===batch[i].id);
+      stage='BATCH_DISPATCH';
       let results=await adapter.dispatch(batch);
       // A premature narrative reply is not a batch result. Retry once only
       // when the trusted adapter confirms the selected batch is replay-safe
@@ -115,10 +118,12 @@ export async function runAudit({plan,receipts=[],adapter,batchSize=1}) {
         results=await adapter.dispatch(batch);
       }
       if (!matches(results)) fail();
+      stage='RECEIPT_VERIFICATION';
       const candidate=state(s.plan,[...s.rows,...results]);
       for (let i=0;i<results.length;i++) {
         if (await adapter.verifyReceipt(batch[i],candidate.rows[s.rows.length+i])!==true) fail();
       }
+      stage='CHECKPOINT_WRITE_OR_READBACK';
       await persist(candidate);
       s=candidate;
       if (typeof adapter.progress==='function') {
@@ -127,12 +132,13 @@ export async function runAudit({plan,receipts=[],adapter,batchSize=1}) {
       }
       // A progress event or agent final text never breaks the work loop.
     }
+    stage='COVERAGE_RECONCILIATION';
     const coverage=await adapter.verifyCoverage(s.plan,s.checkpoint);
     return {...continuationDecision(s.plan,s.rows,{verifiedCheckpointDigest:verified,coverage}),receipts:s.rows,progressUnavailable};
   } catch {
     return {action:'INTERRUPTED',completed:s.rows.length,total:s.plan.items.length,
       nextId:s.pending[0]?.id??null,verifiedCheckpointDigest:verified,
-      reasonCode:'ADAPTER_OR_CHECKPOINT_FAILURE',receipts:s.rows,progressUnavailable};
+      reasonCode:stage,receipts:s.rows,progressUnavailable};
   }
 }
 

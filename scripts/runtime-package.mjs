@@ -12,7 +12,7 @@ const inside=(parent,child)=>{
 };
 const allowedTop=new Set(['SKILL.md','skill.yaml','LICENSE','NOTICE.md','runtime-package.json','package-lock.json','docs/RUNTIME-INSTALL.md','docs/STATIC-SETUP.md']);
 const allowedHelpers=new Set(['scripts/redact.mjs','scripts/records.mjs','scripts/ledger-schema.mjs',
-  'scripts/report-skeleton.mjs','scripts/report-contract.mjs','scripts/session-protocol.mjs','scripts/audit-runner.mjs',
+  'scripts/report-skeleton.mjs','scripts/report-contract.mjs','scripts/session-protocol.mjs','scripts/audit-runner.mjs','scripts/work-queue.mjs','scripts/private-checkpoint.mjs','scripts/audit-host.mjs',
   'scripts/scoped-evidence.mjs','scripts/onboarding.mjs','scripts/prepare-static.mjs','scripts/source-selection.mjs','scripts/remote-selection.mjs','scripts/discover-remote.mjs','scripts/inventory-reconcile.mjs']);
 const safePath=p=>typeof p==='string'&&/^[A-Za-z0-9_.-]+(?:\/[A-Za-z0-9_.-]+)*$/.test(p)&&!p.split('/').some(x=>x==='.'||x==='..');
 const allowed=p=>safePath(p)&&(allowedTop.has(p)||allowedHelpers.has(p)||

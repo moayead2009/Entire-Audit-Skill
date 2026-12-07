@@ -51,6 +51,8 @@ Entire Audit is built to prevent that:
 
 ## Start with just a link
 
+**Persistent execution (v2):** The [work queue](scripts/work-queue.mjs) automatically enumerates all indexed sections and governing controls, exact file ranges and mapped atomic tests. The [host runner](scripts/audit-host.mjs) provides actual external batch dispatch, private on-disk checkpoints, resume and canonical ledger validation when connected to a reviewed trusted adapter. A separate optional [worker integration](integrations/README.md) supports fresh external worker processes. A bare link still works in instruction-only chat mode, but cannot make a chat platform start another turn. Native provider-specific integrations remain unverified.
+
 **Continuation reliability:** The skill now defines a pre-terminal work gate and includes a dependency-free [execution controller](scripts/audit-runner.mjs) for hosts with a trusted adapter. It rejects premature completion, checkpoints each batch and dispatches pending work. Ordinary chat uses the same instruction-level fallback; pasting a link alone cannot force a chat platform to continue or create a background process. Native end-to-end agent enforcement is not claimed without integration testing.
 
 1. Paste the skill link. Select an actually discoverable project (or provide an exact project locator). Optional history search is off until requested.
