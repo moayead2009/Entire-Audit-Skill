@@ -1,0 +1,3 @@
+# Reviewed false positives: exact historical synthetic test literals only.
+30af422b5836cecc49a7fe8aab5ec91d16eff5af:tests/structural-projection.test.mjs:generic-api-key:5
+30af422b5836cecc49a7fe8aab5ec91d16eff5af:tests/native-adapter.test.mjs:generic-api-key:106
