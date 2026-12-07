@@ -170,6 +170,10 @@ function validateContracts(version) {
   for(const phrase of ['Recovery alternatives and completion gate (mandatory)','no feasible unoffered corrective plan','Repeating connectivity/status checks','continuing unaffected approved actions']) assert(protocol.includes(phrase),'missing recovery completion gate');
   for(const phrase of ['Optional access recovery inside Question 2','Approve this exact access setup plan','Continue with existing verified access','independently trusted source','No stale menu selection']) assert(protocol.includes(phrase),'missing access recovery approval rule');
   for(const phrase of ['Mandatory automatic capability-verification gate','Every component of a combined route must pass independently','nonselectable unavailable/blocked/unverified/approval-dependent paths','no verified route exists']) assert(protocol.includes(phrase),'missing automatic method verification gate');
+  assert(rules.includes('Routine audit preparation — already authorized by project selection'));
+  assert(skill.includes('without a second conversational approval'));
+  assert(protocol.includes('Perform eligible routine source acquisition/setup'));
+  assert(!read('docs/STATIC-SETUP.md').includes('The user must still select the verified execution method'));
   const design=read('references/DESIGN-AND-PRODUCT.md'),domain=read('references/sections-01-42.md');
   for(const phrase of ['every button, link, menu, input','required indicators','sensible defaults','unnecessary, duplicate, redundant, misplaced','actual stated purpose','Static review']) assert((design+'\n'+domain).toLowerCase().includes(phrase.toLowerCase()),'missing project check '+phrase);
   for(const phrase of ['TODO/FIXME/HACK/XXX','license compatibility','migration reversibility','locale/language switcher','developer setup reproducibility','strategic purpose alignment']) assert(domain.toLowerCase().includes(phrase.toLowerCase()),'missing engineering check '+phrase);

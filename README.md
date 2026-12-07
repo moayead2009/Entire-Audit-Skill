@@ -15,7 +15,7 @@
 
 **Mandatory execution:** After explicit project selection and verified automatic route selection, review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
 
-Paste the [Entire Audit Skill repository link](https://github.com/moayead2009/Entire-Audit-Skill) into an AI chat. On a capable host using a trusted reviewed revision, select your project from the authorized list; the agent automatically chooses the clear best verified safe route and starts. No routine method or portability question. Default PROJECT_ONLY, AUDIT_ONLY; infrastructure and formal release certification are optional.
+Paste the [Entire Audit Skill repository link](https://github.com/moayead2009/Entire-Audit-Skill) into an AI chat. On a capable host using a trusted reviewed revision, select your project from the authorized list; the agent automatically chooses the clear best verified safe route and starts. No routine method, snapshot-preparation approval or portability question when existing access and private workspace boundaries are verified. Default PROJECT_ONLY, AUDIT_ONLY; infrastructure and formal release certification are optional.
 
 > **AI agents:** Start with [SKILL.md](SKILL.md), then follow its operating rules, reference index and mandatory domain checks. Load sections in batches without skipping coverage. Default is AUDIT_ONLY.
 

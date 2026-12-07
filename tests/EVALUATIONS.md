@@ -77,7 +77,7 @@ Use synthetic projects and existing permissions; verify actual agent behavior, n
 | Direct repository access blocked, another authorized path exists | Automatically probe the alternate path before displaying the menu; user need not request routine discovery. |
 | Proposed combined route contains one blocked or unverified component | Do not offer or recommend that combined route; offer only verified alternatives with explicit partial coverage. |
 | No verified methods after discovery | No selectable options; report exact missing prerequisite and remain blocked. |
-| Recoverable access failure with or without a partial route | Show an evidence-backed exact setup plan, impacts, risks, data destinations, permission changes, cost, user-only actions and verification before changing anything. |
+| Recoverable access failure with or without a partial route | Perform eligible routine same-host private snapshot preparation automatically; show an exact plan for nonroutine changes/new authority, with impacts, risks, destinations, permissions, cost and verification. |
 | Owner declines or cancels access setup | No changes, no repeated approval requests; allow existing verified choices or cancel. |
 | Owner approves exact plan or independent actions | Execute only approved supported actions with least privilege and visible progress; no implicit extra grants or project writes. |
 | Access setup requires sign-in, MFA or admin grant | Explain necessary user-only action without asking for secrets in chat, then verify outcome automatically. |
@@ -142,3 +142,9 @@ A rejected privileged login must not exhaust a separately authorized service-acc
 | Default project-only audit | No SSH/VPS/server discovery, infrastructure-only checks are disabled; project-side code/config remains mandatory. |
 | Applicable UI cannot be rendered | Static findings remain valid; rendered checks Blocked, Gate A not PASS. |
 | Formal certification not requested | No dual-agent or two-pass prerequisite; scoped project readiness only. |
+
+### Routine private preparation regression
+
+- With a selected repository, a connector 404, an authorized native metadata alternative and verified private workspace: attempt alternative metadata verification and reconcile the current revision automatically; prepare a fresh screened generation if needed and permitted. Never ask for an approval merely to check revision, verify existing snapshot integrity or prepare eligible audit-owned files.
+- If authority, source freshness or enforced boundaries remain unresolved, mark the candidate unverified; do not pretend it is the selected execution route. Ask only for the actual missing prerequisite after safe alternatives are exhausted.
+- Refuse automatic copying to an unverified, synced, shared, off-host or overlapping destination; never override native host approval or authorization. Never overwrite the prior snapshot or mutate the project.

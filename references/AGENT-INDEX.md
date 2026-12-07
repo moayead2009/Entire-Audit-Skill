@@ -94,14 +94,14 @@ Track the following source blocks independently. Only explicitly elective portio
 | ID | Source | Lines |
 |---|---|---|
 | CONTROL-OPERATING-RULES-01 | [Operating rules: authority, execution and readiness](OPERATING-RULES.md) | 1–4 |
-| CONTROL-OPERATING-RULES-02 | [Authority and safe audit execution](OPERATING-RULES.md) | 5–13 |
-| CONTROL-OPERATING-RULES-03 | [Configuration (defaults)](OPERATING-RULES.md) | 14–32 |
-| CONTROL-OPERATING-RULES-04 | [Continuous full-file audit](OPERATING-RULES.md) | 33–36 |
-| CONTROL-OPERATING-RULES-05 | [Checkpoints, inventory, execution limits](OPERATING-RULES.md) | 37–43 |
-| CONTROL-OPERATING-RULES-06 | [Canonical gates (single authoritative contract)](OPERATING-RULES.md) | 44–50 |
-| CONTROL-OPERATING-RULES-07 | [Report and approval](OPERATING-RULES.md) | 51–53 |
-| CONTROL-OPERATING-RULES-08 | [Mandatory startup selection, optional portability and progress](OPERATING-RULES.md) | 54–61 |
-| CONTROL-OPERATING-RULES-09 | [Enforced security boundaries (mandatory; no instructions-only substitute)](OPERATING-RULES.md) | 62–70 |
+| CONTROL-OPERATING-RULES-02 | [Authority and safe audit execution](OPERATING-RULES.md) | 5–15 |
+| CONTROL-OPERATING-RULES-03 | [Configuration (defaults)](OPERATING-RULES.md) | 16–34 |
+| CONTROL-OPERATING-RULES-04 | [Continuous full-file audit](OPERATING-RULES.md) | 35–38 |
+| CONTROL-OPERATING-RULES-05 | [Checkpoints, inventory, execution limits](OPERATING-RULES.md) | 39–45 |
+| CONTROL-OPERATING-RULES-06 | [Canonical gates (single authoritative contract)](OPERATING-RULES.md) | 46–52 |
+| CONTROL-OPERATING-RULES-07 | [Report and approval](OPERATING-RULES.md) | 53–55 |
+| CONTROL-OPERATING-RULES-08 | [Mandatory startup selection, optional portability and progress](OPERATING-RULES.md) | 56–63 |
+| CONTROL-OPERATING-RULES-09 | [Enforced security boundaries (mandatory; no instructions-only substitute)](OPERATING-RULES.md) | 64–72 |
 | CONTROL-REPORT-FORMAT-01 | [Markdown report contract](REPORT-FORMAT.md) | 1–4 |
 | CONTROL-REPORT-FORMAT-02 | [1. Executive summary](REPORT-FORMAT.md) | 5–13 |
 | CONTROL-REPORT-FORMAT-03 | [2. Audit statistics](REPORT-FORMAT.md) | 14–17 |
