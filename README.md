@@ -11,7 +11,7 @@
 
 **An exhaustive, evidence-based audit skill for AI coding agents.**
 
-> **Security status: release candidate, not independently certified.** AUDIT_ONLY is a behavioral instruction, not a technical sandbox. Do not give an unrestricted AI access to private projects, production credentials or writable live services. Use verified project-scoped read-only access or an isolated sanitized copy; execute tests only in a confined synthetic runtime. The instructions require the agent to block operations when enforceable protections are unavailable; host-level enforcement must still be established. Link-only use starts onboarding, not installation or permission expansion. Review and pin the complete immutable skill revision first. Native installations should use the [runtime-only package](docs/RUNTIME-INSTALL.md), not the developer checkout. External Snyk HIGH reassessment and native enforcement tests remain pending; see [security assessment](docs/SKILL-SECURITY.md) and [compatibility matrix](docs/COMPATIBILITY.md).
+> **Security status: release candidate, not independently certified.** AUDIT_ONLY is a behavioral instruction, not a technical sandbox. Start ordinary authorized project source inspection using exact read-only operations through existing tools. Prefer restricted read-only access when available; a snapshot is optional. Live private/production data and executable tests require stronger enforced safety controls. Never bypass host permissions or expose sensitive material. Review and pin the invoked skill revision. External security reassessment and full native-agent testing remain pending.
 
 **Mandatory execution:** After explicit project selection and verified automatic route selection, review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
 
@@ -103,7 +103,7 @@ No audit promises zero defects. The report states residual uncertainty, evidence
 
 ## Safety and privacy
 
-Use only existing authorized, technically scoped tools and safe pre-ingestion output boundaries. If these cannot be verified, block the affected work and report the gap. No additional connectors, permission grants or external evidence transfer without explicit approval. Production writes require narrowly explicit test permission; safe isolated synthetic tests do not require repeated approval. No real customer contact or live charges. See [privacy](docs/PRIVACY.md) and [operating rules](references/OPERATING-RULES.md).
+Use existing authorized tools for exact project source reads; prefer enforced read-only access, disclose its absence, and never mutate the project. Separate static inspection from isolated runtime tests and live private data. No new permissions, connector installation or external evidence transfer without explicit approval. Keep sensitive material out of model output; block affected unsafe operations only. See [privacy](docs/PRIVACY.md) and [operating rules](references/OPERATING-RULES.md).
 
 ## Repository structure
 

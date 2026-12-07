@@ -1,6 +1,6 @@
 # Executable local static access recovery
 
-This optional implementation solves one concrete onboarding blocker: an accessible local project whose full application runtime, container platform or database isolation is not ready. Do not make any particular OS, tool, connector or programming language mandatory. Equivalent verified native capabilities are acceptable. Node.js 24 is the tested implementation for this helper; no npm dependencies or project scripts are needed.
+First try ordinary authorized native file or pinned repository reads. Do not require this helper, a copy or global directory restrictions when direct source inspection is available. This optional implementation solves one concrete onboarding blocker: an accessible local project whose full application runtime, container platform or database isolation is not ready. Do not make any particular OS, tool, connector or programming language mandatory. Equivalent verified native capabilities are acceptable. Node.js 24 is the tested implementation for this helper; no npm dependencies or project scripts are needed.
 
 ## When to use
 

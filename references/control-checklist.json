@@ -5,7 +5,7 @@
     "heading": "Operating rules: authority, execution and readiness",
     "start": 1,
     "end": 4,
-    "sha256": "5c757b8ef61ff33217c16c2563b8c2459fdbe2171f3c22efd2c644372c7866dc"
+    "sha256": "2b7b97ad903125269cbf73cec95d9f62fb4d8c8455a291cfb1783d3bfa980b2a"
   },
   {
     "id": "CONTROL-OPERATING-RULES-02",
@@ -13,7 +13,7 @@
     "heading": "Authority and safe audit execution",
     "start": 5,
     "end": 15,
-    "sha256": "ebc644ffe24d7aa78d43beab2b4629d60bbf5b0e7f678465e2a673c4a4f956e8"
+    "sha256": "5527acc6238788fbf7c76b316fb23464550466e5e948ad59c7874c9113ba7992"
   },
   {
     "id": "CONTROL-OPERATING-RULES-03",
@@ -61,7 +61,7 @@
     "heading": "Mandatory startup selection, optional portability and progress",
     "start": 56,
     "end": 63,
-    "sha256": "01be2cd217e563bf8cd5c4d20bd8ad35aabde4c358a25ab62ed568c06a11e016"
+    "sha256": "ed74f155f32b3e14b577f4cd1331aa74e69d266206221bda47fd9278c7294233"
   },
   {
     "id": "CONTROL-OPERATING-RULES-09",
@@ -69,7 +69,7 @@
     "heading": "Enforced security boundaries (mandatory; no instructions-only substitute)",
     "start": 64,
     "end": 72,
-    "sha256": "9c98b297223ff6453f536430ab8c054b61adcbd7e9e97263f244e7ce2df4fbce"
+    "sha256": "6bdc438454dd6f56a693a88b19ef1f06e75df661dcce9190491e53b610bb809e"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-01",
@@ -181,7 +181,7 @@
     "heading": "Execution protocol — mandatory operational controls",
     "start": 1,
     "end": 5,
-    "sha256": "56578fe5f6ebc5374fa301feb193160ebe7ee1ba73154315e36d99abb906674f"
+    "sha256": "c707ec18bb9600cdd63a88a43167256431c63ee6d14a6c0962cfc7001888dd91"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-02",
@@ -189,7 +189,7 @@
     "heading": "Pre-execution gate",
     "start": 6,
     "end": 18,
-    "sha256": "8b87ed4526b29b5c9a7a7c2e7048f6d818f8336755dca2816de037f71f274ce3"
+    "sha256": "8f29a31dbd9c7961d6b73eeacc7599abeb24332e081047581c57eaafdce3f5a2"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-03",
@@ -277,7 +277,7 @@
     "heading": "Question 2 — Conditional execution-method decision (automatic by default)",
     "start": 84,
     "end": 143,
-    "sha256": "e2dbea56d327523501bcc203761a1839cf59c466710478b11b215fc232c9d07d"
+    "sha256": "440ef54101e93b5f4f91aa19efb9d54f1cdbc85ed007a03f40cce5b640676714"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-14",
@@ -301,7 +301,7 @@
     "heading": "Verified security preflight and scoped execution",
     "start": 175,
     "end": 197,
-    "sha256": "a30b83cf5efcb90c9b586931049a5a43f35389dd037a64990fe339886bc190ef"
+    "sha256": "6d5918746702e59e6aeb33ee42fcf539efa9155fe6da2f7ce113167fadf55f0a"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-17",
@@ -309,7 +309,7 @@
     "heading": "Executable local static preparation route",
     "start": 198,
     "end": 201,
-    "sha256": "c641fa05bde7b6a40fe8fa9593114fe2df2fb993b98319816096e31074b08ec3"
+    "sha256": "ab1676796deacf2abcc09885557f960f0c1d64fb2a6d1b810b7a5f9abd9e5fe6"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-18",
@@ -317,7 +317,7 @@
     "heading": "Authoritative source-selection gate (mandatory before source setup or method selection)",
     "start": 202,
     "end": 211,
-    "sha256": "29d8c909abeba971339d0eb24870d69e38453e84f8723f88c2ab7ffc8365f77b"
+    "sha256": "11e66cf007722ea14fc91730a097009e2f77d6bbe5647e7268dadd7de8ed388b"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-19",

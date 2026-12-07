@@ -147,7 +147,7 @@ function validateContracts(version) {
   for (const phrase of ['Question 1 — Mandatory project selection for a bare skill link', 'Question 2 — Conditional execution-method decision (automatic by default)', 'Optional cross-system recovery (default OFF)', 'Mandatory evidence-backed progress', 'Do not ask a portability question at startup', 'hashes alone are not authentication']) assert(protocol.includes(phrase), 'missing session protocol requirement');
   assert(!skill.includes('Start immediately when the user asks for an entire audit'));
   assert(rules.includes('Mandatory startup selection, optional portability and progress'));
-  for (const phrase of ['Security boundary — fail closed before project access','not a security sandbox','full immutable Git commit','Before Question 1','never use a general-purpose privileged shell']) assert(skill.toLowerCase().includes(phrase.toLowerCase()), 'missing security boundary requirement');
+  for (const phrase of ['Security boundary — fail closed before project access','not a security sandbox','current immutable commit','Before Question 1','Never disable host protections']) assert(skill.toLowerCase().includes(phrase.toLowerCase()), 'missing security boundary requirement');
   for (const phrase of ['Verified security preflight and scoped execution','Target isolation','Read-only access','Pre-ingestion boundary','scoped-evidence.mjs']) assert(protocol.includes(phrase), 'missing enforced preflight requirement');
   assert(rules.includes('Enforced security boundaries'));
   for(const phrase of ['Do not consult conversation history or memory','Search my previous conversations and memory','Access not yet verified','remain at Question 1']) assert(skill.includes(phrase), 'missing history opt-in rule');
@@ -171,6 +171,11 @@ function validateContracts(version) {
   for(const phrase of ['Optional access recovery inside Question 2','Approve this exact access setup plan','Continue with existing verified access','independently trusted source','No stale menu selection']) assert(protocol.includes(phrase),'missing access recovery approval rule');
   for(const phrase of ['Mandatory automatic capability-verification gate','Every component of a combined route must pass independently','nonselectable unavailable/blocked/unverified/approval-dependent paths','no verified route exists']) assert(protocol.includes(phrase),'missing automatic method verification gate');
   assert(rules.includes('Routine audit preparation — already authorized by project selection'));
+  assert(rules.includes('A write-capable tool or globally unrestricted device is not by itself a blocker'));
+  assert(protocol.includes('Ordinary source reads through native file readers'));
+  assert(skill.includes('Do not require a separate sandbox, snapshot or global directory restriction'));
+  assert(protocol.includes('Local test isolation | Verified sandbox/test tenant'));
+  assert(rules.includes('Never use this rule to evade a host denial'));
   assert(skill.includes('without a second conversational approval'));
   assert(protocol.includes('Perform eligible routine source acquisition/setup'));
   assert(!read('docs/STATIC-SETUP.md').includes('The user must still select the verified execution method'));
