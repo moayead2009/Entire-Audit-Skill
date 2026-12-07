@@ -13,9 +13,9 @@
 
 > **Security status: release candidate, not independently certified.** AUDIT_ONLY is a behavioral instruction, not a technical sandbox. Do not give an unrestricted AI access to private projects, production credentials or writable live services. Use verified project-scoped read-only access or an isolated sanitized copy; execute tests only in a confined synthetic runtime. The instructions require the agent to block operations when enforceable protections are unavailable; host-level enforcement must still be established. Link-only use starts onboarding, not installation or permission expansion. Review and pin the complete immutable skill revision first. Native installations should use the [runtime-only package](docs/RUNTIME-INSTALL.md), not the developer checkout. External Snyk HIGH reassessment and native enforcement tests remain pending; see [security assessment](docs/SKILL-SECURITY.md) and [compatibility matrix](docs/COMPATIBILITY.md).
 
-**Mandatory execution:** After explicit project and execution-method selection, review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
+**Mandatory execution:** After explicit project selection and verified automatic route selection, review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
 
-Paste the [Entire Audit Skill repository link](https://github.com/moayead2009/Entire-Audit-Skill) into an AI chat. **No additional text is required to start onboarding on a capable host with a trusted reviewed revision.** The agent reads the skill, discovers and lists your accessible projects, waits for your project selection, then lists verified execution methods and waits for your method selection. It offers optional cross-system recovery before continuing with evidence-backed progress updates and returning typed findings, launch gates, and the fewest possible fix stages. It fixes nothing until you allow a task, a batch, or say "do all".
+Paste the [Entire Audit Skill repository link](https://github.com/moayead2009/Entire-Audit-Skill) into an AI chat. On a capable host using a trusted reviewed revision, select your project from the authorized list; the agent automatically chooses the clear best verified safe route and starts. No routine method or portability question. Default PROJECT_ONLY, AUDIT_ONLY; infrastructure and formal release certification are optional.
 
 > **AI agents:** Start with [SKILL.md](SKILL.md), then follow its operating rules, reference index and mandatory domain checks. Load sections in batches without skipping coverage. Default is AUDIT_ONLY.
 
@@ -45,23 +45,17 @@ Entire Audit is built to prevent that:
 - **Evidence bound to test type:** a file or line never proves a rendered page, a payment, an email, or a restore. Runtime claims need runtime evidence on the frozen baseline.
 - **Rendered checks:** desktop, mobile, small mobile, and zoom, including layout, overflow, labels, focus, contrast, counts, prices, and copy against code and data.
 - **Honest gates:** blocked, deferred, and owner-decision items are never counted as done.
-- **Fix, then re-audit from zero:** two consecutive full clean passes on the same baseline before anything is called done or launch-ready.
+- **Fix, then re-audit from zero:** complete project re-audit after authorized fixes; dual clean passes and blind independence only for optional formal release certification.
 
-## Start with just a link — three questions
+<a id="start-with-just-a-link--three-questions"></a>
 
-| Order | What the AI asks | Behavior |
-|---|---|---|
-| Question 1 — required | Which project would you like to audit? | List projects from authorized registries; offer Another project and a final optional "Search my previous conversations and memory" choice. History search is OFF until explicitly selected. Wait for project selection, even if only one exists. |
-| Question 2 — required | Which execution method should I use? | Automatically verify the authoritative source revision, compare local checkouts, probe actual project access and safe alternatives before displaying choices. List only verified usable routes, concrete tools, reachable scope, gaps and recommendation. Unavailable paths are nonselectable. For recoverable access gaps, show a specific optional setup plan (changes, permissions, risks, costs, and required user actions); perform only approved steps, show progress, and regenerate verified choices. Wait for your method selection even if only one route exists. |
-| Question 3 — optional | Do you plan to switch computers, operating systems or AI platforms? | Portable recovery is OFF by default. Approve the exact private destination/transfer method only if enabling it. Otherwise continue without a third required reply. |
+## Start with just a link
 
-**Then the full audit begins automatically.** Every applicable file, section and safe test is covered without routine continuation questions. See progress from the actual ledger: current file/lines, checks executed, remaining, blocked, findings, and last verified checkpoint. Use native live UI where supported, otherwise periodic Markdown/text updates.
+1. Paste the skill link. Select an actually discoverable project (or provide an exact project locator). Optional history search is off until requested.
+2. The AI verifies the authoritative source and safe existing access, automatically selects the clear highest-coverage route, and starts. Ask only for genuine ambiguity, no usable access, or separate required setup authorization. Do not probe servers, SSH or production by default.
+3. Review actual progress and the complete 18-section report. Local checkpoints are automatic where supported; portable export is opt-in only on request.
 
-![Illustrative startup flow showing link-only invocation, project selection, method selection and optional recovery](assets/startup-flow.svg)
-
-Example: paste the link alone; choose a numbered project from your own accessible list (the sample names in the image are fictional); choose one of the methods the agent actually verified; optionally enable portability. The project list is never guessed, and the agent does not audit all projects or the skill itself by default. **Can’t find your project?** Select the final optional history-search choice. Only then may the agent search available owner-authorized project history for names; it returns candidates labeled "Access not yet verified" and waits for your project selection again. Choosing a normal project does not trigger history search. Prior conversations never grant current project access. If history is unavailable, provide a project locator instead. An already explicitly named project does not need to be selected twice. No specific AI, connector or cloud service is required.
-
-**Access blocked?** The agent automatically diagnoses missing access and offers an optional setup plan within Question 2. It explains what will change before you approve anything, performs approved safe setup where supported, and verifies access again. A blocked route does not stop independent approved recovery work: the agent must investigate actual alternatives, offer concrete corrective plans, and identify any precise owner-only prerequisite instead of handing back a generic archive or connection request. You may decline and use existing verified routes (if any), or cancel. No silent software installation, sign-in, permissions change, credential exposure, trust bypass or production changes.
+The existing startup-flow graphic is historical and does not govern this simplified workflow. Infrastructure-only obligations are out of scope by default, but applicable unavailable project evidence remains Blocked.
 
 ## How it works
 
@@ -77,13 +71,16 @@ The GIF uses real local Chrome captures and HTTP fixture tests, plus an illustra
 
 ## Quick start
 
-For any capable agent, paste https://github.com/moayead2009/Entire-Audit-Skill alone and answer Questions 1 and 2. Question 3 is optional. Alternatively, include an explicit target: **Use the Entire Audit skill on this project, audit only.** The agent still waits for method selection. Native Agent Skills installation and Muse-specific instructions are in [installation guide](docs/INSTALL.md). Use a trusted pinned commit or release tag for repeatable installations. Native skill directory name is `entire-audit`; Muse uses `entire_audit` as its platform-specific registration name. Verify all references; never reconstruct from headings.
+Paste https://github.com/moayead2009/Entire-Audit-Skill and select your project. Alternatively name the project explicitly. The AI automatically selects the verified safe route when clear. The skill does not require a server, Docker or an executable adapter.
 
 ## Modes and optional settings
 
 | Mode / setting | Default | Behavior |
 |---|---|---|
-| AUDIT_ONLY | On | Read-only production observation; isolated safe tests; no remediation |
+| AUDIT_ONLY | On | Read-only project audit; safe isolated tests when available; no remediation |
+| PROJECT_ONLY | On | Full project artifact audit; no live infrastructure discovery |
+| include_infrastructure | Off | Explicitly requested live infrastructure only |
+| formal_release_certification | Off | Optional independent production-release certification |
 | AUDIT_FIX_REAUDIT | Off | Only current explicitly authorized remediation |
 | suggest_features | Off | Optional new feature suggestions separate from findings |
 | competitor_research | Off | Optional market research; required requirements and standards remain mandatory |
@@ -100,7 +97,7 @@ Readable Markdown tables in the chat: executive summary, coverage statistics, re
 
 - A: complete reconciled coverage and evidence; critical missing evidence prevents PASS.
 - B: verified remediation, or N/A (AUDIT_ONLY).
-- C: readiness based on applicable remediation condition, clean verification, independent evidence, no open launch blocker, no critical gap and all required operational controls. Read-only audit may qualify without unnecessary changes. See [operating rules](references/OPERATING-RULES.md).
+- C: scoped project readiness based on complete applicable evidence and no open launch blockers. Formal production certification additionally requires opted-in infrastructure, dual clean passes and independent evidence. See [operating rules](references/OPERATING-RULES.md).
 
 No audit promises zero defects. The report states residual uncertainty, evidence and independence limits.
 

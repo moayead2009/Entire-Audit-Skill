@@ -66,6 +66,18 @@
         },
         "report": {
           "const": "markdown"
+        },
+        "audit_scope": {
+          "enum": [
+            "PROJECT_ONLY",
+            "PROJECT_AND_INFRASTRUCTURE"
+          ]
+        },
+        "include_infrastructure": {
+          "type": "boolean"
+        },
+        "formal_release_certification": {
+          "type": "boolean"
         }
       },
       "required": [
@@ -76,7 +88,10 @@
         "max_tokens",
         "max_api_cost",
         "currency",
-        "report"
+        "report",
+        "audit_scope",
+        "include_infrastructure",
+        "formal_release_certification"
       ],
       "additionalProperties": false,
       "allOf": [
@@ -97,6 +112,41 @@
               }
             },
             "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "include_infrastructure": {
+                "const": false
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "audit_scope": {
+                "const": "PROJECT_ONLY"
+              },
+              "formal_release_certification": {
+                "const": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "include_infrastructure": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "audit_scope": {
+                "const": "PROJECT_AND_INFRASTRUCTURE"
+              }
+            }
           }
         }
       ]
@@ -238,7 +288,7 @@
       "uniqueItems": true
     },
     "schema_version": {
-      "const": 3
+      "const": 4
     },
     "section_records": {
       "type": "array",

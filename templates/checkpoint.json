@@ -11,7 +11,10 @@
     "max_api_cost": null,
     "production_write_tests": false,
     "currency": null,
-    "report": "markdown"
+    "report": "markdown",
+    "audit_scope": "PROJECT_ONLY",
+    "include_infrastructure": false,
+    "formal_release_certification": false
   },
   "completed_sections": [],
   "remaining_sections": [],
@@ -29,7 +32,7 @@
   "scope_fingerprint": "",
   "permission_fingerprint": "",
   "config_fingerprint": "",
-  "schema_version": 3,
+  "schema_version": 4,
   "section_records": [],
   "remaining_tests": [],
   "unchecked_obligations": [],

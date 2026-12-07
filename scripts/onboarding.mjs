@@ -3,7 +3,7 @@
 import {resolveSource,sourceBindingMatches,sourceSetupBindingMatches} from './source-selection.mjs';
 import {resolveRemoteEnvironment,remoteBindingMatches,reconcileAuthentication} from './remote-selection.mjs';
 const id = x => typeof x==='string' && /^[A-Za-z0-9][A-Za-z0-9_-]{0,99}$/.test(x);
-const initial = () => ({phase:'PROJECT',project:null,method:null,portable:false});
+const initial = (includeInfrastructure=false) => ({phase:'PROJECT',project:null,method:null,portable:false,includeInfrastructure});
 const fail=()=>{throw Error('Invalid onboarding transition');};
 const choices = rows => {
   if (!Array.isArray(rows) || rows.some(x=>!id(x?.id) || typeof x.verified!=='boolean')) fail();
@@ -11,18 +11,19 @@ const choices = rows => {
   if (new Set(verified.map(x=>x.id)).size!==verified.length) fail();
   return verified.map(x=>x.id);
 };
-export function startOnboarding({projects,explicitTarget=null}={}) {
+export function startOnboarding({projects,explicitTarget=null,includeInfrastructure=false}={}) {
+  if(typeof includeInfrastructure!=='boolean')fail();
   const available=choices(projects??[]);
   if (explicitTarget!==null) {
     if (!available.includes(explicitTarget)) fail();
-    return {...initial(),phase:'METHOD_DISCOVERY',project:explicitTarget};
+    return {...initial(includeInfrastructure),phase:'METHOD_DISCOVERY',project:explicitTarget};
   }
-  return {...initial(),projectChoices:available,rememberedChoices:[],historyOptIn:false};
+  return {...initial(includeInfrastructure),projectChoices:available,rememberedChoices:[],historyOptIn:false};
 }
 export function selectProject(state,selection) {
   if (state?.phase!=='PROJECT') fail();
-  if (state.projectChoices.includes(selection)) return {...initial(),phase:'METHOD_DISCOVERY',project:selection};
-  if (state.rememberedChoices?.includes(selection)) return {...initial(),phase:'VERIFY_PROJECT',project:selection};
+  if (state.projectChoices.includes(selection)) return {...initial(state.includeInfrastructure),phase:'METHOD_DISCOVERY',project:selection};
+  if (state.rememberedChoices?.includes(selection)) return {...initial(state.includeInfrastructure),phase:'VERIFY_PROJECT',project:selection};
   fail();
 }
 // Only a real owner reply can enter history discovery. Never call a retrieval
@@ -52,13 +53,15 @@ const listIds=(xs,nonempty=false)=>Array.isArray(xs)&&(!nonempty||xs.length>0)&&
 const statuses=new Set(['VERIFIED','BLOCKED','UNVERIFIED','NEEDS_APPROVAL']);
 const hasTime=x=>typeof x==='string'&&/^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:[.][0-9]{3})?Z$/.test(x)&&Number.isFinite(Date.parse(x));
 export function presentMethods(state,project,discovery) {
-  if(!['METHOD_DISCOVERY','METHOD','METHOD_BLOCKED'].includes(state?.phase)||state.project!==project||
+  if(!['METHOD_DISCOVERY','METHOD','METHOD_BLOCKED','EXECUTION'].includes(state?.phase)||state.project!==project||
      !discovery||discovery.complete!==true||!id(discovery.round)||
-     !listIds(discovery.candidateIds)||!Array.isArray(discovery.probes)||!Array.isArray(discovery.routes)) fail();
+     !listIds(discovery.candidateIds)||!Array.isArray(discovery.probes)||!Array.isArray(discovery.routes)||
+     (discovery.requiresOwnerDecision!==undefined&&typeof discovery.requiresOwnerDecision!=='boolean')) fail();
   if(discovery.sourceDiscovery?.project!==project||discovery.sourceDiscovery?.round!==discovery.round)fail();
   const sourceDecision=resolveSource(discovery.sourceDiscovery);
   const remoteDecisions={};
   if(discovery.remoteDiscoveries!==undefined&&!Array.isArray(discovery.remoteDiscoveries))fail();
+  if(!state.includeInfrastructure && discovery.remoteDiscoveries?.length)fail();
   for(const item of discovery.remoteDiscoveries??[]){
     if(item?.project!==project||item.round!==discovery.round||!id(item.environment)||Object.hasOwn(remoteDecisions,item.environment)||['__proto__','constructor','prototype'].includes(item.environment))fail();
     const auth=item.authentication;
@@ -78,6 +81,7 @@ export function presentMethods(state,project,discovery) {
     if(!row||!id(row.id)||probes.has(row.id)||!discovery.candidateIds.includes(row.id)||
        row.project!==project||row.round!==discovery.round||!statuses.has(row.outcome)||typeof row.sourceBound!=='boolean') fail();
     if(row.remoteBound!==undefined&&typeof row.remoteBound!=='boolean')fail();
+    if(!state.includeInfrastructure&&(row.remoteBound===true||row.coverage?.some?.(c=>remoteCoverage.has(c))))fail();
     if(row.runtimeBound!==undefined&&typeof row.runtimeBound!=='boolean')fail();
     if(row.outcome==='VERIFIED'&&row.sourceBound&&!sourceBindingMatches(sourceDecision,row.sourceBinding))fail();
     if(row.outcome==='VERIFIED'&&row.coverage?.some?.(c=>remoteCoverage.has(c))&&!row.remoteBound)fail();
@@ -108,15 +112,26 @@ export function presentMethods(state,project,discovery) {
   // All advertised verified components must be represented by at least one
   // selectable route; the model does not infer hypothetical combinations.
   for(const row of probes.values())if(row.outcome==='VERIFIED'&&!eligible.some(route=>route.components.includes(row.id)))fail();
-  return {...state,phase:eligible.length?'METHOD':'METHOD_BLOCKED',method:null,
+  const next={...state,phase:eligible.length?'METHOD':'METHOD_BLOCKED',method:null,portable:false,recoveryPending:false,requiresOwnerDecision:discovery.requiresOwnerDecision===true,
     methodRound:discovery.round,sourceDecision,remoteDecisions,methodChoices:eligible.map(route=>route.id),verifiedRoutes:eligible,
     recoveryReview:null,unavailableRoutes:unavailable,unavailableCapabilities:[...probes.values()].filter(row=>row.outcome!=='VERIFIED').map(row=>({id:row.id,outcome:row.outcome,sourceBound:row.sourceBound,remoteBound:row.remoteBound===true,remoteEnvironment:row.remoteEnvironment,runtimeBound:row.runtimeBound===true}))};
+  return autoSelect(next);
+}
+// Same-project verified candidates are not by themselves a reason to stop.
+// Host must explicitly identify genuine unresolved target/scope ambiguity;
+// no route grants authority. Prefer the verified union, then larger verified
+// coverage sets and fewer components, then stable discovery order.
+function autoSelect(state){
+  if(state.requiresOwnerDecision)return state;
+  const routes=[...(state.verifiedRoutes??[])].sort((a,b)=>b.coverage.length-a.coverage.length||a.components.length-b.components.length);
+  if(routes.length)return {...state,phase:'EXECUTION',method:routes[0].id};
+  return state;
 }
 // Pure consent state model. A trusted host must independently verify the
 // described exact actions, owner authority and security before executing them.
 // IDs represent pre-reviewed actions, not commands or credential handles.
 export function proposeAccessSetup(state,plan) {
-  if(!['METHOD','METHOD_BLOCKED'].includes(state?.phase)||!plan||!id(plan.id)||
+  if(!['METHOD','METHOD_BLOCKED','EXECUTION'].includes(state?.phase)||!plan||!id(plan.id)||
     plan.project!==state.project||plan.round!==state.methodRound||
     !Array.isArray(plan.actions)||!plan.actions.length) fail();
   const known=new Map(state.unavailableCapabilities.map(row=>[row.id,row]));
@@ -158,7 +173,8 @@ export function approveAccessSetup(state,planId,actionIds,explicitOwnerApproval=
 }
 export function declineAccessSetup(state,cancel=false) {
   if(state?.phase!=='ACCESS_APPROVAL'||typeof cancel!=='boolean') fail();
-  return {...state,phase:cancel?'CANCELLED':(state.methodChoices.length?'METHOD':'METHOD_BLOCKED'),accessPlan:null};
+  const next={...state,phase:cancel?'CANCELLED':(state.methodChoices.length?'METHOD':'METHOD_BLOCKED'),method:null,accessPlan:null};
+  return cancel?next:autoSelect(next);
 }
 export function nextAccessAction(state) {
   if(state?.phase!=='ACCESS_SETUP'||state.activeAccessAction!==null) fail();
@@ -210,12 +226,12 @@ export function mayReportTerminalBlocked(state) {
 export function selectMethod(state,selection,round) {
   if(state?.phase!=='METHOD'||round!==state.methodRound||!state.methodChoices.includes(selection)||
      !state.verifiedRoutes.some(route=>route.id===selection)) fail();
-  return {...state,phase:'OPTIONAL_RECOVERY',method:selection};
+  return {...state,phase:'EXECUTION',method:selection,portable:false,recoveryPending:false};
 }
-// The agent must present Question 3 but need not wait for a reply. An opt-in
-// is not storage authorization. While approval is unresolved, local work is safe.
+// Portability is requested only during execution, never a startup question.
+// An opt-in is not storage authorization.
 export function offerRecovery(state,explicitOptIn=false) {
-  if (state?.phase!=='OPTIONAL_RECOVERY' || typeof explicitOptIn!=='boolean') fail();
+  if (state?.phase!=='EXECUTION' || typeof explicitOptIn!=='boolean') fail();
   return {...state,phase:'EXECUTION',portable:false,recoveryPending:explicitOptIn};
 }
 export function approveRecovery(state,explicitDestinationApproval=false) {

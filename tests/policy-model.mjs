@@ -4,15 +4,23 @@ export function gates(x) {
  const items=x.launchItems??[];
  const open=items.some(i=>i.status!==CLOSED)||Boolean(x.openLaunchItems);
  const critical=Boolean(x.criticalMissing||x.criticalBlocked);
- const a=critical?'INSUFFICIENT EVIDENCE':
-  x.inventoryComplete&&x.required>0&&!x.notRun&&!x.unchecked&&!x.unacceptedBlocked&&!x.evidenceGap&&x.reasonedNA&&x.traceability&&x.combinationCoverage&&x.codeCoverage&&x.recordsComplete&&!x.unreadSections?'PASS':'INCOMPLETE';
+ const complete=x.inventoryComplete&&x.required>0&&!x.notRun&&!x.unchecked&&!x.evidenceGap&&x.reasonedNA&&x.traceability&&x.combinationCoverage&&x.codeCoverage&&x.recordsComplete&&!x.unreadSections;
+ const a=critical?'INSUFFICIENT EVIDENCE':complete&&!x.blocked&&!x.unacceptedBlocked?'PASS':'INCOMPLETE';
  const b=x.mode==='AUDIT_ONLY'?'N/A (AUDIT_ONLY)':
   x.remediationBlocked||items.some(i=>i.status==='Blocked')?'BLOCKED':
   x.remediationVerified&&x.regressionComplete&&x.regressionProtection&&!open&&!x.unverifiedRemediation?'PASS':'IN PROGRESS';
  if(critical)return {a,b,c:'INSUFFICIENT EVIDENCE'};
- const clean=a==='PASS'&&!x.fail&&!open&&!x.newUnresolvedFindings&&!x.unverifiedRemediation&&(x.cleanPasses>=2&&!x.blocked||x.acceptedRisk&&x.blocked>0&&x.residualPasses>=2)&&x.sameBaseline;
- const ready=clean&&(x.mode==='AUDIT_ONLY'||b==='PASS')&&!x.openBlocker&&!x.materialParityGap&&x.operationalControls;
- return {a,b,c:!ready?'NOT READY':!x.independent||x.acceptedRisk?'CONDITIONALLY READY':'READY'};
+ const clean=complete&&!x.fail&&!open&&!x.newUnresolvedFindings&&!x.unverifiedRemediation&&x.sameBaseline&&(x.mode==='AUDIT_ONLY'||b==='PASS')&&!x.openBlocker&&x.operationalControls;
+ const residual=clean&&x.acceptedRisk&&x.blocked>0&&!x.unacceptedBlocked&&(!x.includeInfrastructure||!x.materialParityGap);
+ const projectReady=clean&&a==='PASS'&&(!x.includeInfrastructure||!x.materialParityGap);
+ let c=projectReady?'READY':residual?'CONDITIONALLY READY':'NOT READY';
+ if(x.formalReleaseCertification===true){
+   if(!x.includeInfrastructure||x.materialParityGap||!x.independent||(!projectReady&&!residual))c='NOT READY';
+   else if(projectReady&&x.cleanPasses>=2)c='READY';
+   else if(residual&&x.residualPasses>=2)c='CONDITIONALLY READY';
+   else c='NOT READY';
+ }
+ return {a,b,c};
 }
 export function toolRoute(host,tools) {
  return host==='Muse'&&tools.includes('muse.connector_search')&&tools.includes('muse.skill_search')?'muse':'native';
@@ -33,7 +41,7 @@ export function checkpointCompatible(x,y) {
  return ['skill_revision','project_baseline','mode','scope_fingerprint','permission_fingerprint','config_fingerprint'].every(k=>x[k]&&x[k]===y[k]);
 }
 export function enabledModules(config={}) {
- return {mandatory:true,productCompleteness:true,style:true,compliance:true,suggestions:config.suggest_features===true,competitorResearch:config.competitor_research===true};
+ return {mandatory:true,productCompleteness:true,style:true,compliance:true,infrastructure:config.include_infrastructure===true,certification:config.formal_release_certification===true&&config.include_infrastructure===true,suggestions:config.suggest_features===true,competitorResearch:config.competitor_research===true};
 }
 export function reportCounts(counts,findings,suggestions=[],stages=[]) {
  const required=counts.pass+counts.fail+counts.blocked+counts.not_run;

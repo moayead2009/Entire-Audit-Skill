@@ -6,11 +6,13 @@
 
 ## Canonical rules for every section
 
+**Scope:** Apply the canonical PROJECT_ONLY rules in OPERATING-RULES.md to every base and Expansion section below. Live infrastructure and formal certification are explicitly opt-in; project-side implementation, config, schema, UX, security and tests remain mandatory. Do not treat absent evidence for an applicable project check as N/A. Optional live checks are Out of Scope, not failed project checks. Independence/two-pass requirements apply to formal certification only; ordinary authorized fixes require complete project re-audit. Audit CI/test gaps without changing project files in AUDIT_ONLY.
+
 - Start without asking the owner to fill in project details. Discover the project, URLs, repository, branches, live build, server, database, roles, plans, prices, limits, supported surfaces, business rules, owner decisions, and do-not-touch limits from the chat, code, configuration names, live site, database, DNS, server, and records already accessible. Treat conflicts as findings or owner-decision items. Do not invent ground truth.
 - Default mode is AUDIT_ONLY. Use AUDIT_FIX_REAUDIT only when the owner explicitly says fix, implement, repair, finish stages, gives a batch size, or says "do all". Even in AUDIT_FIX_REAUDIT, complete the full Pass 1 audit first, then stop at Stage 1 Task 1 for per-task allowance unless the owner explicitly authorized a batch or "do all".
 - Canonical severity: P0, P1, P2, P3 for launch-scope items; P4 for post-launch optional items. Launch Blocker is exactly Yes, Conditional, or No. Atomic test status is exactly Pass, Fail, Blocked, Not Run, or N/A. There is no partially verified status.
 - Item types stay distinct by canonical ID and tag: ISSUE-* for defects and vulnerabilities, FEATURE-* for missing features, IMP-* for improvements, CLEANUP-* for cleanup. Report severities separately as P0, P1, P2 and P3. P4 belongs only in POST-LAUNCH BACKLOG, not in launch stages.
-- Gate A Audit Coverage Completion is exactly PASS, INCOMPLETE, or INSUFFICIENT EVIDENCE. Gate B Remediation Completion is exactly PASS, IN PROGRESS, BLOCKED, or N/A (AUDIT_ONLY). Gate C Production Readiness is exactly READY, CONDITIONALLY READY, NOT READY, or INSUFFICIENT EVIDENCE. Unvalidated readiness scores never replace or soften these gates; factual coverage ratios and separately labeled optional suggestions may appear in the structured report.
+- Gate A Audit Coverage Completion is exactly PASS, INCOMPLETE, or INSUFFICIENT EVIDENCE. Gate B Remediation Completion is exactly PASS, IN PROGRESS, BLOCKED, or N/A (AUDIT_ONLY). Gate C Scoped Readiness is exactly READY, CONDITIONALLY READY, NOT READY, or INSUFFICIENT EVIDENCE. Unvalidated readiness scores never replace or soften these gates; factual coverage ratios and separately labeled optional suggestions may appear in the structured report.
 - Persistent audit records go by default to an isolated local audit workspace outside the project repository and outside every webroot, in both modes. Never commit, deploy, publish, or make records publicly accessible unless the owner explicitly authorizes that exact action. Records must not contain secret values, production data, or private customer data. Reference secret names and locations only; use synthetic or sanitized evidence.
 - Final chat follows the 18-section REPORT-FORMAT.md, including baseline/mode, gates, blocked/unchecked/owner decisions with IDs/counts/owners, residual uncertainty/independence, private records location/IDs, canonical findings, backlog, roadmap and next task. Never invent a task.
 - After Stage 1 Task 1, stop and wait for allowance. When the owner allows one task, do only that task, verify it, report briefly, show the next task using REPORT-FORMAT.md, and wait again. The same rule applies between stages. A stated batch size or "do all" authorizes only listed in-scope remediation; deployment, restart, service/system changes, production writes and other high-impact actions require separate exact current approval and safeguards. Silence is not allowance.
@@ -83,7 +85,7 @@ Mandatory checks:
 
 Evidence: persistent ledger and atomic test records with baseline-bound evidence IDs. A broad category marked Pass without atomic cases is unchecked, not Pass.
 
-Failure or blocked handling: Not Run, unchecked, inadequately designed, or unaccepted Blocked required tests prevent Gate A PASS. Weak N/A reasons are findings or Blocked items, not silent exclusions.
+Failure or blocked handling: Not Run, unchecked, inadequately designed, or any Blocked required tests prevent Gate A PASS. Weak N/A reasons are findings or Blocked items, not silent exclusions.
 
 ## Part 1 Section 4 - Detailed checks
 
@@ -104,7 +106,7 @@ Mandatory checks:
 - Assign canonical ID and type, severity P0-P4, Launch Blocker Yes, Conditional, or No, unit IDs, location, role, state, device, browser, Problem, Risk, Fix, Evidence, and retest method.
 - Keep ISSUE, FEATURE, IMP, and CLEANUP distinct in records and chat tags.
 - Separate confirmed broken, confirmed correct, Blocked or unverified, owner decision needed, and explicitly accepted risk. Never mix Blocked or unverified into correct.
-- Deferred, waiting on another person, and later-stage items are not fixed. Tag Blocked and owner-decision items in the applicable severity tables and count them in the Markdown summary with five information groups.
+- Deferred, waiting on another person, and later-stage items are not fixed. Tag Blocked and owner-decision items in the applicable severity tables and count them in the canonical 18-section Markdown report.
 - Treat a bug created by a fix as a new linked item. The original item closes only after retest passes.
 - Place every P4 item exactly once in POST-LAUNCH BACKLOG and every P0-P3 item exactly once in a stage task.
 
@@ -145,6 +147,8 @@ Failure or blocked handling: failed retest keeps the item open and creates or li
 
 ## Part 1 Section 8 - Independent re-audit loop
 
+Ordinary project remediation requires a complete project re-audit on the new baseline. The blind independent Pass 2, two consecutive clean passes and associated formal certification restrictions below apply only when formal_release_certification=true.
+
 Mandatory checks:
 - After fixes, repeat full inventory discovery independently from sources. Do not re-audit only changed files.
 - Use independent exploratory and adversarial testing. Mechanically replaying Pass 1 identical scripts does not count as an independent clean pass.
@@ -166,8 +170,8 @@ Mandatory checks:
 - Report only Gate A PASS, INCOMPLETE, or INSUFFICIENT EVIDENCE; Gate B PASS, IN PROGRESS, BLOCKED, or N/A (AUDIT_ONLY); Gate C READY, CONDITIONALLY READY, NOT READY, or INSUFFICIENT EVIDENCE.
 - Derive Gate A from the canonical OPERATING-RULES.md requirements and the reconciled unit-coverage ledger; atomic cases are counted separately.
 - Derive Gate B from OPERATING-RULES.md; every nonclosed launch item prevents PASS.
-- Derive Gate C only from OPERATING-RULES.md, including the two-pass and independence requirements.
-- If authoritative code, live rendered UI, database or data store, authentication or billing, or production config is blocked and unverified, Gate A and Gate C are INSUFFICIENT EVIDENCE unless the owner explicitly redefines scope and the reduced scope is stated in header and records.
+- Derive Gate C only from OPERATING-RULES.md, including the two-pass and independence requirements only for formal release certification.
+- If authoritative code, live rendered UI, database or data store, authentication or billing, or other critical in-scope evidence (including production config only if infrastructure is opted in) is blocked and unverified, Gate A and Gate C are INSUFFICIENT EVIDENCE unless the owner explicitly redefines scope and the reduced scope is stated in header and records.
 - Zero unchecked tests alone is insufficient if tests failed, remain blocked, were inadequately designed, used code-derived oracles, lacked bound evidence, omitted combinations, or ran in a materially non-representative environment.
 
 Evidence: gate worksheet in isolated records reconciling inventory, atomic tests, findings, stages, blocked items, residual uncertainty, independence, and environment parity.
@@ -269,6 +273,8 @@ Failure or blocked handling: inaccessible discovery sources are Blocked inventor
 
 ## Part 2 Section 5 - Exhaustive source code audit
 
+- Review every file for placeholders, TODO/FIXME/HACK/XXX, stubs, unwired handlers, hardcoded URLs/IDs/prices/limits/flags, leftover mock/seed data on real paths, debug routes, incomplete environment templates and fail-fast config validation. Establish whether each is an actual defect, not merely a marker or valid fixture/constant. Check secret handling without exposing values; lockfile integrity, dependency version conflicts, license compatibility, abandoned/EOL/deprecated dependencies; frontend stale closures, races, timer/listener/subscription leaks, sensitive or unbounded browser storage and offline/flaky-network handling.
+
 Mandatory checks:
 - Account for 100 percent of files and directories in a file classification register. Any file excluded from line-by-line review needs a verifiable exclusion class such as generated, third-party vendor, or binary asset, and still receives provenance, integrity, version, licence, configuration, and integration checks.
 - Review first-party code for correctness, authorization, tenant isolation, validation, error handling, transactions, concurrency, idempotency, secrets handling, logging, privacy, performance, accessibility support, and maintainability.
@@ -281,6 +287,8 @@ Evidence: file register with classification, code locations for findings, scanne
 Failure or blocked handling: unclassified files, unjustified suppressions, or unreviewed first-party code prevent complete coverage. Unsafe code execution remains Blocked under the Pre-Execution Safety Gate.
 
 ## Part 2 Section 6 - Software architecture and engineering assessment
+
+- Check API resource naming, status/error contracts, pagination/filter/sort, versioning/deprecation/backward compatibility, over/under-fetching and N+1; external-service timeouts, bounded retries/backoff, failure handling, webhook authenticity/idempotency; circular dependencies, module boundaries and layer direction.
 
 Mandatory checks:
 - Map components, boundaries, data flows, trust boundaries, tenancy model, identity flow, integration contracts, queues, caches, search indexes, vector stores, AI tools, and external dependencies.
@@ -295,6 +303,8 @@ Failure or blocked handling: unknown production topology or data flow is Blocked
 
 ## Part 2 Section 7 - Complete functional and business logic audit
 
+- Check internal links, routing, fallback/404, back/forward, deep links, query-state persistence, wizard guards, optimistic concurrency and duplicate submits. For applicable imports/exports/uploads, verify actual content/type/size limits, safe filenames, broken-media fallback, spreadsheet formula injection, encoding, idempotency, partial-failure rollback/reporting.
+
 Mandatory checks:
 - Test every workflow end to end for each role, tenant, plan, account state, record status, and boundary condition.
 - Cover create, edit, approve, reject, publish, unpublish, archive, delete, restore, cancel, refund, expire, renew, suspend, and reactivate transitions where present.
@@ -308,6 +318,8 @@ Evidence: live browser or HTTP request and response plus stored-state evidence, 
 Failure or blocked handling: wrong business results are canonical items with severity by impact. Missing business rules or conflicting ground truth become owner-decision items; do not invent rules.
 
 ## Part 2 Section 8 - Frontend, website style, and UI/UX audit
+
+- Apply the mandatory interactive-element, styling, form, responsive, accessibility, unnecessary/duplicate/redundant/misplaced element and workflow checks in DESIGN-AND-PRODUCT.md to every public, authenticated and admin screen, including each control and state. Static review never proves a rendered behavior; keep unavailable applicable live rendering checks Blocked.
 
 Mandatory checks:
 - Render every page, screen, modal, drawer, tab, wizard step, empty state, error state, loading state, table, card, chart, form, and control in required states.
@@ -348,6 +360,8 @@ Evidence: rendered DOM, accessibility tree or tool output with exact command and
 Failure or blocked handling: automated accessibility scans alone do not prove accessibility. Untested assistive-technology paths are Not Run or Blocked with residual uncertainty disclosed.
 
 ## Part 2 Section 11 - Text, content, language, and branding audit
+
+- Check locale/language switcher discoverability and persistence, fallback locales, missing translation keys, hardcoded/untranslated UI strings, locale-sensitive formats and RTL where applicable.
 
 Mandatory checks:
 - Verify every public, legal, help, email, notification, price, plan, trial, limit, fee, platform, device, and feature claim against code, configuration, database, and live behaviour.
@@ -394,6 +408,8 @@ Failure or blocked handling: do not perform destructive or unauthorized testing.
 
 ## Part 2 Section 14 - Database, data storage, and data integrity audit
 
+- Check migration reversibility or documented safe destructive migration strategy, ORM/type/schema drift, soft-delete referential integrity, and idempotent seed/test fixtures.
+
 Mandatory checks:
 - Inventory tables, columns, constraints, indexes, triggers, views, migrations, seed data, statuses, categories, files, object storage, caches, search indexes, and vector stores.
 - Reconcile UI counts, API counts, database counts, totals, tax, discounts, rounding, dates, timezones, duplicates, orphans, hidden records, missing records, and category or status counts.
@@ -407,6 +423,8 @@ Evidence: database or store query output reconciled with UI and API output, sche
 Failure or blocked handling: missing database access blocks data-integrity verification and may force Gate A and Gate C to INSUFFICIENT EVIDENCE. Do not infer data correctness from UI alone.
 
 ## Part 2 Section 15 - Backup, disaster recovery, and business continuity
+
+Scope: review applicable in-repository code/configuration and project-side obligations; live infrastructure/production observations only when explicitly in scope. Do not block project-only results for disabled live infrastructure.
 
 Mandatory checks:
 - Inventory backup scope for database, files, uploads, config, code, infrastructure state, secrets handling, search indexes, vector stores, queues, and external service data.
@@ -447,6 +465,8 @@ Failure or blocked handling: unsafe load testing on production is Blocked unless
 
 ## Part 2 Section 18 - Reliability, monitoring, logging, and observability
 
+Scope: review applicable in-repository code/configuration and project-side obligations; live infrastructure/production observations only when explicitly in scope. Do not block project-only results for disabled live infrastructure.
+
 Mandatory checks:
 - Check uptime, TLS expiry, disk, backup failure, job failure, error spikes, billing webhook failure, email bounce and complaint, queue lag, provider outage, and certificate or DNS expiry monitoring.
 - Verify alerts reach a real person, are not noisy duplicates, and include enough context without secrets or private data.
@@ -473,6 +493,8 @@ Failure or blocked handling: do not trigger real customer, payment, or email sid
 
 ## Part 2 Section 20 - Deployment, CI/CD, and environment management
 
+Scope: review applicable in-repository code/configuration and project-side obligations; live infrastructure/production observations only when explicitly in scope. Do not block project-only results for disabled live infrastructure.
+
 Mandatory checks:
 - Verify branch protection, required checks, lint, typecheck, tests, dependency audit, secret scanning, pinned actions and images, release tags, licence notices, and deploy approval rules.
 - Check environment parity among local, staging, preview, and production for runtime, config names, feature flags, data shape, integrations, and external services.
@@ -486,6 +508,8 @@ Evidence: CI output with exact commands and exit codes, branch-protection settin
 Failure or blocked handling: missing CI, drift, or unproven rollback is a finding or Blocked item. Do not deploy as part of AUDIT_ONLY.
 
 ## Part 2 Section 21 - Domain, DNS, SSL, and public availability
+
+Scope: review applicable in-repository code/configuration and project-side obligations; live infrastructure/production observations only when explicitly in scope. Do not block project-only results for disabled live infrastructure.
 
 Mandatory checks:
 - Inventory domains, subdomains, DNS records, CDN, TLS certificates, redirects, canonical hosts, email records, verification records, CAA, and expiry dates.
@@ -567,6 +591,8 @@ Failure or blocked handling: unproven execution isolation means Blocked and do n
 
 ## Part 2 Section 27 - Documentation and long-term maintainability
 
+- Verify developer setup reproducibility from a clean checkout using docs, lockfiles and safe environment templates; inspect install/build/run/test configuration and execute only when the pre-execution gate permits. Report undocumented steps and blocked runtime proof separately.
+
 Mandatory checks:
 - Verify README, setup, architecture, API, admin, support, runbook, backup, restore, deploy, rollback, incident, and onboarding documentation against actual code and live behaviour.
 - Check documentation for wrong project, stale prices, stale plans, removed features, unsupported platforms, dead links, missing prerequisites, and unsafe instructions.
@@ -591,6 +617,8 @@ Failure or blocked handling: missing billing access is Blocked or residual uncer
 
 ## Part 2 Section 29 - Product completeness and missing features
 
+- Evaluate actual strategic purpose alignment, required business outcomes and user/admin journeys; identify unnecessary, overlapping, redundant, misplaced or over-engineered features/controls and concrete simplification opportunities after checking dependencies and usage. Essential gaps remain mandatory findings; speculative features remain optional.
+
 Mandatory checks:
 - Compare promised, marketed, documented, and reasonably required workflows with implemented behaviour.
 - Identify missing essential features as FEATURE items, improvements as IMP items, defects as ISSUE items, and cleanup as CLEANUP items. Keep types distinct.
@@ -606,7 +634,7 @@ Failure or blocked handling: disputed product scope is an owner-decision item. M
 
 Configuration: elective market benchmarking is optional; mandatory standards, contractual, legal and promised product requirements remain in scope. If disabled, record the optional module as disabled, not as completed testing.
 
-Mandatory checks:
+Checks only when competitor_research=true:
 - Compare relevant competitor and industry workflows, pricing presentation, onboarding, support, accessibility, security, privacy, and feature completeness using current primary or directly observed sources where possible.
 - Record source, date accessed, scope, and limitations. Do not copy competitor claims as project requirements without owner decision.
 - Identify gaps that affect launch competitiveness, trust, conversion, support load, or compliance.
@@ -617,6 +645,8 @@ Evidence: dated source records, screenshots or page observations where permitted
 Failure or blocked handling: inaccessible or stale competitor data is residual uncertainty. Do not present benchmarks as gate verdicts.
 
 ## Part 2 Section 31 - Customer support and operational readiness
+
+Scope: review applicable in-repository code/configuration and project-side obligations; live infrastructure/production observations only when explicitly in scope. Do not block project-only results for disabled live infrastructure.
 
 Mandatory checks:
 - Verify support channels, contact details, response workflows, admin support tools, account recovery, refund handling, incident communication, status updates, and escalation paths.
@@ -629,6 +659,8 @@ Evidence: rendered support pages, synthetic support workflow records, audit-log 
 Failure or blocked handling: missing support ownership or untested incident paths limit Gate C. Do not contact real customers without exact approval.
 
 ## Part 2 Section 32 - Final launch and public announcement readiness
+
+Scope: review applicable in-repository code/configuration and project-side obligations; live infrastructure/production observations only when explicitly in scope. Do not block project-only results for disabled live infrastructure.
 
 Mandatory checks:
 - Verify launch claims, pricing, plans, trial, fees, supported platforms, legal pages, support readiness, monitoring, backups, rollback, and incident response.
@@ -728,10 +760,10 @@ Mandatory checks:
 - Verify all critical findings, unacceptable high-risk findings, launch blockers, essential workflows, admin workflows, authentication and authorization boundaries, credential exposure, data integrity, email, integrations, payments, backups, restore, monitoring, deployment reproducibility, rollback, security tests, regression tests, responsive and browser tests, accessibility, legal and privacy duties, support readiness, production configuration, residual risks, and verification limitations.
 - Apply canonical Gate A, B, and C enums only.
 - Apply the canonical Gate C requirements in OPERATING-RULES.md.
-- Owner-accepted exceptions, accepted risk, or independence limitation permit at most Gate C CONDITIONALLY READY with conditions named.
+- Owner-accepted noncritical residual risk may support only Gate C CONDITIONALLY READY under OPERATING-RULES.md; independence limits formal release certification only.
 - Implementation completion and verified completion are separate.
 
-Evidence: final verification worksheet, retest artefacts on the final baseline, independent verification record, residual-uncertainty statement, and gate reconciliation.
+Evidence: final verification worksheet, retest artefacts on the final baseline, independent verification record when formal certification is enabled, residual-uncertainty statement, and gate reconciliation.
 
 Failure or blocked handling: any failed, blocked, Not Run, or inadequately evidenced required verification lowers the relevant gate. Do not claim production readiness from implementation alone.
 
@@ -841,6 +873,8 @@ How to read each expansion: "Units" names the concrete things to inventory and t
 - Pass / Fail / Blocked: an item Passes to Verified-Closed only on retest Pass plus dependency regression Pass. Failed retest keeps the item open and creates or links a regression item. Blocked access or a pending owner decision stops only the affected work, is reported with owner and next action, and Gate B stays IN PROGRESS or BLOCKED, never PASS, while any P0-P3 item is open, deferred, or Fixed-Unverified. P0 containment beyond explicitly preauthorized action waits for allowance after alerting the owner.
 
 ### Expansion Part 1 Section 8 - Independent re-audit loop
+
+Ordinary remediation requires complete project re-audit; the blind independent two-pass certification obligations below apply only when formal_release_certification=true.
 - Units: the Blind Handoff Packet (scope, baseline commit and URLs, environment description, owner constraints, secure access references with no credential values), the independent inventory, independent atomic results, the reconciliation register of every difference, and the clean-pass counter tied to one frozen baseline.
 - Negative / boundary / combination: test independence itself: a verifier given Pass 1 findings, test cases, or conclusions is contaminated; mechanically replaying identical scripts is not independent; same-AI fresh context is not independent verification. Combine a clean Pass 2 with a mid-pass deploy, config change, or data migration: the clean-pass count resets to zero for the new baseline.
 - Evidence: packet record proving no secrets, production data, or Pass 1 material leaked; independently derived inventory and findings recorded before unblinding; Pass 2 atomic results with bound evidence; reconciliation of each difference as new finding, false positive with proof, Blocked item, or residual uncertainty; baseline proof for both passes.
@@ -851,7 +885,7 @@ How to read each expansion: "Units" names the concrete things to inventory and t
 - Units: the gate worksheet inputs: inventory count, ledger rows, required atomic tests, Pass, Fail, Blocked, Not Run, N/A counts, unchecked count, finding counts by severity, type, and state, Launch Blocker Yes and Conditional items, blocked critical tests, environment-parity gaps, independence limitation, and residual uncertainty register.
 - Negative / boundary / combination: test gate logic at its seams: zero unchecked but failed tests present; all tests Pass but in a non-representative environment; Blocked items owner-accepted versus unaccepted; Conditional blockers closed but a Yes blocker accepted as risk; AUDIT_ONLY forcing Gate B to N/A (AUDIT_ONLY) regardless of findings; scores or stage labels trying to soften a verdict.
 - Evidence: worksheet reconciling every input count to the ledger and register, with each gate verdict derived by the canonical rule and the exact counts, IDs, and owners behind it. A verdict without its worksheet is an assertion, not a gate result.
-- Common misses: Gate A PASS with Not Run or unaccepted Blocked required tests; Gate B PASS with Deferred, Fixed-Unverified, or Accepted Risk launch items; Gate C READY with an open Conditional blocker, blocked critical test, or material parity gap; INSUFFICIENT EVIDENCE avoided because it sounds worse than INCOMPLETE when a critical surface is blocked and unverified.
+- Common misses: Gate A PASS with Not Run or any Blocked required tests; Gate B PASS with Deferred, Fixed-Unverified, or Accepted Risk launch items; Gate C READY with an open Conditional blocker, blocked critical test, or material parity gap; INSUFFICIENT EVIDENCE avoided because it sounds worse than INCOMPLETE when a critical surface is blocked and unverified.
 - Pass / Fail / Blocked: derive all three gates from OPERATING-RULES.md and the gate worksheet. Always choose the lower accurate verdict.
 
 ### Expansion Part 1 Section 10 - Report format: owner format only
@@ -1123,7 +1157,7 @@ Apply only when elective benchmarking is enabled; mandatory requirement verifica
 - Pass / Fail / Blocked: Pass when each classification traces to impact evidence and survives the boundary tests. Unclear impact or disputed launch relevance becomes an owner-decision item or stays open with rationale recorded; it is never resolved by choosing the lower severity silently.
 
 ### Expansion Part 2 Section 37 - Mandatory final report format
-- Units: persistent records sections (executive summary, audit coverage, readiness assessment, confirmed issues, recommended improvements, missing features, unused or obsolete components, security and privacy summary, UI and UX summary, production launch blockers) and the REPORT-FORMAT.md report (Markdown summary with five information groups, the four severity tables, POST-LAUNCH BACKLOG, fewest STAGES, the complete next-task table), with Gate A, Gate B, and Gate C in canonical enums explained by findings, blocked, unchecked, and owner-decision counts and owners, residual uncertainty, independence limitation, baseline and mode, and records location and IDs.
+- Units: persistent records sections (executive summary, audit coverage, readiness assessment, confirmed issues, recommended improvements, missing features, unused or obsolete components, security and privacy summary, UI and UX summary, production launch blockers) and the REPORT-FORMAT.md report (canonical 18-section Markdown report, the four severity tables, POST-LAUNCH BACKLOG, fewest STAGES, the complete next-task table), with Gate A, Gate B, and Gate C in canonical enums explained by findings, blocked, unchecked, and owner-decision counts and owners, residual uncertainty, independence limitation, baseline and mode, and records location and IDs.
 - Negative / boundary / combination: scores or recommendations contradicting or softening gate verdicts, records sections present but empty, chat counts disagreeing with records, and combinations such as a READY claim beside an open Conditional blocker in the same report. Unvalidated readiness scores never appear in the report; factual counts and test coverage ratios are permitted.
 - Evidence: persistent records index, section completeness check, gate worksheet, and chat-to-records count reconciliation. The detailed report structure lives in records unless the owner explicitly asks to print it in chat.
 - Common misses: dumping full records into chat; omitting blocked or owner-decision counts from the header; burying residual uncertainty; presenting stage completion as a gate verdict; deferred items omitted from every list so they vanish.
@@ -1139,7 +1173,7 @@ Apply only when elective benchmarking is enabled; mandatory requirement verifica
 ### Expansion Part 2 Section 39 - Mandatory final verification gates
 - Units: final verification of critical findings, unacceptable high-risk findings, launch blockers, essential workflows, admin workflows, authentication and authorization boundaries, credential exposure, data integrity, email, integrations, payments, backups, restore, monitoring, deployment reproducibility, rollback, security tests, regression tests, responsive and browser tests, accessibility, legal and privacy duties, support readiness, production configuration, residual risks, and verification limitations.
 - Negative / boundary / combination: verification on a stale baseline, implementation complete but retest absent, admin verified as owner but not as lesser roles, restore verified for database but not files or indexes, and combinations such as final build plus final data plus final DNS all required together before READY. Implementation completion and verified completion are separate states and are never merged.
-- Evidence: final verification worksheet, retest artefacts on the final baseline, independent verification record, residual-uncertainty statement, and gate reconciliation using only canonical enums: Gate A PASS, INCOMPLETE, or INSUFFICIENT EVIDENCE; Gate B PASS, IN PROGRESS, BLOCKED, or N/A (AUDIT_ONLY); Gate C READY, CONDITIONALLY READY, NOT READY, or INSUFFICIENT EVIDENCE.
+- Evidence: final verification worksheet, retest artefacts on the final baseline, independent verification record when formal certification is enabled, residual-uncertainty statement, and gate reconciliation using only canonical enums: Gate A PASS, INCOMPLETE, or INSUFFICIENT EVIDENCE; Gate B PASS, IN PROGRESS, BLOCKED, or N/A (AUDIT_ONLY); Gate C READY, CONDITIONALLY READY, NOT READY, or INSUFFICIENT EVIDENCE.
 - Common misses: Gate C READY from implementation alone; owner-accepted exceptions upgraded from CONDITIONALLY READY; independence limitations omitted; deferred verification called done; pagination-capped or first-page checks offered as final list verification.
 - Pass / Fail / Blocked: apply the canonical gates in OPERATING-RULES.md. Any failed, blocked, Not Run, or inadequately evidenced required verification lowers the relevant gate. Choose the lower accurate verdict.
 
@@ -1162,4 +1196,4 @@ Apply only when elective benchmarking is enabled; mandatory requirement verifica
 - Negative / boundary / combination: final pressure tests: a request to soften a gate, skip the header, publish records, expose evidence containing private data, promise absolute defect absence, or continue past Stage 1 Task 1 without allowance. Any conflict between a final instruction and safety, authority, taxonomy, gates, or evidence rules resolves to the stricter canonical rule, recorded as a finding or residual uncertainty.
 - Evidence: final records index, gate worksheet, count reconciliation across inventory, ledger, findings, stages, and backlog, residual-uncertainty statement naming scope, baseline, environments, tests, combinations, evidence, blocked items, and independence limitation, and chat output matched exactly to records.
 - Common misses: weakening anti-miss rules at the end because findings are many; committing, deploying, publishing, or publicly exposing records without explicit authorization; calling deferred, blocked, or waiting-on-person work done in the final summary; inventing a Stage 1 Task 1 when no P0-P3 items exist instead of STAGES: none and Stage 1, Task 1: none.
-- Pass / Fail / Blocked: Pass when final chat follows REPORT-FORMAT.md, including the five information groups, severity tables, optional suggestions when enabled, POST-LAUNCH BACKLOG, fewest STAGES, and the complete next-task table, then stop at the correct allowance boundary; silence is not allowance. Never promise absolute defect absence. Any final-output claim stronger than the gate worksheet is Fail and must be corrected before delivery.
+- Pass / Fail / Blocked: Pass when final chat follows REPORT-FORMAT.md, including all 18 sections, severity tables, optional suggestions when enabled, POST-LAUNCH BACKLOG, fewest STAGES, and the complete next-task table, then stop at the correct allowance boundary; silence is not allowance. Never promise absolute defect absence. Any final-output claim stronger than the gate worksheet is Fail and must be corrected before delivery.

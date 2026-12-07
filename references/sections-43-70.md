@@ -4,6 +4,8 @@
 [OPERATING-RULES.md](OPERATING-RULES.md) is authoritative for gates, authority and configuration; [REPORT-FORMAT.md](REPORT-FORMAT.md) is authoritative for output; [EXECUTION-PROTOCOL.md](EXECUTION-PROTOCOL.md) specifies execution. All applicable domain tests and evidence obligations below remain mandatory. Resolve residual conflicts by those contracts and record the conflict; never weaken safety or coverage.
 
 
+**Scope:** Apply the canonical PROJECT_ONLY rules in OPERATING-RULES.md to every base and Expansion section below. Live infrastructure and formal certification are explicitly opt-in; project-side implementation, config, schema, UX, security and tests remain mandatory. Do not treat absent evidence for an applicable project check as N/A. Optional live checks are Out of Scope, not failed project checks. Independence/two-pass requirements apply to formal certification only; ordinary authorized fixes require complete project re-audit. Audit CI/test gaps without changing project files in AUDIT_ONLY.
+
 These sections supplement the inventory, ledger, evidence, findings, stages and gates. Use the sole conversation format REPORT-FORMAT.md and the authority rules in OPERATING-RULES.md. Never invent tasks.
 
 Canonical taxonomy: severity P0-P4; Launch Blocker Yes / Conditional / No;
@@ -37,6 +39,8 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
   stages must match exactly.
 
 ## 44. Every file, account, service, and external surface
+
+Reconcile all project files and project-side external integration contracts/configuration. Live third-party infrastructure checks are in scope only on explicit owner opt-in; do not retrieve credential values.
 
 - Account for 100% of files and directories in a file classification register.
   Classify first-party code, config, templates, assets, generated files,
@@ -118,6 +122,8 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
 
 ## 48. Fraud, abuse, capacity, failure, and endurance testing
 
+Assess relevance, existing tests and missing project-level capacity/abuse/endurance protections. Run suitable safe isolated tests where available; do not require live load infrastructure for project-only auditing.
+
 - Test fraud and abuse controls: fake accounts, trial abuse, coupon abuse,
   payment fraud/chargebacks, spam, scraping, credential stuffing, account
   takeover, content abuse, upload abuse, email/SMS bombing, AI cost abuse,
@@ -149,7 +155,7 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
   evidence, and findings. A standard name alone is not a pass.
 - Readiness scoring, if used, is evidence-based by category and must explain
   blocked/unverified handling. A high average must not hide a launch blocker.
-  Scores never replace Gate A/B/C and never substitute for gate verdicts in chat.
+  Unvalidated readiness scores must not appear in the canonical report; use verified coverage counts and gate verdicts.
 - Evidence: source list with dates, requirement-to-test mapping, scoring
   criteria if used, and unresolved standard gaps as typed items or residual
   uncertainty.
@@ -275,6 +281,8 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
   percentage alone never proves correctness.
 
 ## 54. Advanced testing methodologies
+
+Assess appropriate advanced test coverage and material gaps; execute applicable safe available tests. Do not mandate installing specialized tooling or constructing external infrastructure to start the audit.
 
 - Apply where applicable, with applicability decided by inventory triggers and
   recorded as executed, Blocked, or N/A with audited reason:
@@ -422,7 +430,7 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
   messages, full payment data, or unnecessary personal data. Use synthetic or
   sanitized evidence and reference secret names/locations only.
 - The REPORT-FORMAT.md report still shows the exact records location and record IDs
-  in the Markdown summary with five information groups. Detailed records are not dumped into chat unless the
+  in the canonical 18-section Markdown report. Detailed records are not dumped into chat unless the
   owner asks.
 
 ## 63. Dependency-based regression and change impact
@@ -443,6 +451,8 @@ only in POST-LAUNCH BACKLOG, never in launch stages.
   results on the new baseline, and unresolved impact uncertainty.
 
 ## 64. Genuinely independent verification and blind packet
+
+Formal certification module only: the mandatory blind independent verification requirements below apply when formal_release_certification=true. Ordinary project-only audit does not require another AI or second clean pass. Record the absence of independence without treating it as a project-level evidence gap.
 
 - Require genuinely independent verification of inventory completeness, atomic
   test design, combination coverage, code coverage, traceability, threat model,
@@ -474,11 +484,11 @@ Report exactly these enums and no substitute verdict set:
 - Gate A Audit Coverage Completion: PASS / INCOMPLETE / INSUFFICIENT EVIDENCE.
 - Gate B Remediation Completion: PASS / IN PROGRESS / BLOCKED /
   N/A (AUDIT_ONLY).
-- Gate C Production Readiness: READY / CONDITIONALLY READY / NOT READY /
+- Gate C Scoped Readiness: READY / CONDITIONALLY READY / NOT READY /
   INSUFFICIENT EVIDENCE.
 
 Critical-surface rule: if authoritative code, live rendered UI, database/data
-store, authentication/billing, or production config is blocked and unverified,
+store, authentication/billing, or critical production config (only when explicitly in scope) is blocked and unverified,
 Gate A must be INSUFFICIENT EVIDENCE and Gate C must be INSUFFICIENT EVIDENCE,
 never PASS/READY/CONDITIONALLY READY, unless the owner explicitly redefines
 scope to exclude that surface and the reduced scope is stated in header and
@@ -492,11 +502,11 @@ omitted combinations, or ran in a materially non-representative environment.
 
 ## 66. Continuous regression protection
 
-- Convert every discovered defect into permanent regression protection where
+- In authorized remediation, convert every discovered defect into permanent regression protection where
   technically possible: automated unit/integration/end-to-end/contract/visual/
   property test preferred; otherwise a documented manual atomic test in the
   persistent ledger with execution trigger.
-- Integrate regression tests into CI gates, pre-deploy checks, post-deploy
+- In AUDIT_ONLY inspect existing regression protection and report material gaps; only authorized remediation may integrate regression tests into CI gates, pre-deploy checks, post-deploy
   smoke checks, scheduled checks, or manual release checklist with owner,
   according to risk.
 - A regression test must fail on the defect or safely reintroduced fault where
@@ -510,6 +520,8 @@ omitted combinations, or ran in a materially non-representative environment.
   with justification.
 
 ## 67. Production environment parity
+
+Live production parity is optional when include_infrastructure=false. Review in-repo deployment/configuration and local runtime representativeness regardless; no live parity claim from source alone.
 
 - Compare audit/test/staging environments with production: code commit/build,
   runtime, dependencies, config names and non-secret values, feature flags,
@@ -1155,7 +1167,7 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
   never commit, deploy, publish, or publicly expose records without explicit
   owner authorization, and use synthetic or sanitized evidence with secret
   names and locations only.
-- Evidence required: records location and record IDs in the Markdown summary with five information groups,
+- Evidence required: records location and record IDs in the canonical 18-section Markdown report,
   format and schema note, reconciliation output across registers (T01), and
   access or exposure check for the records location (T03-T07/T12 where a URL
   could reach it), bound to baseline and mode.
@@ -1195,6 +1207,8 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
 
 ### Expansion Section 64 - Genuinely independent verification and blind packet
 
+Applicability: independent certification requirements apply only when formal_release_certification=true; retain ordinary project-level inventory and evidence checks.
+
 - Concrete units: inventory completeness, atomic test design, combination
   coverage, code coverage, traceability, threat model, evidence quality,
   findings, fixes, retests, and gate verdicts, each subject to independent
@@ -1227,7 +1241,7 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
 ### Expansion Section 65 - Objective completion gates - exact enums and rules
 
 - Concrete units: Gate A Audit Coverage Completion, Gate B Remediation
-  Completion, and Gate C Production Readiness, each computed from inventory,
+  Completion, and Gate C Scoped Readiness, each computed from inventory,
   ledger arithmetic, findings by severity and Launch Blocker value, lifecycle
   states, blocked items, parity, acceptance criteria, and residual uncertainty.
   Exact enums only: Gate A PASS / INCOMPLETE / INSUFFICIENT EVIDENCE; Gate B
@@ -1247,7 +1261,7 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
   blocker and lifecycle lists, parity and acceptance artefacts (T17 and surface
   types), and residual uncertainty register, all bound to the frozen baseline.
   Critical-surface rule: if authoritative code, live rendered UI, database or
-  data store, authentication or billing, or production config is blocked and
+  data store, authentication or billing, or critical production config (only when explicitly in scope) is blocked and
   unverified, Gate A and Gate C are INSUFFICIENT EVIDENCE, never PASS, READY, or
   CONDITIONALLY READY, unless the owner explicitly redefines scope to exclude
   that surface and the reduced scope is stated in header and records.
@@ -1280,6 +1294,8 @@ alone never prove runtime, rendered, permission, money, or provider behaviour.
   exists yet; record the exception instead of claiming protection.
 
 ### Expansion Section 67 - Production environment parity
+
+Applicability: live production parity applies only when include_infrastructure=true; review in-repository deployment configuration and local runtime representativeness regardless.
 
 - Concrete units: code commit or build, runtime, dependencies, config names
   and non-secret values, feature flags, database schema and data shape,

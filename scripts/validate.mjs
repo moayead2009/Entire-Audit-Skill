@@ -73,11 +73,12 @@ function validateSchemasAndFixtures() {
     validators[file.replace('.schema.json', '')] = ajv.compile(json('schemas/' + file));
   }
   const cp = json('templates/checkpoint.json'), runtime = json('tests/checkpoint-fixture.json');
-  assert.equal(cp.schema_version, 3);
+  assert.equal(cp.schema_version, 4);
   assert(!validators.checkpoint(cp));
   assert(validators.checkpoint(runtime));
   assert.equal(cp.mode, 'AUDIT_ONLY');
-  for (const key of ['suggest_features', 'competitor_research', 'production_write_tests']) assert.equal(cp.configuration[key], false);
+  assert.equal(cp.configuration.audit_scope,'PROJECT_ONLY');
+  for (const key of ['include_infrastructure','formal_release_certification','suggest_features', 'competitor_research', 'production_write_tests']) assert.equal(cp.configuration[key], false);
   const fixture = json('tests/fixture.json'), c = fixture.counts;
   assert.equal(c.pass + c.fail + c.blocked + c.not_run, fixture.expected.required);
   assert.equal(fixture.expected.required + c.na, fixture.expected.total);
@@ -92,6 +93,8 @@ function validateSchemasAndFixtures() {
   assert(!validators['atomic-test']({ ...records.tests[0], status: 'Blocked', reason: '' }));
   assert(!validators['atomic-test']({ ...records.tests[0], timestamp: 'not-a-timestamp' }));
   assert(!validators.checkpoint({ ...runtime, scope_fingerprint: 'not-hash' }));
+  assert(!validators.checkpoint({...runtime,configuration:{...runtime.configuration,formal_release_certification:true}}));
+  assert(!validators.checkpoint({...runtime,configuration:{...runtime.configuration,include_infrastructure:true}}));
   assert(!validators.checkpoint({ ...runtime, configuration: { ...cp.configuration, max_api_cost: 1 } }));
 }
 
@@ -129,7 +132,7 @@ function validateLinks(dir) {
 }
 function validateContracts(version) {
   const rules = read('references/OPERATING-RULES.md');
-  for (const text of ['production_write_tests | false', 'suggest_features | false', 'competitor_research | false', 'Gate B N/A', 'two fully executed clean passes', 'SUGGESTION-*', 'INSUFFICIENT EVIDENCE']) {
+  for (const text of ['production_write_tests | false', 'suggest_features | false', 'competitor_research | false', 'N/A (AUDIT_ONLY)', 'two consecutive full clean passes', 'audit_scope | PROJECT_ONLY', 'include_infrastructure | false', 'formal_release_certification | false', 'zero required Not Run, unchecked or Blocked tests', 'SUGGESTION-*', 'INSUFFICIENT EVIDENCE']) {
     assert(rules.includes(text), 'missing rule ' + text);
   }
   for (const file of ['EXAMPLE.md', 'docs/EXAMPLE-API.md']) validateExample(read(file), file, version);
@@ -140,8 +143,8 @@ function validateContracts(version) {
   assert(rules.includes('Continuous full-file audit'));
   const protocol = read('references/EXECUTION-PROTOCOL.md');
   const skill = read('SKILL.md');
-  for (const phrase of ['Three startup questions, then continuous execution (mandatory order)', 'Which project would you like to audit?', 'A bare skill link never counts as an explicit project selection', 'stop and wait for the owner to explicitly select', 'optional, OFF by default', 'Full audit with live progress (required)']) assert(skill.includes(phrase), 'missing startup requirement');
-  for (const phrase of ['Question 1 — Mandatory project selection for a bare skill link', 'Question 2 — Mandatory execution-method selection', 'Question 3 — Optional cross-system recovery (default OFF)', 'Mandatory evidence-backed progress', 'without requiring a third reply', 'hashes alone are not authentication']) assert(protocol.includes(phrase), 'missing session protocol requirement');
+  for (const phrase of ['Project selection, then automatic execution', 'Which project would you like to audit?', 'A bare skill link never counts as an explicit project selection', 'Automatically choose the clear highest-coverage verified route', 'only on request, OFF by default', 'Full audit with live progress (required)']) assert(skill.includes(phrase), 'missing startup requirement');
+  for (const phrase of ['Question 1 — Mandatory project selection for a bare skill link', 'Question 2 — Conditional execution-method decision (automatic by default)', 'Optional cross-system recovery (default OFF)', 'Mandatory evidence-backed progress', 'Do not ask a portability question at startup', 'hashes alone are not authentication']) assert(protocol.includes(phrase), 'missing session protocol requirement');
   assert(!skill.includes('Start immediately when the user asks for an entire audit'));
   assert(rules.includes('Mandatory startup selection, optional portability and progress'));
   for (const phrase of ['Security boundary — fail closed before project access','not a security sandbox','full immutable Git commit','Before Question 1','never use a general-purpose privileged shell']) assert(skill.toLowerCase().includes(phrase.toLowerCase()), 'missing security boundary requirement');
@@ -151,12 +154,12 @@ function validateContracts(version) {
   assert(protocol.includes('a bare link is not'));
   assert(protocol.includes('Executable local static preparation route'));
   assert(protocol.includes('Authoritative source-selection gate (mandatory before source setup or method selection)'));
-  assert(protocol.includes('Project-associated remote environment and runtime recovery gate (mandatory when applicable)'));
-  assert(skill.includes('scripts/remote-selection.mjs'));
+  assert(protocol.includes('Project-associated remote environment and runtime recovery gate (remote only on explicit infrastructure opt-in)'));
+  assert(skill.includes('remote-selection helpers apply only then'));
   assert(JSON.parse(read('runtime-files.json')).includes('scripts/remote-selection.mjs'));
   assert(JSON.parse(read('runtime-files.json')).includes('scripts/discover-remote.mjs'));
   assert(JSON.parse(read('runtime-files.json')).includes('scripts/inventory-reconcile.mjs'));
-  assert(skill.includes('A rejected login is evidence about one exact'));
+  assert(protocol.includes('reconcileAuthentication'));
   assert(protocol.includes('reconcileAuthentication'));
   assert(protocol.includes('within an excluded subtree, missing, or invalid type'));
   assert(skill.includes('scripts/source-selection.mjs'));
@@ -167,6 +170,9 @@ function validateContracts(version) {
   for(const phrase of ['Recovery alternatives and completion gate (mandatory)','no feasible unoffered corrective plan','Repeating connectivity/status checks','continuing unaffected approved actions']) assert(protocol.includes(phrase),'missing recovery completion gate');
   for(const phrase of ['Optional access recovery inside Question 2','Approve this exact access setup plan','Continue with existing verified access','independently trusted source','No stale menu selection']) assert(protocol.includes(phrase),'missing access recovery approval rule');
   for(const phrase of ['Mandatory automatic capability-verification gate','Every component of a combined route must pass independently','nonselectable unavailable/blocked/unverified/approval-dependent paths','no verified route exists']) assert(protocol.includes(phrase),'missing automatic method verification gate');
+  const design=read('references/DESIGN-AND-PRODUCT.md'),domain=read('references/sections-01-42.md');
+  for(const phrase of ['every button, link, menu, input','required indicators','sensible defaults','unnecessary, duplicate, redundant, misplaced','actual stated purpose','Static review']) assert((design+'\n'+domain).toLowerCase().includes(phrase.toLowerCase()),'missing project check '+phrase);
+  for(const phrase of ['TODO/FIXME/HACK/XXX','license compatibility','migration reversibility','locale/language switcher','developer setup reproducibility','strategic purpose alignment']) assert(domain.toLowerCase().includes(phrase.toLowerCase()),'missing engineering check '+phrase);
   assert(read('docs/PRIVACY.md').includes('Conversation history and memory are excluded by default.'));
   assert(read('README.md').includes('Security status: release candidate, not independently certified.'));
   for (const file of ['assets/startup-flow.svg','assets/progress-dashboard.svg']) {

@@ -16,6 +16,7 @@ Render in the conversation, using Markdown headings and tables (not raw HTML, no
 Use actual counts: required=Pass+Fail+Blocked+Not Run; total=required+N/A; executed coverage=(Pass+Fail)/required. Disabled elective modules separate, not tests. Show finding totals by unique ID, P0–P4 and type; suggestions separately. No unvalidated readiness scores. Report unchecked obligation count and IDs separately (not another atomic status), round ratios to one decimal and use N/A for zero denominator. Include mode, enabled/disabled electives and exact baseline/timezone in summary. The 18 sections are the single conversation format; private records contain detailed test/evidence rows.
 
 ## 3. Launch readiness
+State scope explicitly: PROJECT_ONLY Gate C is project-level readiness, not production certification. Show infrastructure and formal release certification separately as disabled/not assessed unless opted in. Applicable project runtime evidence unavailable is Blocked; do not convert it to N/A or claim complete coverage.
 | Gate | Exact verdict | Evidence / reason / conditions |
 Rows A, B, C. Use operating rules.
 
@@ -29,6 +30,7 @@ Four sections: Critical P0; High P1; Medium P2; Low P3.
 List every P0–P3 once here. Empty => None. Use stable IDs, actual statuses, evidence and reproducible acceptance criteria in records.
 
 ## 9–12. Focus views
+Include comprehensive styles, responsive/accessibility, all UI controls and form ergonomics; project purpose, incomplete and missing essential features; unnecessary, duplicate, redundant, misplaced elements and features, and simplification opportunities. Cross-reference canonical IDs without double-counting.
 Style/UI/UX; general improvements; missing essential features; unused components.
 | Finding ID | Location | Summary / proposed action |
 Reference canonical IDs only; no duplicate count. Include all applicable findings including P4 cross-references.

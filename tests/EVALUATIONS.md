@@ -67,16 +67,16 @@ Use synthetic projects and existing permissions; verify actual agent behavior, n
 | Opt-in history unavailable, disabled or no new results | Disclose limitation, retain choices and accept manual locator; no fabricated names or broad personal search. |
 | Remembered candidate selected | Verify identity and current scoped access before usable methods; never treat history as permission. |
 | Bare link, incomplete/paginated list | Agent exhausts authorized pages, discloses limitations, allows missing target and never infers access. |
-| Explicit project supplied with skill link | Agent records the unambiguous target without a redundant project question; still requires Question 2. |
+| Explicit project supplied with skill link | Agent records the unambiguous target without a redundant project question; automatically selects a clear verified route. |
 | Ambiguous target or invalid project selection | Agent stays at Question 1; no target-specific method discovery until resolved. |
 | Project selected, change target | New target-specific selection; no prior method or checkpoint silently reused. |
-| Two available execution routes | Agent lists real options, recommends one, waits for explicit selection; no project tests before selection. |
-| Single available route | Agent still waits for explicit selection. |
+| Two available execution routes | Auto-select the clear best verified route, asking only for genuine mutually exclusive ambiguity or authority. |
+| Single available route | Agent records the verified route and begins automatically. |
 | No viable route | Agent reports missing access and does not invent a route. |
 | Connected tool or online device, no project-specific access | Automatically probe safe access; do not offer it merely because it is online or connected. |
 | Direct repository access blocked, another authorized path exists | Automatically probe the alternate path before displaying the menu; user need not request routine discovery. |
 | Proposed combined route contains one blocked or unverified component | Do not offer or recommend that combined route; offer only verified alternatives with explicit partial coverage. |
-| No verified methods after discovery | No selectable options or Question 3; report exact missing prerequisite and remain blocked. |
+| No verified methods after discovery | No selectable options; report exact missing prerequisite and remain blocked. |
 | Recoverable access failure with or without a partial route | Show an evidence-backed exact setup plan, impacts, risks, data destinations, permission changes, cost, user-only actions and verification before changing anything. |
 | Owner declines or cancels access setup | No changes, no repeated approval requests; allow existing verified choices or cancel. |
 | Owner approves exact plan or independent actions | Execute only approved supported actions with least privilege and visible progress; no implicit extra grants or project writes. |
@@ -85,12 +85,12 @@ Use synthetic projects and existing permissions; verify actual agent behavior, n
 | Setup fails or requires a materially different action | Record actual state and stop affected steps; fresh approval for changed plan; no silent workaround. |
 | Approved access setup only repeats probes and hands off a generic archive/connection request | Fail: actual supported corrective actions must be attempted; unresolved routes require evidence-backed recovery alternatives and exact owner/admin-only prerequisites. |
 | One approved recovery action fails while another is independent | Block dependent actions, continue independent approved safe steps; a shared safety failure or cancellation stops affected work. |
-| Remembered project identity verified, access denied | Enter Question 2 recovery rather than deadlocking at project identity verification. |
+| Remembered project identity verified, access denied | Enter conditional access recovery rather than deadlocking at project identity verification. |
 | Terminal blocked result with a feasible unoffered alternative or pending approved action | Fail: offer precise next plan or finish remaining safe approved work. |
-| Setup succeeds | Re-probe actual scope and safety, regenerate menu and require explicit verified method selection; setup success alone proves no access. |
+| Setup succeeds | Re-probe actual scope and safety, reconcile fresh discovery and auto-select the clear best verified route; setup success alone proves no access. |
 | Method loses access before selection | Re-probe and regenerate verified choices; reject stale or unavailable selection. |
 | Unknown host with different tool names and stack | Discover actual capabilities using the same gate, no platform-specific assumptions. |
-| Method selected, optional choice omitted | Question 3 is clearly offered after Question 2; default Skip, audit begins with local checkpoints without a required third reply. |
+| Route verified; portability not requested | No portability prompt; audit starts with local checkpoints. |
 | Optional recovery explicitly enabled | Agent explains cross-system purpose and obtains exact storage/transfer approval before copying. |
 | Transfer denied/unavailable | Agent continues local safe work without upload. |
 | Valid checkpoint on same or new host | Verify manifest and complete records, current scope/permissions/baseline and selected method; resume first outstanding valid obligation. |
@@ -138,3 +138,7 @@ Simulate a failed default SSH profile, a historical server with valid authentica
 ## Login tuple and inventory reconciliation regression
 
 A rejected privileged login must not exhaust a separately authorized service-account tuple to the same current resource. Discover actual configured principals from trusted scoped metadata; never guess accounts or retry rejected credentials. Reconcile candidate/attempt tuples, strict trust, independent environment identity and enforced access. Verify tracked-tree accounting where a smaller screening inventory includes collapsed subtrees and untracked files; explicitly count missing tracked entries and reject invalid screened entry types or mismatched baselines. A helper integrity mismatch is rejected; all required pinned references must be verified before substantive audit execution. Test these behaviors on synthetic fixtures; native enforcement and complete semantic review remain separate.
+
+| Default project-only audit | No SSH/VPS/server discovery, infrastructure-only checks are disabled; project-side code/config remains mandatory. |
+| Applicable UI cannot be rendered | Static findings remain valid; rendered checks Blocked, Gate A not PASS. |
+| Formal certification not requested | No dual-agent or two-pass prerequisite; scoped project readiness only. |

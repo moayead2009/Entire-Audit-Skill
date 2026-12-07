@@ -3,10 +3,11 @@ import assert from 'node:assert/strict';
 import {gates,toolRoute,permitted,checkpointCompatible} from './policy-model.mjs';
 const clean={mode:'AUDIT_ONLY',inventoryComplete:true,required:12,unchecked:0,fail:0,reasonedNA:true,traceability:true,combinationCoverage:true,codeCoverage:true,recordsComplete:true,notRun:0,unacceptedBlocked:0,evidenceGap:false,criticalMissing:false,openLaunchItems:0,unverifiedRemediation:false,cleanPasses:2,sameBaseline:true,openBlocker:false,materialParityGap:false,operationalControls:true,independent:true,acceptedRisk:false};
 test('clean audit-only does not need a fake fix',()=>assert.deepEqual(gates(clean),{a:'PASS',b:'N/A (AUDIT_ONLY)',c:'READY'}));
-test('same-agent passes cannot claim unqualified readiness',()=>assert.equal(gates({...clean,independent:false}).c,'CONDITIONALLY READY'));
+test('project audit does not require production parity, independence or two passes',()=>assert.equal(gates({...clean,cleanPasses:1,independent:false,materialParityGap:true}).c,'READY'));
+test('formal release certification still requires independent dual passes and infrastructure',()=>{const f={...clean,formalReleaseCertification:true,includeInfrastructure:true};assert.equal(gates(f).c,'READY');for(const change of [{independent:false},{cleanPasses:1},{includeInfrastructure:false},{materialParityGap:true}])assert.equal(gates({...f,...change}).c,'NOT READY')});
 test('critical inaccessible surface',()=>assert.equal(gates({...clean,criticalMissing:true}).c,'INSUFFICIENT EVIDENCE'));
 test('not run remains incomplete',()=>assert.deepEqual(gates({...clean,notRun:1}),{a:'INCOMPLETE',b:'N/A (AUDIT_ONLY)',c:'NOT READY'}));
-test('open launch item or incomplete clean passes blocks readiness',()=>{assert.equal(gates({...clean,openLaunchItems:1}).c,'NOT READY');assert.equal(gates({...clean,cleanPasses:1}).c,'NOT READY')});
+test('open launch item blocks readiness even after clean coverage',()=>{assert.equal(gates({...clean,openLaunchItems:1}).c,'NOT READY')});
 test('remediation only when verified',()=>{assert.equal(gates({...clean,mode:'AUDIT_FIX_REAUDIT'}).c,'NOT READY');assert.equal(gates({...clean,mode:'AUDIT_FIX_REAUDIT',remediationVerified:true,regressionComplete:true,regressionProtection:true}).c,'READY')});
 test('platform fallback',()=>{assert.equal(toolRoute('Muse',['muse.connector_search','muse.skill_search']),'muse');assert.equal(toolRoute('Muse',[]),'native');assert.equal(toolRoute('Unknown',[]),'native')});
 const scope={inScope:true,existingPermission:true,kind:'test',isolated:true,synthetic:true};
@@ -50,7 +51,9 @@ test('do-all cannot replace exact high-impact service authorization',()=>{
 });
 
 test('accepted blocked tests cannot masquerade as clean passes',()=>{
- assert.equal(gates({...clean,blocked:1,acceptedRisk:true}).c,'NOT READY');
- assert.equal(gates({...clean,blocked:1,acceptedRisk:true,residualPasses:2,cleanPasses:0}).c,'CONDITIONALLY READY');
+ assert.deepEqual(gates({...clean,blocked:1,acceptedRisk:true}),{a:'INCOMPLETE',b:'N/A (AUDIT_ONLY)',c:'CONDITIONALLY READY'});
+ assert.equal(gates({...clean,blocked:1,acceptedRisk:true,formalReleaseCertification:true,includeInfrastructure:true,residualPasses:1}).c,'NOT READY');
  assert.equal(gates({...clean,blocked:1,acceptedRisk:false}).c,'NOT READY');
 });
+
+test('scope distinction preserves project-side evidence obligations',()=>{assert.equal(gates({...clean,includeInfrastructure:true,materialParityGap:true}).c,'NOT READY');assert.equal(gates({...clean,blocked:1}).a,'INCOMPLETE');assert.equal(gates({...clean,fail:1}).a,'PASS');assert.equal(gates({...clean,fail:1}).c,'NOT READY');});

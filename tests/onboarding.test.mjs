@@ -14,8 +14,8 @@ const discovery=(probes,routes=probes.map(row=>({id:row.id,components:[row.id]})
   round,complete:true,candidateIds:probes.map(row=>row.id),probes,routes,
   sourceDiscovery:probes.some(row=>row.sourceBound)?{project:probes[0]?.project??'store',round,intent:'current',identity:'repo',ref:'main',candidateIds:['authority'],probes:[{id:'authority',kind:'authority',outcome:'VERIFIED',project:probes[0]?.project??'store',round,evidenceRef:'EV-SOURCE',identity:'repo',ref:'main',revision:'a'.repeat(40),tree:'b'.repeat(40)}]}:{project:probes[0]?.project??'store',round,intent:'non-source',candidateIds:[],probes:[],nonSourceEvidenceRef:'EV-NON-SOURCE'}
 });
-const methods=discovery([probe('native'),probe('connector')]);
-const selected=()=>selectProject(startOnboarding({projects}),'store');
+const methods={...discovery([probe('native'),probe('connector')]),requiresOwnerDecision:true};
+const selected=(includeInfrastructure=false)=>selectProject(startOnboarding({projects,includeInfrastructure}),'store');
 const choose=()=>selectMethod(presentMethods(selected(),'store',methods),'native','round-1');
 test('bare link presents only verified projects, never auto-selects a project or method',()=>{
   const s=startOnboarding({projects});
@@ -37,20 +37,20 @@ test('explicit verified target avoids redundant project question, not method que
   assert.equal(s.phase,'METHOD_DISCOVERY');assert.equal(s.project,'portal');assert.equal(mayExecute(s),false);
   assert.throws(()=>startOnboarding({projects,explicitTarget:'unverified'}));
 });
-test('method list is scoped to chosen project; one method still waits for selection',()=>{
+test('method list is scoped to chosen project; one verified method starts automatically',()=>{
   const s=selected();assert.throws(()=>presentMethods(s,'portal',methods));
   const m=presentMethods(s,'store',discovery([probe('native')]));
-  assert.equal(m.phase,'METHOD');assert.equal(m.method,null);assert.equal(mayExecute(m),false);
+  assert.equal(m.phase,'EXECUTION');assert.equal(m.method,'native');assert.equal(mayExecute(m),true);
   assert.throws(()=>selectMethod(m,'connector','round-1'));
-  assert.throws(()=>offerRecovery(m));
+  assert.equal(offerRecovery(m).portable,false);
 });
 test('no viable method leaves audit blocked at mandatory method selection',()=>{
   const m=presentMethods(selected(),'store',discovery([]));
   assert.equal(m.phase,'METHOD_BLOCKED');assert.deepEqual(m.methodChoices,[]);assert.equal(mayExecute(m),false);
   assert.throws(()=>selectMethod(m,'native','round-1'));
 });
-test('optional third question defaults to skip and permits execution without further owner reply',()=>{
-  const s=choose();assert.equal(s.phase,'OPTIONAL_RECOVERY');assert.equal(mayExecute(s),false);
+test('no portability question is required before execution',()=>{
+  const s=choose();assert.equal(s.phase,'EXECUTION');assert.equal(mayExecute(s),true);
   const running=offerRecovery(s);assert.equal(mayExecute(running),true);assert.equal(running.portable,false);
   assert.equal(running.recoveryPending,false);
 });
@@ -95,8 +95,8 @@ test('remembered project requires separately verified identity before capability
   assert.throws(()=>verifyRememberedProject(candidate,'prior'));
   const verified=verifyRememberedProject(candidate,'prior',true);
   const method=presentMethods(verified,'prior',discovery([probe('native','prior')]));
-  assert.equal(mayExecute(method),false);
-  assert.equal(mayExecute(offerRecovery(selectMethod(method,'native','round-1'))),true);
+  assert.equal(mayExecute(method),true);
+  assert.equal(method.method,'native');
 });
 test('empty or invalid history results fail safely without changing registry choices',()=>{
   const search=requestHistorySearch(startOnboarding({projects}),true);
@@ -128,7 +128,7 @@ test('combined routes require every component verified; coverage is only the ver
   const d=discovery([
     probe('route-a','store','round-1','VERIFIED',['source','ci']),
     probe('route-b','store','round-1','VERIFIED',['ci','public-ui']),
-    probe('route-c','store','round-1','BLOCKED',['server']),
+    probe('route-c','store','round-1','BLOCKED',['local-test']),
     probe('route-d','store','round-1','NEEDS_APPROVAL',['database'])
   ],[
     {id:'a',components:['route-a']},{id:'b',components:['route-b']},
@@ -141,7 +141,7 @@ test('combined routes require every component verified; coverage is only the ver
   assert.deepEqual(menu.unavailableRoutes,['combined-unsafe','unknown']);
   assert.deepEqual(menu.verifiedRoutes[2].coverage,['source','ci','public-ui']);
   assert.throws(()=>selectMethod(menu,'combined-unsafe','round-1'));
-  assert.equal(mayExecute(offerRecovery(selectMethod(menu,'combined-safe','round-1'))),true);
+  assert.equal(mayExecute(menu),true);assert.equal(menu.method,'combined-safe');
 });
 test('new discovery round invalidates unavailable routes and stale selection replies',()=>{
   const first=presentMethods(selected(),'store',methods);
@@ -153,13 +153,13 @@ test('new discovery round invalidates unavailable routes and stale selection rep
   assert.deepEqual(second.methodChoices,['alternative']);
   assert.throws(()=>selectMethod(second,'native','round-2'));
   assert.throws(()=>selectMethod(second,'alternative','round-1'));
-  assert.equal(mayExecute(offerRecovery(selectMethod(second,'alternative','round-2'))),true);
+  assert.equal(mayExecute(second),true);assert.equal(second.method,'alternative');
 });
 test('a new verified alternative can recover a blocked discovery without a generic tool choice',()=>{
   const blocked=presentMethods(selected(),'store',discovery([probe('direct','store','round-1','BLOCKED')]));
   const next=presentMethods(blocked,'store',discovery([probe('different-native-tool','store','round-2')],undefined,'round-2'));
   assert.deepEqual(next.methodChoices,['different-native-tool']);
-  assert.equal(mayExecute(next),false);
+  assert.equal(mayExecute(next),true);
 });
 
 const recoveryMenu=()=>presentMethods(selected(),'store',discovery([
@@ -186,8 +186,8 @@ test('access proposal is bound to current project and discovery round; no implic
 test('declining preserves verified choices and cancelling stops onboarding',()=>{
   const pending=proposeAccessSetup(recoveryMenu(),setupPlan());
   const declined=declineAccessSetup(pending);
-  assert.equal(declined.phase,'METHOD');
-  assert.equal(selectMethod(declined,'public','round-1').phase,'OPTIONAL_RECOVERY');
+  assert.equal(declined.phase,'EXECUTION');
+  assert.equal(declined.method,'public');
   assert.equal(declineAccessSetup(pending,true).phase,'CANCELLED');
 });
 test('only explicitly approved actions execute in dependency order',()=>{
@@ -201,7 +201,7 @@ test('only explicitly approved actions execute in dependency order',()=>{
   assert.equal(second.activeAccessAction,'setup-b');
   assert.equal(mayExecute(second),false);
 });
-test('setup success forces new discovery and cannot automatically select a method',()=>{
+test('setup success forces fresh verified discovery before automatic execution',()=>{
   const pending=proposeAccessSetup(recoveryMenu(),setupPlan());
   const first=nextAccessAction(approveAccessSetup(pending,'plan-1',['setup-a'],true));
   const result=recordAccessOutcome(first,'setup-a','COMPLETED','evidence');
@@ -210,8 +210,8 @@ test('setup success forces new discovery and cannot automatically select a metho
   assert.throws(()=>selectMethod(result,'public','round-1'));
   assert.throws(()=>presentMethods(result,'store',methods));
   const menu=presentMethods(result,'store',discovery([probe('private','store','round-2')],undefined,'round-2'));
-  assert.equal(menu.phase,'METHOD');
-  assert.equal(mayExecute(menu),false);
+  assert.equal(menu.phase,'EXECUTION');
+  assert.equal(mayExecute(menu),true);
 });
 test('setup failure skips dependent actions and requires a fresh discovery round',()=>{
   const pending=proposeAccessSetup(recoveryMenu(),setupPlan());
@@ -282,12 +282,14 @@ test('remote execution requires independently verified current environment, not 
  const remote=(overrides={})=>({id:'normal',project:'store',round:'round-1',environment:'staging',resource:'current-server',outcome:'VERIFIED',evidenceRef:'EV-SSH',role:'CURRENT',strictTrust:true,authenticated:true,projectMatch:true,authorityMatch:true,authorityEvidenceRef:'EV-deploy',...overrides});
  const row={...r,remoteBound:true,remoteEnvironment:'staging',environment:'staging',resource:'current-server',remoteBinding:{candidate:'normal',environment:'staging',resource:'current-server'}};
  const d=(probes,extra={})=>{const p={id:'normal',project:'store',round:'round-1',environment:'staging',resource:'current-server',principalRef:'principal',identityRef:'identity',trustRef:'trust',clientRef:'client',authorizationRef:'EV-auth',associationRef:'EV-assoc'};return {...discovery(probes),remoteDiscoveries:[{project:'store',round:'round-1',environment:'staging',candidateIds:['normal'],probes:[remote(extra)],authentication:{project:'store',round:'round-1',environment:'staging',candidates:[p],attempts:[{...p,candidate:'normal',outcome:'AUTHENTICATED',strictTrust:true,evidenceRef:'EV-login'}]}}]};};
+ assert.throws(()=>presentMethods(selected(),'store',d([row])));
  assert.throws(()=>presentMethods(selected(),'store',discovery([r])));
- assert.throws(()=>presentMethods(selected(),'store',d([row],{role:'HISTORICAL'})));
- assert.throws(()=>presentMethods(selected(),'store',d([row],{authorityMatch:false})));
- assert.throws(()=>presentMethods(selected(),'store',d([{...row,remoteBinding:{...row.remoteBinding,resource:'old-server'}}])));
- assert.equal(presentMethods(selected(),'store',d([row])).phase,'METHOD');
- const pending=presentMethods(selected(),'store',d([{...row,outcome:'NEEDS_APPROVAL'}],{role:'UNKNOWN'}));
+ assert.throws(()=>presentMethods(selected(true),'store',discovery([r])));
+ assert.throws(()=>presentMethods(selected(true),'store',d([row],{role:'HISTORICAL'})));
+ assert.throws(()=>presentMethods(selected(true),'store',d([row],{authorityMatch:false})));
+ assert.throws(()=>presentMethods(selected(true),'store',d([{...row,remoteBinding:{...row.remoteBinding,resource:'old-server'}}])));
+ assert.equal(presentMethods(selected(true),'store',d([row])).phase,'EXECUTION');
+ const pending=presentMethods(selected(true),'store',d([{...row,outcome:'NEEDS_APPROVAL'}],{role:'UNKNOWN'}));
  const plan={id:'plan',project:'store',round:'round-1',actions:[{id:'recover',capability:'ssh',descriptionRef:'desc',targetRef:'target',reviewRef:'review',dependsOn:[],remoteBinding:{candidate:'normal',environment:'staging',resource:'current-server'}}]};
  assert.throws(()=>proposeAccessSetup(pending,plan));
  plan.actions[0].remoteBinding={purpose:'resolve-remote-metadata',environment:'staging'};
@@ -299,7 +301,10 @@ test('a Docker isolation probe alone cannot advertise application runtime, datab
  const pending={...row,runtimeBound:true,runtimeEvidence:{isolationRef:'EV-container'}};
  assert.throws(()=>presentMethods(selected(),'store',discovery([pending])));
  pending.runtimeEvidence={isolationRef:'EV-container',applicationBootRef:'EV-boot',syntheticDependenciesRef:'EV-fixtures',outputBoundaryRef:'EV-safe-output',baselineRef:'EV-baseline',sourceBinding:row.sourceBinding};
- assert.equal(presentMethods(selected(),'store',discovery([pending])).phase,'METHOD');
+ assert.equal(presentMethods(selected(),'store',discovery([pending])).phase,'EXECUTION');
  pending.runtimeEvidence.sourceBinding={...row.sourceBinding,revision:'c'.repeat(40)};
  assert.throws(()=>presentMethods(selected(),'store',discovery([pending])));
 });
+
+test('equivalent verified routes do not require another reply',()=>{const s=presentMethods(selected(),'store',discovery([probe('native','store','round-1','VERIFIED',['files']),probe('connector','store','round-1','VERIFIED',['files'])]));assert.equal(mayExecute(s),true);assert.equal(s.method,'native');});
+test('genuine scope ambiguity remains a decision, not automatic authority',()=>{const s=presentMethods(selected(),'store',methods);assert.equal(mayExecute(s),false);assert.equal(s.phase,'METHOD');});

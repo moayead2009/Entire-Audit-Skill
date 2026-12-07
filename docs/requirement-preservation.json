@@ -5,7 +5,7 @@
     {
       "file": "references/sections-01-42.md",
       "original_sha256": "d1b30191397f8a7ca2be9d7162292bdd99e65eae0c44d0208d655aef45c18e81",
-      "current_sha256": "521a2e691f23927ad27247a3a9858dfa169643ac493b027155f604dbeb3c71e5",
+      "current_sha256": "bcb2aba8d5ee23033e096caf1f5430a7041fb6abafe8e8d36256a4b14e7ac775",
       "original_sections": 108,
       "current_sections": 108,
       "hunks": [
@@ -18,33 +18,49 @@
           "diff_sha256": "7fbb859f342f17991d5976fe6eea24e0a8df8262c46054fa16c7cdd8a06d99ef"
         },
         {
+          "original_start": 4,
+          "original_count": 0,
+          "current_start": 9,
+          "current_count": 2,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "c360414048f553f2feea903d6eeed14f594301b6cb99291aa4b2baaeac66705c"
+        },
+        {
           "original_start": 8,
           "original_count": 2,
-          "current_start": 12,
+          "current_start": 14,
           "current_count": 2,
-          "disposition": "taxonomy and report layout",
-          "diff_sha256": "785ea4141aa5c90651e804b5527b8c9e08f7132566eb986fcb7cfc29263d35ca"
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "4d0faa2b6730182b3d731c152bd46c29b1faa2a449f234830d06f37199fdbf99"
         },
         {
           "original_start": 11,
           "original_count": 2,
-          "current_start": 15,
+          "current_start": 17,
           "current_count": 2,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "9cf7716ae9aa6656227acc8dcc349e5bcbb8c3b289a81f2cac59d2f78b4b9a79"
         },
         {
+          "original_start": 82,
+          "original_count": 1,
+          "current_start": 88,
+          "current_count": 1,
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "ee449fe22043595c9454e84768483b60bdbf8a29ec76c3a08d16a25215fce36b"
+        },
+        {
           "original_start": 103,
           "original_count": 1,
-          "current_start": 107,
+          "current_start": 109,
           "current_count": 1,
-          "disposition": "taxonomy and report layout",
-          "diff_sha256": "2a081e2321e497592d24150d7d9486cef8668b0061a0c41c6ddac3207c6b9e72"
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "5550e04f78483e1059f2ddcd54ad07faed0fa5a0e9bfbf7dd465d398e9a5a74d"
         },
         {
           "original_start": 107,
           "original_count": 1,
-          "current_start": 111,
+          "current_start": 113,
           "current_count": 1,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "2d544b269065c20c9ad64bb4695278b119091b8e9db25c40d900ad2a664341ca"
@@ -52,7 +68,7 @@
         {
           "original_start": 114,
           "original_count": 2,
-          "current_start": 118,
+          "current_start": 120,
           "current_count": 2,
           "disposition": "explicitly authorized synthetic test exception",
           "diff_sha256": "e43280fa6b8635a95518addb1d750d8fd26a73cfa81ddadb0a374650a39a5a05"
@@ -60,7 +76,7 @@
         {
           "original_start": 117,
           "original_count": 1,
-          "current_start": 121,
+          "current_start": 123,
           "current_count": 1,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "e08f574179d9aae5f941f9431e557ce474e45c0d5fa5921bb45fc42d0e17f71d"
@@ -68,23 +84,31 @@
         {
           "original_start": 121,
           "original_count": 1,
-          "current_start": 125,
+          "current_start": 127,
           "current_count": 1,
           "disposition": "explicitly authorized synthetic test exception",
           "diff_sha256": "f50944003d4120a0827cbc0fb7b1aa3e030a082c1e0d6162503eab155ad4bf53"
         },
         {
+          "original_start": 143,
+          "original_count": 0,
+          "current_start": 150,
+          "current_count": 2,
+          "disposition": "Formal release certification opt-in, preserve full project re-audit and evidence",
+          "diff_sha256": "d8d6c19ebee899c3400e3f41f078930540b9e89bc85a1805b80a67416b2c2ec8"
+        },
+        {
           "original_start": 163,
-          "original_count": 3,
-          "current_start": 167,
-          "current_count": 3,
-          "disposition": "canonical gate consolidation",
-          "diff_sha256": "4316b0dd0c2c9972f7ae881e9c35fe6a74b1ea82d09beee46604a7d4bbe751b0"
+          "original_count": 4,
+          "current_start": 171,
+          "current_count": 4,
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "7521aea6d3e9887e6473476f8ef9da2638633d7a34e750a35bb40bb19e3f3c7d"
         },
         {
           "original_start": 176,
           "original_count": 3,
-          "current_start": 180,
+          "current_start": 184,
           "current_count": 3,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "b6e13876d8253d35edde34fa7d3474d9d1d6ca69efe0bc55c44274acf9a3face"
@@ -92,47 +116,159 @@
         {
           "original_start": 180,
           "original_count": 2,
-          "current_start": 184,
+          "current_start": 188,
           "current_count": 2,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "ee230af0567a789e6c339b925a173b1d3fb04d8ec24c000a6c57c1be001439e2"
         },
         {
+          "original_start": 267,
+          "original_count": 0,
+          "current_start": 276,
+          "current_count": 2,
+          "disposition": "Add explicit mandatory project checks, no original checks removed",
+          "diff_sha256": "39bcc7c89eb5206405250611d0d294b26208502ff185ffd43885f48992577e38"
+        },
+        {
+          "original_start": 280,
+          "original_count": 0,
+          "current_start": 291,
+          "current_count": 2,
+          "disposition": "Add explicit mandatory project checks, no original checks removed",
+          "diff_sha256": "fcd8f474d090e0895e2095d15b32442e6ad2219c3bd96d49b3086c9711fe8eff"
+        },
+        {
+          "original_start": 293,
+          "original_count": 0,
+          "current_start": 306,
+          "current_count": 2,
+          "disposition": "Add explicit mandatory project checks, no original checks removed",
+          "diff_sha256": "88f523a4218aea8814713760a554d43e5a2942c904755fc7d02c7c5e7846883d"
+        },
+        {
+          "original_start": 307,
+          "original_count": 0,
+          "current_start": 322,
+          "current_count": 2,
+          "disposition": "Add explicit mandatory project checks, no original checks removed",
+          "diff_sha256": "50bf538598b37f154cd157215aa5b36a06cc58964caa1694422832ca58db49d4"
+        },
+        {
+          "original_start": 347,
+          "original_count": 0,
+          "current_start": 364,
+          "current_count": 2,
+          "disposition": "Add explicit mandatory project checks, no original checks removed",
+          "diff_sha256": "98d2553b64f145ad1064a15680b9abde6db68fd241ddf200e9ba84f239fa337f"
+        },
+        {
           "original_start": 353,
           "original_count": 0,
-          "current_start": 358,
+          "current_start": 372,
           "current_count": 1,
           "disposition": "added paste-link preview coverage",
           "diff_sha256": "cd3e1714add6b759d88a81d987d13b406d268e2623ecdd7114c80ee956ed26c2"
         },
         {
+          "original_start": 391,
+          "original_count": 0,
+          "current_start": 411,
+          "current_count": 2,
+          "disposition": "Add explicit mandatory project checks, no original checks removed",
+          "diff_sha256": "43389be1726e0eda5e12f07b50bcdee5730e79bbdab4c382261889968a281623"
+        },
+        {
+          "original_start": 405,
+          "original_count": 0,
+          "current_start": 427,
+          "current_count": 2,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "123f62d5c2794f093c03679cb50b95617982da6cc8570c77f1c2813660e96872"
+        },
+        {
+          "original_start": 444,
+          "original_count": 0,
+          "current_start": 468,
+          "current_count": 2,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "123f62d5c2794f093c03679cb50b95617982da6cc8570c77f1c2813660e96872"
+        },
+        {
+          "original_start": 470,
+          "original_count": 0,
+          "current_start": 496,
+          "current_count": 2,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "123f62d5c2794f093c03679cb50b95617982da6cc8570c77f1c2813660e96872"
+        },
+        {
+          "original_start": 484,
+          "original_count": 0,
+          "current_start": 512,
+          "current_count": 2,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "123f62d5c2794f093c03679cb50b95617982da6cc8570c77f1c2813660e96872"
+        },
+        {
           "original_start": 498,
           "original_count": 0,
-          "current_start": 504,
+          "current_start": 528,
           "current_count": 1,
           "disposition": "added paste-link preview coverage",
           "diff_sha256": "aeb2dae8aa1a071a4de2928508a9473d540789201e2c5d6f0922db4a6d02cb97"
         },
         {
-          "original_start": 600,
+          "original_start": 563,
           "original_count": 0,
-          "current_start": 607,
+          "current_start": 594,
           "current_count": 2,
-          "disposition": "elective benchmarking and requirement classification",
-          "diff_sha256": "b31e5b60d1f9fd378f7ad97a7d692d2371947f6149c1a11e2ea8653571d48b82"
+          "disposition": "Add explicit mandatory project checks, no original checks removed",
+          "diff_sha256": "5b38fda5709cdc516aff0868e5020759101f280313f5f6d4eddbf644152112f6"
+        },
+        {
+          "original_start": 587,
+          "original_count": 0,
+          "current_start": 620,
+          "current_count": 2,
+          "disposition": "Add explicit mandatory project checks, no original checks removed",
+          "diff_sha256": "7f1f16183438a17d655564cc35bd8cbafd6d790ba13e3122e3de105f788ab972"
+        },
+        {
+          "original_start": 601,
+          "original_count": 1,
+          "current_start": 635,
+          "current_count": 3,
+          "disposition": "Elective competitor benchmarking; mandatory standards and requirements retained",
+          "diff_sha256": "efeb288f0e2952c616af8b4d0644d072b328cf31b2c01dee139057b94130aa6f"
         },
         {
           "original_start": 605,
           "original_count": 1,
-          "current_start": 613,
+          "current_start": 641,
           "current_count": 1,
           "disposition": "elective benchmarking and requirement classification",
           "diff_sha256": "8c31f3d6eae895251a31fe68039f0cad785c6bf5be6ce3c88a716bdef810c7ce"
         },
         {
+          "original_start": 612,
+          "original_count": 0,
+          "current_start": 649,
+          "current_count": 2,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "123f62d5c2794f093c03679cb50b95617982da6cc8570c77f1c2813660e96872"
+        },
+        {
+          "original_start": 624,
+          "original_count": 0,
+          "current_start": 663,
+          "current_count": 2,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "123f62d5c2794f093c03679cb50b95617982da6cc8570c77f1c2813660e96872"
+        },
+        {
           "original_start": 693,
           "original_count": 1,
-          "current_start": 701,
+          "current_start": 733,
           "current_count": 1,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "6d5622d2b695cc1817cab94482d8e26e9aca24c3b1e937b22117e0281e569123"
@@ -140,7 +276,7 @@
         {
           "original_start": 696,
           "original_count": 2,
-          "current_start": 704,
+          "current_start": 736,
           "current_count": 2,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "0da900672d80cd42531254b84f045563ab4dc5dc58e36d375c005bcc9346a4ec"
@@ -148,7 +284,7 @@
         {
           "original_start": 711,
           "original_count": 1,
-          "current_start": 719,
+          "current_start": 751,
           "current_count": 1,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "61e734b2d8b486e3809ebc3d9ad436911dfb3b78ba8458aad00f846ba1d061e4"
@@ -156,23 +292,31 @@
         {
           "original_start": 715,
           "original_count": 1,
-          "current_start": 723,
+          "current_start": 755,
           "current_count": 1,
           "disposition": "finding links and active/held roadmap",
           "diff_sha256": "7b25ab6610cd0dbe60b8007d66d681cb9bed893d1cae8d7382986a5241c89b5c"
         },
         {
           "original_start": 722,
+          "original_count": 2,
+          "current_start": 762,
+          "current_count": 2,
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "904d38cc20ffae57e1bd71448cb6c5e790db36b30339cadc4ac8223b16c79081"
+        },
+        {
+          "original_start": 726,
           "original_count": 1,
-          "current_start": 730,
+          "current_start": 766,
           "current_count": 1,
-          "disposition": "canonical gate consolidation",
-          "diff_sha256": "967a7e0658758f92387f3205f9a0248e4bb9708682dadb5c6bf3f59d153b17a4"
+          "disposition": "Formal release certification opt-in, preserve full project re-audit and evidence",
+          "diff_sha256": "fb65a83f81c6e555bb5268ec4fe86c55be6108be8dc23a636b35c6bcba25ca27"
         },
         {
           "original_start": 733,
           "original_count": 1,
-          "current_start": 741,
+          "current_start": 773,
           "current_count": 1,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "9a878141d8b03b90f7b8c929b0ef224242e730fefeab9a58d01d9c74b6d78c6b"
@@ -180,7 +324,7 @@
         {
           "original_start": 763,
           "original_count": 1,
-          "current_start": 771,
+          "current_start": 803,
           "current_count": 1,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "b536ca0dd098bfdb67616cad86672364d48d675d5750ae1c9f6db42f66242efe"
@@ -188,7 +332,7 @@
         {
           "original_start": 773,
           "original_count": 1,
-          "current_start": 781,
+          "current_start": 813,
           "current_count": 1,
           "disposition": "contract precedence",
           "diff_sha256": "1a7d619a427a24da8cb8a3189647172a7581c0dbc68f7f213b80e14c0d4108ad"
@@ -196,7 +340,7 @@
         {
           "original_start": 775,
           "original_count": 1,
-          "current_start": 783,
+          "current_start": 815,
           "current_count": 1,
           "disposition": "contract precedence",
           "diff_sha256": "65eddd1da3212fb49b305596ae8a6bf9528c0c149ee192b4b1870865abd1a4d4"
@@ -204,7 +348,7 @@
         {
           "original_start": 819,
           "original_count": 1,
-          "current_start": 827,
+          "current_start": 859,
           "current_count": 1,
           "disposition": "finding links and active/held roadmap",
           "diff_sha256": "a7605b8e00c3b5667071ab5b07282bd643da729cd5b8ca7035f6ee08bd92e5d9"
@@ -212,7 +356,7 @@
         {
           "original_start": 822,
           "original_count": 1,
-          "current_start": 830,
+          "current_start": 862,
           "current_count": 1,
           "disposition": "explicitly authorized synthetic test exception",
           "diff_sha256": "bdacbd0796a03721a4f96b5e4fc48f0dcb7c0474e7cf2da1c2cb4484d27bd29f"
@@ -220,7 +364,7 @@
         {
           "original_start": 824,
           "original_count": 1,
-          "current_start": 832,
+          "current_start": 864,
           "current_count": 1,
           "disposition": "explicitly authorized synthetic test exception",
           "diff_sha256": "89ec66a04e8e7f0c1bed5c32a184a8ea76ce2375a06a687982cda6c16746665a"
@@ -228,23 +372,31 @@
         {
           "original_start": 826,
           "original_count": 1,
-          "current_start": 834,
+          "current_start": 866,
           "current_count": 1,
           "disposition": "explicitly authorized synthetic test exception",
           "diff_sha256": "4d0aed791de2ce5b813d1b57c7829598efd81d766ddaa7daec490eee4af9825c"
         },
         {
-          "original_start": 847,
-          "original_count": 1,
-          "current_start": 855,
-          "current_count": 1,
-          "disposition": "canonical gate consolidation",
-          "diff_sha256": "80fd48363287860bff10b41a3c7aaff215012adccda4cfea32cf64afb43d9aea"
+          "original_start": 835,
+          "original_count": 0,
+          "current_start": 876,
+          "current_count": 2,
+          "disposition": "Formal release certification opt-in, preserve full project re-audit and evidence",
+          "diff_sha256": "993085dde36206c71ed418da6f6c9bc76c5e0e36563696e5a0ab2ea0cda5db8d"
+        },
+        {
+          "original_start": 846,
+          "original_count": 2,
+          "current_start": 888,
+          "current_count": 2,
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "f5ec9fb12deb1ed8567c5fb93285a2e75203f8fa169ed345f25697bd7490fd57"
         },
         {
           "original_start": 850,
           "original_count": 2,
-          "current_start": 858,
+          "current_start": 892,
           "current_count": 2,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "b05d3bce91c9ea1c46e7be0af0b0910b4eb0936a906e68428c0d75588b98b5a1"
@@ -252,7 +404,7 @@
         {
           "original_start": 853,
           "original_count": 2,
-          "current_start": 861,
+          "current_start": 895,
           "current_count": 2,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "f5813cda86aebbc02fb1a00cc05ece0f68f2b62aa3d7ac0993920364dbcdeb19"
@@ -260,7 +412,7 @@
         {
           "original_start": 1014,
           "original_count": 1,
-          "current_start": 1022,
+          "current_start": 1056,
           "current_count": 1,
           "disposition": "added paste-link preview coverage",
           "diff_sha256": "90f8ebf8d65acb0a3d246232fdf8aacaa18ecf6e25d48e2532daae1c07d0b789"
@@ -268,7 +420,7 @@
         {
           "original_start": 1066,
           "original_count": 0,
-          "current_start": 1075,
+          "current_start": 1109,
           "current_count": 2,
           "disposition": "elective benchmarking and requirement classification",
           "diff_sha256": "3d2e4a03344b0693cc1a8eb1dfc10e28d8bee8726f796c4e10c4c2f52ce2116b"
@@ -276,7 +428,7 @@
         {
           "original_start": 1085,
           "original_count": 1,
-          "current_start": 1095,
+          "current_start": 1129,
           "current_count": 1,
           "disposition": "canonical gate consolidation",
           "diff_sha256": "8d96e5b6363312a55898348f8843b33840eeb82a5506ad9211a503e83b23e34c"
@@ -284,15 +436,15 @@
         {
           "original_start": 1116,
           "original_count": 2,
-          "current_start": 1126,
+          "current_start": 1160,
           "current_count": 2,
-          "disposition": "taxonomy and report layout",
-          "diff_sha256": "8c60f883bf6570f95135c6fd37032d9f20cf4ee78d6f703356272481ead2f51d"
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "9a2256e0e7218d51d0bc0b26cfca888ae6e8566341d2207a533c8b01c75e993b"
         },
         {
           "original_start": 1120,
           "original_count": 1,
-          "current_start": 1130,
+          "current_start": 1164,
           "current_count": 1,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "d66f3a721f5699f6af1ec4f225eced62029ac5fd9337a119db998406b9a6f7cc"
@@ -300,7 +452,7 @@
         {
           "original_start": 1125,
           "original_count": 1,
-          "current_start": 1135,
+          "current_start": 1169,
           "current_count": 1,
           "disposition": "finding links and active/held roadmap",
           "diff_sha256": "f584b96ce4220e00c110758720d7eb270a37c378269bcca4db02670ce99aedb0"
@@ -308,15 +460,23 @@
         {
           "original_start": 1127,
           "original_count": 1,
-          "current_start": 1137,
+          "current_start": 1171,
           "current_count": 1,
           "disposition": "finding links and active/held roadmap",
           "diff_sha256": "5e6c60619978c1cba9bc3d303ac5c6bd137aefc2e4a05ec79a6cda42a7f12aca"
         },
         {
+          "original_start": 1132,
+          "original_count": 1,
+          "current_start": 1176,
+          "current_count": 1,
+          "disposition": "Formal release certification opt-in, preserve full project re-audit and evidence",
+          "diff_sha256": "31f8f37899bdf7ea8ccd5fd8fe67d31e8370739047c10263f9d0e9aedac79a2e"
+        },
+        {
           "original_start": 1134,
           "original_count": 1,
-          "current_start": 1144,
+          "current_start": 1178,
           "current_count": 1,
           "disposition": "canonical gate consolidation",
           "diff_sha256": "d30b7fc6b501769477bf816bc754b4fa9d2fecceb9883560cc3c3e74affcd0b1"
@@ -324,7 +484,7 @@
         {
           "original_start": 1141,
           "original_count": 1,
-          "current_start": 1151,
+          "current_start": 1185,
           "current_count": 1,
           "disposition": "taxonomy and report layout",
           "diff_sha256": "419fdd4c7b7abc9963c4f41a1e264f078bfc9a5ce2cb6ab08d66353c6cc0d78a"
@@ -332,17 +492,17 @@
         {
           "original_start": 1155,
           "original_count": 1,
-          "current_start": 1165,
+          "current_start": 1199,
           "current_count": 1,
-          "disposition": "taxonomy and report layout",
-          "diff_sha256": "3ddeac7d02b9c33f14941febfd6a639c3be90c9ceee66db43a6feb96646357c9"
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "1af8c95d6e978d4b1e5dff8e3b01470019f140321b1597bc39eeff7db3d7dd30"
         }
       ]
     },
     {
       "file": "references/sections-43-70.md",
       "original_sha256": "9c16260eac386c68ab8e588bbdd6bc3e6b6e1df9cd41357817b6042448cd1d50",
-      "current_sha256": "d4d027a121b28adc848d0ff5cf105d2c5756d60f01e757ab697c54c7bae24579",
+      "current_sha256": "07b2f14486257400cc70b365c7d5ec6d94f53f6985082b815b3df8db75e80e5b",
       "original_sections": 56,
       "current_sections": 56,
       "hunks": [
@@ -350,14 +510,14 @@
           "original_start": 3,
           "original_count": 8,
           "current_start": 3,
-          "current_count": 5,
-          "disposition": "contract precedence and report layout",
-          "diff_sha256": "d36764348cf5a3f8047f0a87355f8d586d0d4e7f95a83499277e716c1146150a"
+          "current_count": 7,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "b0b35cf0a7ef202e4c55f8cef305d6633a88735caaaf3d6be8a7bc63b675d62b"
         },
         {
           "original_start": 14,
           "original_count": 1,
-          "current_start": 11,
+          "current_start": 13,
           "current_count": 1,
           "disposition": "contract precedence and report layout",
           "diff_sha256": "c454a72844fcc66ceca9cb315c810dd28e9f65611b5f57f6a77cf705eb937174"
@@ -365,55 +525,127 @@
         {
           "original_start": 29,
           "original_count": 1,
-          "current_start": 26,
+          "current_start": 28,
           "current_count": 1,
           "disposition": "finding links and active/held roadmap",
           "diff_sha256": "a41e6e4e131abf9693a660b7af9ad19581488a1a12a6731584502d11c3f14cdf"
         },
         {
+          "original_start": 43,
+          "original_count": 0,
+          "current_start": 43,
+          "current_count": 2,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "d8a7a732f86b24172eb745a52f089045fad345669a8227c34578d75581ff8938"
+        },
+        {
           "original_start": 117,
           "original_count": 1,
-          "current_start": 114,
+          "current_start": 118,
           "current_count": 1,
           "disposition": "contract precedence and report layout",
           "diff_sha256": "f4a83df49932c567227afaa2d9c961836a8b53b1d196675fbad9627b36ff6eba"
         },
         {
+          "original_start": 123,
+          "original_count": 0,
+          "current_start": 125,
+          "current_count": 2,
+          "disposition": "Assess test gaps and execute safe applicable tests; no mandatory external tooling",
+          "diff_sha256": "d4450ee5cdfc6e9b56516b402ea14e01b3d3bfef7675b6ef5f6f63d4c1cec5da"
+        },
+        {
           "original_start": 155,
           "original_count": 1,
-          "current_start": 152,
+          "current_start": 158,
           "current_count": 1,
-          "disposition": "contract precedence and report layout",
-          "diff_sha256": "cf1981cafde770c88f5862c0b0b6d0cf2a27ad7378b3271603c839e35f132652"
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "ba6df84d5b641622aeae5995760b296415fdac15caa625d3a6366bf78a8e17cd"
         },
         {
           "original_start": 180,
           "original_count": 4,
-          "current_start": 177,
+          "current_start": 183,
           "current_count": 1,
           "disposition": "contract precedence and report layout",
           "diff_sha256": "34e6f0ea56eb8a8ebaad584a03840fc17c66f63b8b73ebbd0fb2fc04606dc873"
         },
         {
+          "original_start": 284,
+          "original_count": 0,
+          "current_start": 285,
+          "current_count": 2,
+          "disposition": "Assess test gaps and execute safe applicable tests; no mandatory external tooling",
+          "diff_sha256": "09dff55a9274b39ef7eb359f48e1b023c7df799129f61e59b8fbd8c2027b614e"
+        },
+        {
           "original_start": 430,
           "original_count": 2,
-          "current_start": 424,
+          "current_start": 432,
           "current_count": 2,
-          "disposition": "contract precedence and report layout",
-          "diff_sha256": "77ee5a6a40baa363a7e386c297bf5ceba92200544d8a8a03145ddec9ae9d0469"
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "18f216151f1c051a52f8cca637e46afe282637779be447015a21862a6e027fc1"
+        },
+        {
+          "original_start": 452,
+          "original_count": 0,
+          "current_start": 455,
+          "current_count": 2,
+          "disposition": "Formal release certification opt-in, preserve full project re-audit and evidence",
+          "diff_sha256": "1809a9fc6a87c393267106453c89df069f9b0d2faeb783ea4676a31e0667c3e7"
+        },
+        {
+          "original_start": 483,
+          "original_count": 1,
+          "current_start": 487,
+          "current_count": 1,
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "385ec1c36fa091648c00946871f7184ca97c3bc8e24f65380163ce85cb2a5fe4"
+        },
+        {
+          "original_start": 487,
+          "original_count": 1,
+          "current_start": 491,
+          "current_count": 1,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "5ecd99201ad5e39a9576bf05cd35ce476876ed58b9d3421ea34d5573b8193da0"
         },
         {
           "original_start": 493,
           "original_count": 24,
-          "current_start": 487,
+          "current_start": 497,
           "current_count": 1,
           "disposition": "canonical gate consolidation",
           "diff_sha256": "bad20bfd419a36a87a3d0bc8d57e434302749e687581837fa69b2e4604fd8ab2"
         },
         {
+          "original_start": 524,
+          "original_count": 1,
+          "current_start": 505,
+          "current_count": 1,
+          "disposition": "Read-only audit of regression gaps; changes require explicit remediation authorization",
+          "diff_sha256": "4c2ef39abfd88b804654d7b04f8c0e021efbb26db18b7c7dd47570c951aaa2cc"
+        },
+        {
+          "original_start": 528,
+          "original_count": 1,
+          "current_start": 509,
+          "current_count": 1,
+          "disposition": "Read-only audit of regression gaps; changes require explicit remediation authorization",
+          "diff_sha256": "e7c97758f252e7a709aebeba0930c902dd502d6f4e2b675749bcd98b7862f119"
+        },
+        {
+          "original_start": 542,
+          "original_count": 0,
+          "current_start": 524,
+          "current_count": 2,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "be6dcfa604c51b3bda537eb7cc4b6f269c137028eda79be15bf8d3528cbfaa56"
+        },
+        {
           "original_start": 594,
           "original_count": 1,
-          "current_start": 565,
+          "current_start": 577,
           "current_count": 1,
           "disposition": "contract precedence and report layout",
           "diff_sha256": "5349e010ec21ae528497c14ae73f46998556dc1e100c81366200e2750d65be07"
@@ -421,7 +653,7 @@
         {
           "original_start": 614,
           "original_count": 4,
-          "current_start": 585,
+          "current_start": 597,
           "current_count": 2,
           "disposition": "contract precedence and report layout",
           "diff_sha256": "a1db14f9dc10f17508f1d71221e73855319faeb7e70a2e5b2e9de1a1887657b5"
@@ -429,7 +661,7 @@
         {
           "original_start": 772,
           "original_count": 1,
-          "current_start": 741,
+          "current_start": 753,
           "current_count": 1,
           "disposition": "contract precedence and report layout",
           "diff_sha256": "f4a83df49932c567227afaa2d9c961836a8b53b1d196675fbad9627b36ff6eba"
@@ -437,23 +669,55 @@
         {
           "original_start": 1189,
           "original_count": 1,
-          "current_start": 1158,
+          "current_start": 1170,
           "current_count": 1,
-          "disposition": "contract precedence and report layout",
-          "diff_sha256": "ab65bd46e3ee302caa6070064eeb16273ff8eb83c6f1378229c8582536039e81"
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "a275c211a94abb5ddca80da1854d50c29446321d1fcd966a6ff31ba7b338843a"
+        },
+        {
+          "original_start": 1228,
+          "original_count": 0,
+          "current_start": 1210,
+          "current_count": 2,
+          "disposition": "Formal release certification opt-in, preserve full project re-audit and evidence",
+          "diff_sha256": "f2b8ff127644ff1fa79d77fa27fda00f3e97c0baeb9f1bd424e2f4fed9c609b1"
+        },
+        {
+          "original_start": 1261,
+          "original_count": 1,
+          "current_start": 1244,
+          "current_count": 1,
+          "disposition": "Canonical gate or report reconciliation, stricter evidence and unchanged enum/ID obligations",
+          "diff_sha256": "48154a35ba40add525d4ab14b1925d396205370e3771335d2b20791733dcba4a"
+        },
+        {
+          "original_start": 1281,
+          "original_count": 1,
+          "current_start": 1264,
+          "current_count": 1,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "684c5d333497805a2c30b1cd9137489ddc2cd4d9b408364374759d80e26dfa7b"
         },
         {
           "original_start": 1288,
           "original_count": 16,
-          "current_start": 1257,
+          "current_start": 1271,
           "current_count": 1,
           "disposition": "canonical gate consolidation",
           "diff_sha256": "9d982d16ed5811a02f600cf7e65d027fe17878a0a2c5746326cfee46e8cc3fe5"
         },
         {
+          "original_start": 1329,
+          "original_count": 0,
+          "current_start": 1298,
+          "current_count": 2,
+          "disposition": "Scope clarification, existing project checks retained",
+          "diff_sha256": "33add67b134d2e68d16fba5bbeb3a0da10850020a4a4c4966076d0132ec328a2"
+        },
+        {
           "original_start": 1416,
           "original_count": 5,
-          "current_start": 1370,
+          "current_start": 1386,
           "current_count": 1,
           "disposition": "contract precedence and report layout",
           "diff_sha256": "7a893c91348c6b63bee6c482e9e74b53674b5c0cc3593835c52de11a0555eb17"
