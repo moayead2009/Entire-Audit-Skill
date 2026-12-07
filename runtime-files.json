@@ -106,6 +106,7 @@
   "schemas/finding.schema.json",
   "schemas/inventory.schema.json",
   "schemas/suggestion.schema.json",
+  "scripts/audit-runner.mjs",
   "scripts/discover-remote.mjs",
   "scripts/inventory-reconcile.mjs",
   "scripts/ledger-schema.mjs",

@@ -28,47 +28,47 @@
     "file": "references/OPERATING-RULES.md",
     "heading": "Continuous full-file audit",
     "start": 35,
-    "end": 38,
-    "sha256": "7859d2a6a136bc0dce7f4e6e58e824b8ca46d21f03151c33d136a23531b6ea17"
+    "end": 39,
+    "sha256": "97f2934eff27136fa798a41f241d5ebd4bb7c089e23e7f69be79b206aa25bbc8"
   },
   {
     "id": "CONTROL-OPERATING-RULES-05",
     "file": "references/OPERATING-RULES.md",
     "heading": "Checkpoints, inventory, execution limits",
-    "start": 39,
-    "end": 45,
+    "start": 40,
+    "end": 46,
     "sha256": "efb7663d2138a9428a93484aed5540f2f75f085477e2999b065b47e1b5177879"
   },
   {
     "id": "CONTROL-OPERATING-RULES-06",
     "file": "references/OPERATING-RULES.md",
     "heading": "Canonical gates (single authoritative contract)",
-    "start": 46,
-    "end": 52,
+    "start": 47,
+    "end": 53,
     "sha256": "bb5555ba75dfb90a7753e76e35ba3cddde54000c928f9d59f38453316374d8a7"
   },
   {
     "id": "CONTROL-OPERATING-RULES-07",
     "file": "references/OPERATING-RULES.md",
     "heading": "Report and approval",
-    "start": 53,
-    "end": 55,
+    "start": 54,
+    "end": 56,
     "sha256": "2b51b1b4d31064108feaa5dbd08dbf46b9f928e79c5d6370c0bf0fd98740152d"
   },
   {
     "id": "CONTROL-OPERATING-RULES-08",
     "file": "references/OPERATING-RULES.md",
     "heading": "Mandatory startup selection, optional portability and progress",
-    "start": 56,
-    "end": 63,
+    "start": 57,
+    "end": 64,
     "sha256": "ed74f155f32b3e14b577f4cd1331aa74e69d266206221bda47fd9278c7294233"
   },
   {
     "id": "CONTROL-OPERATING-RULES-09",
     "file": "references/OPERATING-RULES.md",
     "heading": "Enforced security boundaries (mandatory; no instructions-only substitute)",
-    "start": 64,
-    "end": 72,
+    "start": 65,
+    "end": 73,
     "sha256": "6bdc438454dd6f56a693a88b19ef1f06e75df661dcce9190491e53b610bb809e"
   },
   {
@@ -76,103 +76,103 @@
     "file": "references/REPORT-FORMAT.md",
     "heading": "Markdown report contract",
     "start": 1,
-    "end": 4,
-    "sha256": "27140a7f30fd180032d85e1d81e5392032a63a86a27ead443fa02e1dc3a52340"
+    "end": 6,
+    "sha256": "93f7570d256daf017efe65c357b9f769990b12cba55ad88fe59b0055f08c1756"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-02",
     "file": "references/REPORT-FORMAT.md",
     "heading": "1. Executive summary",
-    "start": 5,
-    "end": 13,
+    "start": 7,
+    "end": 15,
     "sha256": "0bcbeccfa21cc240497b99548f35fdcb3fdc57edb1c70b77fb127f5740d005ee"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-03",
     "file": "references/REPORT-FORMAT.md",
     "heading": "2. Audit statistics",
-    "start": 14,
-    "end": 17,
+    "start": 16,
+    "end": 19,
     "sha256": "38d4904cb6beb329db647783d8a4272a817ecd03f77981730b1f46dd0a6da72f"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-04",
     "file": "references/REPORT-FORMAT.md",
     "heading": "3. Launch readiness",
-    "start": 18,
-    "end": 22,
+    "start": 20,
+    "end": 24,
     "sha256": "cb21453ec8099d58518ee0946482edd61a6495bbc2de458d6859f5952c85610c"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-05",
     "file": "references/REPORT-FORMAT.md",
     "heading": "4. Audit category breakdown",
-    "start": 23,
-    "end": 26,
+    "start": 25,
+    "end": 28,
     "sha256": "15dd6cc63a895455f3aa6ecc22004e63b945976e3efe0c991765cbc7918f868e"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-06",
     "file": "references/REPORT-FORMAT.md",
     "heading": "5–8. Findings by severity",
-    "start": 27,
-    "end": 31,
+    "start": 29,
+    "end": 33,
     "sha256": "4e0483553d3ff6e958e2af49c5744dfc72ad0f47bf20f74730369a3c2c7eccf9"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-07",
     "file": "references/REPORT-FORMAT.md",
     "heading": "9–12. Focus views",
-    "start": 32,
-    "end": 37,
+    "start": 34,
+    "end": 39,
     "sha256": "5169d4ad9fda3bcb5afdbd587e0a3a0c57daaf726fce034dd01b8e320dce4e6f"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-08",
     "file": "references/REPORT-FORMAT.md",
     "heading": "13. Optional feature suggestions",
-    "start": 38,
-    "end": 41,
+    "start": 40,
+    "end": 43,
     "sha256": "f5e76bf3869ab03ccdad7120198931286248576397558be11e118ab8c9c972d2"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-09",
     "file": "references/REPORT-FORMAT.md",
     "heading": "14. Blocked / unverified / owner decisions",
-    "start": 42,
-    "end": 45,
+    "start": 44,
+    "end": 47,
     "sha256": "7fb649e48e1829ee3695161d348022a78dea5db9f651a3e9ef3bc50cce4d21f2"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-10",
     "file": "references/REPORT-FORMAT.md",
     "heading": "15. Post-launch backlog",
-    "start": 46,
-    "end": 49,
+    "start": 48,
+    "end": 51,
     "sha256": "213a837424024ce349012bf40251d0498fd6fe4876b3dcaf9baf488f74d086e0"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-11",
     "file": "references/REPORT-FORMAT.md",
     "heading": "16. Implementation roadmap",
-    "start": 50,
-    "end": 53,
+    "start": 52,
+    "end": 55,
     "sha256": "c164c209b22d2e664f90231ee63586ba2dda5ece6b9163fe9232d1bbd1f69a8c"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-12",
     "file": "references/REPORT-FORMAT.md",
     "heading": "17. Next task",
-    "start": 54,
-    "end": 57,
+    "start": 56,
+    "end": 59,
     "sha256": "e067d5ac53552531a7264ee2e4b814d08c49e9f1a7bcacb6d1c353e6a4784e9d"
   },
   {
     "id": "CONTROL-REPORT-FORMAT-13",
     "file": "references/REPORT-FORMAT.md",
     "heading": "18. Evidence and limitations",
-    "start": 58,
-    "end": 60,
+    "start": 60,
+    "end": 62,
     "sha256": "1037557c4d79809b6b4a77ae07abe6890913c30921dd4d318c64948c16ef1fab"
   },
   {
@@ -269,7 +269,7 @@
     "heading": "Question 1 — Mandatory project selection for a bare skill link",
     "start": 68,
     "end": 83,
-    "sha256": "3b579ec0264732522d8701a0ac15631a7a868a07d6f4d2f67346f8e5a20ae4f0"
+    "sha256": "4b9fe326b75dce425963e0b7f0c6457a960147a0a7d949131315bf0dba845c1c"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-13",
@@ -277,7 +277,7 @@
     "heading": "Question 2 — Conditional execution-method decision (automatic by default)",
     "start": 84,
     "end": 143,
-    "sha256": "440ef54101e93b5f4f91aa19efb9d54f1cdbc85ed007a03f40cce5b640676714"
+    "sha256": "889142a868ec4cd4749b4a0bfa6fe6242f59be898629e457a71c3b198c7391ce"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-14",
@@ -285,46 +285,46 @@
     "heading": "Optional cross-system recovery (default OFF)",
     "start": 144,
     "end": 151,
-    "sha256": "2b5a5a820585fb51ea022d0ceb9f4cf16d49596c53ff3fbf30f98c8289b3f7ac"
+    "sha256": "fa0d8d6cd0921fad35a9f32f8787eecc120f8b0382615a99833335da7426fa87"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-15",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Execution — Mandatory evidence-backed progress",
     "start": 152,
-    "end": 174,
-    "sha256": "37d0fcea900397a76101788ad590d3c7945960c463e6fc1fc10523877fd417ca"
+    "end": 182,
+    "sha256": "95eb2c27856a4b64e69725b2e0e72a7bac76a89251fede041f21e3ab2b222eda"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-16",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Verified security preflight and scoped execution",
-    "start": 175,
-    "end": 197,
+    "start": 183,
+    "end": 205,
     "sha256": "6d5918746702e59e6aeb33ee42fcf539efa9155fe6da2f7ce113167fadf55f0a"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-17",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Executable local static preparation route",
-    "start": 198,
-    "end": 201,
+    "start": 206,
+    "end": 209,
     "sha256": "ab1676796deacf2abcc09885557f960f0c1d64fb2a6d1b810b7a5f9abd9e5fe6"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-18",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Authoritative source-selection gate (mandatory before source setup or method selection)",
-    "start": 202,
-    "end": 211,
-    "sha256": "11e66cf007722ea14fc91730a097009e2f77d6bbe5647e7268dadd7de8ed388b"
+    "start": 210,
+    "end": 219,
+    "sha256": "25d64e6b8d761e00b8faa9b078834c58ce6341b12aa9a2028aa6afff9bd600eb"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-19",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Project-associated remote environment and runtime recovery gate (remote only on explicit infrastructure opt-in)",
-    "start": 212,
-    "end": 224,
+    "start": 220,
+    "end": 232,
     "sha256": "cefcd9deda3ebea601d9bfb3d15c017407f98556ae7c096b09172b64cf2db984"
   },
   {

@@ -1,5 +1,7 @@
 # Markdown report contract
 
+Before a terminal report, apply the continuation gate in [EXECUTION-PROTOCOL.md](EXECUTION-PROTOCOL.md). While safe required work remains, emit progress and continue; no completed report is authorized until independently reconciled coverage and the current checkpoint pass the gate. On a genuine interruption, identify the actual cause, remaining work and verified resume state. A formatted report or completed source inventory does not itself satisfy Gate A.
+
 Render in the conversation, using Markdown headings and tables (not raw HTML, not an obligatory file). Preserve all findings and canonical IDs; use repeated tables by priority if long. Escape vertical bars, keep cells concise, reference private evidence IDs rather than exposing sensitive data. Never invent counts, pass states or examples in a real report.
 
 ## 1. Executive summary

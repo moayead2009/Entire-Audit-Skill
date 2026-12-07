@@ -51,6 +51,8 @@ Entire Audit is built to prevent that:
 
 ## Start with just a link
 
+**Continuation reliability:** The skill now defines a pre-terminal work gate and includes a dependency-free [execution controller](scripts/audit-runner.mjs) for hosts with a trusted adapter. It rejects premature completion, checkpoints each batch and dispatches pending work. Ordinary chat uses the same instruction-level fallback; pasting a link alone cannot force a chat platform to continue or create a background process. Native end-to-end agent enforcement is not claimed without integration testing.
+
 1. Paste the skill link. Select an actually discoverable project (or provide an exact project locator). Optional history search is off until requested.
 2. The AI verifies the authoritative source and safe existing access, automatically selects the clear highest-coverage route, and starts. Ask only for genuine ambiguity, no usable access, or separate required setup authorization. Do not probe servers, SSH or production by default.
 3. Review actual progress and the complete 18-section report. Local checkpoints are automatic where supported; portable export is opt-in only on request.

@@ -96,25 +96,25 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-OPERATING-RULES-01 | [Operating rules: authority, execution and readiness](OPERATING-RULES.md) | 1–4 |
 | CONTROL-OPERATING-RULES-02 | [Authority and safe audit execution](OPERATING-RULES.md) | 5–15 |
 | CONTROL-OPERATING-RULES-03 | [Configuration (defaults)](OPERATING-RULES.md) | 16–34 |
-| CONTROL-OPERATING-RULES-04 | [Continuous full-file audit](OPERATING-RULES.md) | 35–38 |
-| CONTROL-OPERATING-RULES-05 | [Checkpoints, inventory, execution limits](OPERATING-RULES.md) | 39–45 |
-| CONTROL-OPERATING-RULES-06 | [Canonical gates (single authoritative contract)](OPERATING-RULES.md) | 46–52 |
-| CONTROL-OPERATING-RULES-07 | [Report and approval](OPERATING-RULES.md) | 53–55 |
-| CONTROL-OPERATING-RULES-08 | [Mandatory startup selection, optional portability and progress](OPERATING-RULES.md) | 56–63 |
-| CONTROL-OPERATING-RULES-09 | [Enforced security boundaries (mandatory; no instructions-only substitute)](OPERATING-RULES.md) | 64–72 |
-| CONTROL-REPORT-FORMAT-01 | [Markdown report contract](REPORT-FORMAT.md) | 1–4 |
-| CONTROL-REPORT-FORMAT-02 | [1. Executive summary](REPORT-FORMAT.md) | 5–13 |
-| CONTROL-REPORT-FORMAT-03 | [2. Audit statistics](REPORT-FORMAT.md) | 14–17 |
-| CONTROL-REPORT-FORMAT-04 | [3. Launch readiness](REPORT-FORMAT.md) | 18–22 |
-| CONTROL-REPORT-FORMAT-05 | [4. Audit category breakdown](REPORT-FORMAT.md) | 23–26 |
-| CONTROL-REPORT-FORMAT-06 | [5–8. Findings by severity](REPORT-FORMAT.md) | 27–31 |
-| CONTROL-REPORT-FORMAT-07 | [9–12. Focus views](REPORT-FORMAT.md) | 32–37 |
-| CONTROL-REPORT-FORMAT-08 | [13. Optional feature suggestions](REPORT-FORMAT.md) | 38–41 |
-| CONTROL-REPORT-FORMAT-09 | [14. Blocked / unverified / owner decisions](REPORT-FORMAT.md) | 42–45 |
-| CONTROL-REPORT-FORMAT-10 | [15. Post-launch backlog](REPORT-FORMAT.md) | 46–49 |
-| CONTROL-REPORT-FORMAT-11 | [16. Implementation roadmap](REPORT-FORMAT.md) | 50–53 |
-| CONTROL-REPORT-FORMAT-12 | [17. Next task](REPORT-FORMAT.md) | 54–57 |
-| CONTROL-REPORT-FORMAT-13 | [18. Evidence and limitations](REPORT-FORMAT.md) | 58–60 |
+| CONTROL-OPERATING-RULES-04 | [Continuous full-file audit](OPERATING-RULES.md) | 35–39 |
+| CONTROL-OPERATING-RULES-05 | [Checkpoints, inventory, execution limits](OPERATING-RULES.md) | 40–46 |
+| CONTROL-OPERATING-RULES-06 | [Canonical gates (single authoritative contract)](OPERATING-RULES.md) | 47–53 |
+| CONTROL-OPERATING-RULES-07 | [Report and approval](OPERATING-RULES.md) | 54–56 |
+| CONTROL-OPERATING-RULES-08 | [Mandatory startup selection, optional portability and progress](OPERATING-RULES.md) | 57–64 |
+| CONTROL-OPERATING-RULES-09 | [Enforced security boundaries (mandatory; no instructions-only substitute)](OPERATING-RULES.md) | 65–73 |
+| CONTROL-REPORT-FORMAT-01 | [Markdown report contract](REPORT-FORMAT.md) | 1–6 |
+| CONTROL-REPORT-FORMAT-02 | [1. Executive summary](REPORT-FORMAT.md) | 7–15 |
+| CONTROL-REPORT-FORMAT-03 | [2. Audit statistics](REPORT-FORMAT.md) | 16–19 |
+| CONTROL-REPORT-FORMAT-04 | [3. Launch readiness](REPORT-FORMAT.md) | 20–24 |
+| CONTROL-REPORT-FORMAT-05 | [4. Audit category breakdown](REPORT-FORMAT.md) | 25–28 |
+| CONTROL-REPORT-FORMAT-06 | [5–8. Findings by severity](REPORT-FORMAT.md) | 29–33 |
+| CONTROL-REPORT-FORMAT-07 | [9–12. Focus views](REPORT-FORMAT.md) | 34–39 |
+| CONTROL-REPORT-FORMAT-08 | [13. Optional feature suggestions](REPORT-FORMAT.md) | 40–43 |
+| CONTROL-REPORT-FORMAT-09 | [14. Blocked / unverified / owner decisions](REPORT-FORMAT.md) | 44–47 |
+| CONTROL-REPORT-FORMAT-10 | [15. Post-launch backlog](REPORT-FORMAT.md) | 48–51 |
+| CONTROL-REPORT-FORMAT-11 | [16. Implementation roadmap](REPORT-FORMAT.md) | 52–55 |
+| CONTROL-REPORT-FORMAT-12 | [17. Next task](REPORT-FORMAT.md) | 56–59 |
+| CONTROL-REPORT-FORMAT-13 | [18. Evidence and limitations](REPORT-FORMAT.md) | 60–62 |
 | CONTROL-EXECUTION-PROTOCOL-01 | [Execution protocol — mandatory operational controls](EXECUTION-PROTOCOL.md) | 1–5 |
 | CONTROL-EXECUTION-PROTOCOL-02 | [Pre-execution gate](EXECUTION-PROTOCOL.md) | 6–18 |
 | CONTROL-EXECUTION-PROTOCOL-03 | [Auditor self-protection](EXECUTION-PROTOCOL.md) | 19–21 |
@@ -129,11 +129,11 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-EXECUTION-PROTOCOL-12 | [Question 1 — Mandatory project selection for a bare skill link](EXECUTION-PROTOCOL.md) | 68–83 |
 | CONTROL-EXECUTION-PROTOCOL-13 | [Question 2 — Conditional execution-method decision (automatic by default)](EXECUTION-PROTOCOL.md) | 84–143 |
 | CONTROL-EXECUTION-PROTOCOL-14 | [Optional cross-system recovery (default OFF)](EXECUTION-PROTOCOL.md) | 144–151 |
-| CONTROL-EXECUTION-PROTOCOL-15 | [Execution — Mandatory evidence-backed progress](EXECUTION-PROTOCOL.md) | 152–174 |
-| CONTROL-EXECUTION-PROTOCOL-16 | [Verified security preflight and scoped execution](EXECUTION-PROTOCOL.md) | 175–197 |
-| CONTROL-EXECUTION-PROTOCOL-17 | [Executable local static preparation route](EXECUTION-PROTOCOL.md) | 198–201 |
-| CONTROL-EXECUTION-PROTOCOL-18 | [Authoritative source-selection gate (mandatory before source setup or method selection)](EXECUTION-PROTOCOL.md) | 202–211 |
-| CONTROL-EXECUTION-PROTOCOL-19 | [Project-associated remote environment and runtime recovery gate (remote only on explicit infrastructure opt-in)](EXECUTION-PROTOCOL.md) | 212–224 |
+| CONTROL-EXECUTION-PROTOCOL-15 | [Execution — Mandatory evidence-backed progress](EXECUTION-PROTOCOL.md) | 152–182 |
+| CONTROL-EXECUTION-PROTOCOL-16 | [Verified security preflight and scoped execution](EXECUTION-PROTOCOL.md) | 183–205 |
+| CONTROL-EXECUTION-PROTOCOL-17 | [Executable local static preparation route](EXECUTION-PROTOCOL.md) | 206–209 |
+| CONTROL-EXECUTION-PROTOCOL-18 | [Authoritative source-selection gate (mandatory before source setup or method selection)](EXECUTION-PROTOCOL.md) | 210–219 |
+| CONTROL-EXECUTION-PROTOCOL-19 | [Project-associated remote environment and runtime recovery gate (remote only on explicit infrastructure opt-in)](EXECUTION-PROTOCOL.md) | 220–232 |
 | CONTROL-DESIGN-AND-PRODUCT-01 | [Design quality and product opportunities](DESIGN-AND-PRODUCT.md) | 1–4 |
 | CONTROL-DESIGN-AND-PRODUCT-02 | [Visual design and usability (mandatory)](DESIGN-AND-PRODUCT.md) | 5–8 |
 | CONTROL-DESIGN-AND-PRODUCT-03 | [Complete interactive-element and form audit (mandatory)](DESIGN-AND-PRODUCT.md) | 9–11 |

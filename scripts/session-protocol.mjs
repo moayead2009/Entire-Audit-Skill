@@ -59,3 +59,5 @@ export function auditProgress(ledger, inventoryReconciled=false) {
     inventory_reconciled:inventoryReconciled===true
   };
 }
+
+export {freezePlan,continuationDecision,runAudit} from './audit-runner.mjs';

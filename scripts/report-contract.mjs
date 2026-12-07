@@ -1,3 +1,4 @@
+import {continuationDecision} from './audit-runner.mjs';
 import assert from 'node:assert/strict';
 export const reportTitles=['Executive summary','Audit statistics','Launch readiness','Audit category breakdown','Critical P0','High P1','Medium P2','Low P3','Style/UI/UX','General improvements','Missing essential features','Unused components','Optional feature suggestions','Blocked / unverified / owner decisions','Post-launch backlog','Implementation roadmap','Next task','Evidence and limitations'];
 const headers={1:'Field | Value',2:'Total | Required | Pass | Fail | Blocked | Not Run | N/A | Executed coverage',3:'Gate | Exact verdict | Evidence / reason / conditions',4:'Category | Required | Pass | Fail | Blocked | Not Run | N/A | Finding IDs',13:'SUGGESTION ID | Feature / user | Benefit / business value | Complexity / cost | Dependencies / risk | Evidence / success metric',14:'Test or finding ID | Status | Attempts and exact blocker | Owner | Next action',15:'ID | Type | P4 item | Rationale',16:'Stage | Objective | Task IDs | Dependencies | Status',17:'Field | Details'};
@@ -16,4 +17,11 @@ export function validateExample(text,name,version){
   const count=rows[0].split('|').length;
   for(const row of rows)assert.equal(row.split('|').length,count,name+' table width '+(i+1));
  }
+}
+
+// A host must call this before publishing a report as a completed audit.
+export function assertCompleteAuditReport(plan,receipts,observation) {
+  const decision=continuationDecision(plan,receipts,observation);
+  if(decision.action!=='COMPLETE') throw Error('Completed audit report rejected: outstanding or unverified work');
+  return decision;
 }
