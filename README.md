@@ -13,9 +13,9 @@
 
 > **Security status: release candidate, not independently certified.** AUDIT_ONLY is a behavioral instruction, not a technical sandbox. Start ordinary authorized project source inspection using exact read-only operations through existing tools. Prefer restricted read-only access when available; a snapshot is optional. Live private/production data and executable tests require stronger enforced safety controls. Never bypass host permissions or expose sensitive material. Review and pin the invoked skill revision. External security reassessment and full native-agent testing remain pending.
 
-**Mandatory execution:** After explicit project selection and verified automatic route selection, review every in-scope file and all applicable sections and safe tests. Continue across batches without routine continuation approval. A preliminary inspection is not a completed audit. See [SKILL.md](SKILL.md) for the complete execution and safety rules.
+**Mandatory execution:** Review every in-scope file and applicable section and run authorized tests across the four guided stages. Save progress after each batch and reply **Continue** at each stage handoff. See [SKILL.md](SKILL.md) for the completion rules.
 
-Paste the [Entire Audit Skill repository link](https://github.com/moayead2009/Entire-Audit-Skill) into an AI chat. On a capable host using a trusted reviewed revision, select your project from the authorized list; the agent automatically chooses the clear best verified safe route and starts. No routine method, snapshot-preparation approval or portability question when existing access and private workspace boundaries are verified. Default PROJECT_ONLY, AUDIT_ONLY; infrastructure and formal release certification are optional.
+Paste the [Entire Audit Skill repository link](https://github.com/moayead2009/Entire-Audit-Skill) into a new chat and select a project. The audit pauses after discovery, source review, and verification with a short summary. Reply **Continue** to proceed. If the current stage is incomplete, **Continue** resumes that stage.
 
 > **AI agents:** Start with [SKILL.md](SKILL.md), then follow its operating rules, reference index and mandatory domain checks. Load sections in batches without skipping coverage. Default is AUDIT_ONLY.
 
@@ -55,11 +55,11 @@ Entire Audit is built to prevent that:
 
 **Persistent execution (v2):** The [work queue](scripts/work-queue.mjs) automatically enumerates all indexed sections and governing controls, exact file ranges and mapped atomic tests. The [host runner](scripts/audit-host.mjs) provides actual external batch dispatch, private on-disk checkpoints, resume and canonical ledger validation when connected to a reviewed trusted adapter. A separate optional [worker integration](integrations/README.md) supports fresh external worker processes. A bare link still works in instruction-only chat mode, but cannot make a chat platform start another turn. Native provider-specific integrations remain unverified.
 
-**Continuation reliability:** The skill now defines a pre-terminal work gate and includes a dependency-free [execution controller](scripts/audit-runner.mjs) for hosts with a trusted adapter. It rejects premature completion, checkpoints each batch and dispatches pending work. Ordinary chat uses the same instruction-level fallback; pasting a link alone cannot force a chat platform to continue or create a background process. Native end-to-end agent enforcement is not claimed without integration testing.
+**Continuation reliability:** The skill now defines a pre-terminal work gate and includes a dependency-free [execution controller](scripts/audit-runner.mjs) for hosts with a trusted adapter. It rejects premature completion, checkpoints each batch and dispatches pending work. Ordinary chat defaults to guided stage handoffs; pasting a link alone cannot force a chat platform to continue or create a background process. Native end-to-end agent enforcement is not claimed without integration testing.
 
 1. Paste the skill link. Select an actually discoverable project (or provide an exact project locator). Optional history search is off until requested.
 2. The AI verifies the authoritative source and safe existing access, automatically selects the clear highest-coverage route, and starts. Ask only for genuine ambiguity, no usable access, or separate required setup authorization. Do not probe servers, SSH or production by default.
-3. Review actual progress and the complete 18-section report. Local checkpoints are automatic where supported; portable export is opt-in only on request.
+3. Read the short stage summary and reply **Continue** when ready. The final stage delivers the full audit report.
 
 The existing startup-flow graphic is historical and does not govern this simplified workflow. Infrastructure-only obligations are out of scope by default, but applicable unavailable project evidence remains Blocked.
 
