@@ -143,7 +143,7 @@ function validateContracts(version) {
   assert(rules.includes('Continuous full-file audit'));
   const protocol = read('references/EXECUTION-PROTOCOL.md');
   const skill = read('SKILL.md');
-  for (const phrase of ['Project selection, then automatic execution', 'Which project would you like to audit?', 'A bare skill link never counts as an explicit project selection', 'Automatically choose the clear highest-coverage verified route', 'only on request, OFF by default', 'Full audit with live progress (required)']) assert(skill.includes(phrase), 'missing startup requirement');
+  for (const phrase of ['Project selection, then automatic execution', 'Which project would you like to audit?', 'A bare skill link never counts as an explicit project selection', 'Automatically choose the clear highest-coverage verified route', 'only on request, OFF by default', 'Guided audit with live progress', 'Reply Continue to start Stage 2.', 'Reply Continue to resume this stage.', '# KEEP YOUR LAPTOP ON AND AWAKE.']) assert(skill.includes(phrase), 'missing startup requirement');
   for (const phrase of ['Question 1 — Mandatory project selection for a bare skill link', 'Question 2 — Conditional execution-method decision (automatic by default)', 'Optional cross-system recovery (default OFF)', 'Mandatory evidence-backed progress', 'Do not ask a portability question at startup', 'hashes alone are not authentication']) assert(protocol.includes(phrase), 'missing session protocol requirement');
   assert(!skill.includes('Start immediately when the user asks for an entire audit'));
   assert(rules.includes('Mandatory startup selection, optional portability and progress'));
