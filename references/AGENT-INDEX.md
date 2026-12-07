@@ -129,11 +129,11 @@ Track the following source blocks independently. Only explicitly elective portio
 | CONTROL-EXECUTION-PROTOCOL-12 | [Question 1 — Mandatory project selection for a bare skill link](EXECUTION-PROTOCOL.md) | 68–83 |
 | CONTROL-EXECUTION-PROTOCOL-13 | [Question 2 — Conditional execution-method decision (automatic by default)](EXECUTION-PROTOCOL.md) | 84–143 |
 | CONTROL-EXECUTION-PROTOCOL-14 | [Optional cross-system recovery (default OFF)](EXECUTION-PROTOCOL.md) | 144–151 |
-| CONTROL-EXECUTION-PROTOCOL-15 | [Execution — Mandatory evidence-backed progress](EXECUTION-PROTOCOL.md) | 152–186 |
-| CONTROL-EXECUTION-PROTOCOL-16 | [Verified security preflight and scoped execution](EXECUTION-PROTOCOL.md) | 187–209 |
-| CONTROL-EXECUTION-PROTOCOL-17 | [Executable local static preparation route](EXECUTION-PROTOCOL.md) | 210–213 |
-| CONTROL-EXECUTION-PROTOCOL-18 | [Authoritative source-selection gate (mandatory before source setup or method selection)](EXECUTION-PROTOCOL.md) | 214–223 |
-| CONTROL-EXECUTION-PROTOCOL-19 | [Project-associated remote environment and runtime recovery gate (remote only on explicit infrastructure opt-in)](EXECUTION-PROTOCOL.md) | 224–236 |
+| CONTROL-EXECUTION-PROTOCOL-15 | [Execution — Mandatory evidence-backed progress](EXECUTION-PROTOCOL.md) | 152–188 |
+| CONTROL-EXECUTION-PROTOCOL-16 | [Verified security preflight and scoped execution](EXECUTION-PROTOCOL.md) | 189–211 |
+| CONTROL-EXECUTION-PROTOCOL-17 | [Executable local static preparation route](EXECUTION-PROTOCOL.md) | 212–215 |
+| CONTROL-EXECUTION-PROTOCOL-18 | [Authoritative source-selection gate (mandatory before source setup or method selection)](EXECUTION-PROTOCOL.md) | 216–225 |
+| CONTROL-EXECUTION-PROTOCOL-19 | [Project-associated remote environment and runtime recovery gate (remote only on explicit infrastructure opt-in)](EXECUTION-PROTOCOL.md) | 226–238 |
 | CONTROL-DESIGN-AND-PRODUCT-01 | [Design quality and product opportunities](DESIGN-AND-PRODUCT.md) | 1–4 |
 | CONTROL-DESIGN-AND-PRODUCT-02 | [Visual design and usability (mandatory)](DESIGN-AND-PRODUCT.md) | 5–8 |
 | CONTROL-DESIGN-AND-PRODUCT-03 | [Complete interactive-element and form audit (mandatory)](DESIGN-AND-PRODUCT.md) | 9–11 |

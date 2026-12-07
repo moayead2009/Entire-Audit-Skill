@@ -292,39 +292,39 @@
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Execution — Mandatory evidence-backed progress",
     "start": 152,
-    "end": 186,
-    "sha256": "f8576de19eda7f86f8c62bd477f0a22f3949a5bdc90f6c64e3fc0477c5dae2c1"
+    "end": 188,
+    "sha256": "72871ca6747bf0757f8498867997e04523a31740f8c099ed8edd7a57f65e52c3"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-16",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Verified security preflight and scoped execution",
-    "start": 187,
-    "end": 209,
+    "start": 189,
+    "end": 211,
     "sha256": "6d5918746702e59e6aeb33ee42fcf539efa9155fe6da2f7ce113167fadf55f0a"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-17",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Executable local static preparation route",
-    "start": 210,
-    "end": 213,
+    "start": 212,
+    "end": 215,
     "sha256": "ab1676796deacf2abcc09885557f960f0c1d64fb2a6d1b810b7a5f9abd9e5fe6"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-18",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Authoritative source-selection gate (mandatory before source setup or method selection)",
-    "start": 214,
-    "end": 223,
+    "start": 216,
+    "end": 225,
     "sha256": "25d64e6b8d761e00b8faa9b078834c58ce6341b12aa9a2028aa6afff9bd600eb"
   },
   {
     "id": "CONTROL-EXECUTION-PROTOCOL-19",
     "file": "references/EXECUTION-PROTOCOL.md",
     "heading": "Project-associated remote environment and runtime recovery gate (remote only on explicit infrastructure opt-in)",
-    "start": 224,
-    "end": 236,
+    "start": 226,
+    "end": 238,
     "sha256": "cefcd9deda3ebea601d9bfb3d15c017407f98556ae7c096b09172b64cf2db984"
   },
   {
