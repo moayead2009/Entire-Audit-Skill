@@ -65,6 +65,43 @@ test('persistent host automatically dispatches all work and restarts malformed s
  assert.equal(r.progress.controls.done,55);assert.ok(calls>20);assert.ok(progress>19);
  const s=openPrivateStore(d,q.queueDigest);assert.equal(s.loadCheckpoint().receipts.length,q.plan.items.length);assert.equal(s.loadInflight(),null);s.close();
 }));
+test('inventory recovery hands off to review, verification and reconciliation in one host run',async()=>privateDir(async d=>{
+ const q=buildQueue(input(758));
+ const stages=[];
+ const dispatched=[];
+ const result=await runHost({queue:q,directory:d,batchSize:50,
+   adapter:adapter(q,{
+     verifyInventory:async queue=>{
+       const connectorStatus=404;
+       const alternateRead=queue.inventory.inventoryEvidenceRef==='EV-INVENTORY';
+       return connectorStatus===404&&alternateRead&&queue.inventory.files.length===758;
+     },
+     dispatch:async batch=>{
+       assert.ok(stages.length>0);
+       assert.equal(stages.at(-1),batch[0].item.kind==='TEST'?'VERIFICATION':'REVIEW');
+       dispatched.push(...batch.map(({item})=>item.id));
+       return batch.map(({item})=>receipt(q,item));
+     },
+     verifyCoverage:async()=>{
+       assert.equal(stages.at(-1),'RECONCILIATION');
+       return adapter(q).verifyCoverage();
+     }
+   }),
+   progress:p=>{
+     if(stages.length===0){
+       assert.equal(p.files.total,758);
+       assert.equal(p.files.fullyReviewed,0);
+     }
+     stages.push(p.stage);
+     throw Error('Progress receiver unavailable');
+   }
+ });
+ assert.equal(result.action,'COMPLETE');
+ assert.equal(result.progressUnavailable,true);
+ assert.equal(result.progress.files.fullyReviewed,758);
+ assert.deepEqual([...new Set(stages)],['REVIEW','VERIFICATION','RECONCILIATION']);
+ assert.deepEqual(dispatched,q.plan.items.map(item=>item.id));
+}));
 test('interruption resumes from actual on-disk checkpoint, not prior completed items',async()=>privateDir(async d=>{
  const q=buildQueue(input(3));let calls=0;
  const a=adapter(q,{dispatch:async batch=>{if(++calls===2)throw Error('simulated transport interruption');return batch.map(({item})=>receipt(q,item))}});

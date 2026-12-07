@@ -98,8 +98,15 @@ export async function runAudit({plan,receipts=[],adapter,batchSize=1}) {
       throw Error('Checkpoint verification failed');
     verified=candidate.digest;
   }
+  async function reportProgress() {
+    if (typeof adapter.progress==='function') {
+      try { await adapter.progress(continuationDecision(s.plan,s.rows,{verifiedCheckpointDigest:verified})); }
+      catch { progressUnavailable=true; }
+    }
+  }
   try {
     await persist(s);
+    await reportProgress();
     while (s.pending.length) {
       stage='AUTHORITY_REVALIDATION';
       const first=s.pending[0];
@@ -126,10 +133,7 @@ export async function runAudit({plan,receipts=[],adapter,batchSize=1}) {
       stage='CHECKPOINT_WRITE_OR_READBACK';
       await persist(candidate);
       s=candidate;
-      if (typeof adapter.progress==='function') {
-        try { await adapter.progress(continuationDecision(s.plan,s.rows,{verifiedCheckpointDigest:verified})); }
-        catch { progressUnavailable=true; }
-      }
+      await reportProgress();
       // A progress event or agent final text never breaks the work loop.
     }
     stage='COVERAGE_RECONCILIATION';

@@ -90,7 +90,9 @@ export function queueProgress(queue,receipts){
     const a=fileRanges.get(l.ref)??[];a.push(byId.get(i.id));fileRanges.set(l.ref,a);
   }
   const fullyReviewed=[...fileRanges.values()].filter(x=>x.every(s=>s==='DONE')).length;
-  return {files:{total:q.inventory.trackedFileCount,fullyReviewed},ranges:count('FILE'),sections:count('SECTION'),
+  const nextItem=q.plan.items.find(i=>i.id===decision.nextId);
+  const stage=nextItem?(nextItem.kind==='TEST'?'VERIFICATION':'REVIEW'):'RECONCILIATION';
+  return {stage,files:{total:q.inventory.trackedFileCount,fullyReviewed},ranges:count('FILE'),sections:count('SECTION'),
     controls:count('CONTROL'),tests:count('TEST'),next:q.locators.find(l=>l.id===decision.nextId)??null};
 }
 
