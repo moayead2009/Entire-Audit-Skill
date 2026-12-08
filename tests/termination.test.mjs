@@ -63,7 +63,7 @@ test('runner dispatches every remaining batch and checkpoints before progress',a
   },{progress:async d=>progress.push(d)})});
   assert.equal(result.action,'COMPLETE');
   assert.equal(seen.length,760);assert.equal(seen[0],'F-2');assert.equal(seen[756],'F-758');assert.equal(seen.at(-1),'TEST-1');
-  assert.equal(progress.length,17);assert.equal(progress.at(-1).action,'RECONCILE');
+  assert.equal(progress.length,18);assert.equal(progress[0].completed,1);assert.equal(progress.at(-1).action,'RECONCILE');
 });
 test('agent final prose instead of receipts interrupts with previous checkpoint, then resumes',async()=>{
   const p=plan(3);let calls=0;
